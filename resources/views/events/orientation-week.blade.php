@@ -34,26 +34,40 @@
             </div>
         </div>
     </section>
-    <section class="red_carpet_third_section" data-aos="fade-up">
-        <div class="red_carpet owl-carousel">
-            <div class="red_carpet_slider_listing">
-                <div class="red_carpet_slider_listing_imgbox">
-                    <img src="{{ asset('assets/images/events/Induction-2026-01.webp') }}" alt="" class="img-fluid">
+    <section class="event_section innerpaes_event_sections" data-aos="fade-up">
+        <div class="event_mainbox">
+            <div class="home_event owl-carousel">
+                <div class="event_listing">
+                    <div class="event_listing_imgbox">
+                        <img src="{{ asset('assets/images/events/Induction-2026-01.webp') }}" alt="" class="img-fluid">
+                    </div>
+                    <div class="event_listing_discription_box">
+                        Orientation Week
+                    </div>
                 </div>
-            </div>
-            <div class="red_carpet_slider_listing">
-                <div class="red_carpet_slider_listing_imgbox">
-                    <img src="{{ asset('assets/images/events/Induction-2026-02.webp') }}" alt="" class="img-fluid">
+                <div class="event_listing">
+                    <div class="event_listing_imgbox">
+                        <img src="{{ asset('assets/images/events/Induction-2026-02.webp') }}" alt="" class="img-fluid">
+                    </div>
+                    <div class="event_listing_discription_box">
+                        Orientation Week
+                    </div>
                 </div>
-            </div>
-            <div class="red_carpet_slider_listing">
-                <div class="red_carpet_slider_listing_imgbox">
-                    <img src="{{ asset('assets/images/events/Induction-2026-03.webp') }}" alt="" class="img-fluid">
+                <div class="event_listing">
+                    <div class="event_listing_imgbox">
+                        <img src="{{ asset('assets/images/events/Induction-2026-03.webp') }}" alt="" class="img-fluid">
+                    </div>
+                    <div class="event_listing_discription_box">
+                        Orientation Week
+                    </div>
                 </div>
-            </div>
-            <div class="red_carpet_slider_listing">
-                <div class="red_carpet_slider_listing_imgbox">
-                    <img src="{{ asset('assets/images/events/Induction-2026-04.webp') }}" alt="" class="img-fluid">
+                <div class="event_listing">
+                    <div class="event_listing_imgbox">
+                        <img src="{{ asset('assets/images/events/Induction-2026-04.webp') }}" alt="" class="img-fluid">
+                    </div>
+                    <div class="event_listing_discription_box">
+                        Orientation Week
+                    </div>
                 </div>
             </div>
         </div>
