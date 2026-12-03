@@ -615,36 +615,32 @@
             </div>
         </div>
     </section>
-    <section class="red_carpet_third_section" data-aos="fade-up">
-        <div class="red_carpet owl-carousel">
-            <div class="red_carpet_slider_listing">
-                <div class="red_carpet_slider_listing_imgbox">
-                    <img src="{{ asset('assets/images/research/slf-02.webp') }}" alt="" class="img-fluid">
+    <section class="event_section innerpaes_event_sections" data-aos="fade-up">
+        <div class="event_mainbox">
+            <div class="home_event owl-carousel">
+                <div class="event_listing">
+                    <div class="event_listing_imgbox">
+                        <img src="{{ asset('assets/images/research/slf-02.webp') }}" alt="" class="img-fluid">
+                    </div>
+                    <div class="event_listing_discription_box">
+                        Symbiosis Literary Festival
+                    </div>
                 </div>
-            </div>
-            <div class="red_carpet_slider_listing">
-                <div class="red_carpet_slider_listing_imgbox">
-                    <img src="{{ asset('assets/images/research/slf-03.webp') }}" alt="" class="img-fluid">
+                <div class="event_listing">
+                    <div class="event_listing_imgbox">
+                        <img src="{{ asset('assets/images/research/slf-03.webp') }}" alt="" class="img-fluid">
+                    </div>
+                    <div class="event_listing_discription_box">
+                        Symbiosis Literary Festival
+                    </div>
                 </div>
-            </div>
-            <div class="red_carpet_slider_listing">
-                <div class="red_carpet_slider_listing_imgbox">
-                    <img src="{{ asset('assets/images/research/slf-07.webp') }}" alt="" class="img-fluid">
-                </div>
-            </div>
-            <div class="red_carpet_slider_listing">
-                <div class="red_carpet_slider_listing_imgbox">
-                    <img src="{{ asset('assets/images/research/slf-02.webp') }}" alt="" class="img-fluid">
-                </div>
-            </div>
-            <div class="red_carpet_slider_listing">
-                <div class="red_carpet_slider_listing_imgbox">
-                    <img src="{{ asset('assets/images/research/slf-03.webp') }}" alt="" class="img-fluid">
-                </div>
-            </div>
-            <div class="red_carpet_slider_listing">
-                <div class="red_carpet_slider_listing_imgbox">
-                    <img src="{{ asset('assets/images/research/slf-07.webp') }}" alt="" class="img-fluid">
+                <div class="event_listing">
+                    <div class="event_listing_imgbox">
+                        <img src="{{ asset('assets/images/research/slf-07.webp') }}" alt="" class="img-fluid">
+                    </div>
+                    <div class="event_listing_discription_box">
+                        Symbiosis Literary Festival
+                    </div>
                 </div>
             </div>
         </div>
@@ -678,19 +674,7 @@
                             </a>
                             <div class="literary_youtub_card_content">
                                 <div class="literary_youtub_card_heading">SLF – 2025</div>
-                                <p>The SLF-2025 sixth edition is themed “Ink, Ideas, and Inspiration”, inviting audiences to explore how stories take shape, travel, and transform society at a time when new technologies are reshaping authorship, authenticity, and creativity. SLF 2025 features an impressive line-up including Dr. Shashi Tharoor as Chief Guest at the inaugural, along with cultural icons and celebrated voices such as Javed Akhtar, Pavan K. Varma, and Sushama Deshpande, among many others, who together reflect the festival’s bridge between literature, cinema, art, and public life.</p>
-                                <a href="" class="new_slf_btns_listing">
-                                    <div>
-                                        <svg width="16" height="16" x="0" y="0" viewBox="0 0 612 612">
-                                            <g>
-                                                <path
-                                                    d="m403.939 295.749-78.814 78.833V172.125c0-10.557-8.568-19.125-19.125-19.125s-19.125 8.568-19.125 19.125v202.457l-78.814-78.814c-7.478-7.478-19.584-7.478-27.043 0-7.478 7.478-7.478 19.584 0 27.042L289.208 431c4.59 4.59 10.863 6.005 16.812 4.953 5.929 1.052 12.221-.382 16.811-4.953l108.19-108.19c7.478-7.478 7.478-19.583 0-27.042-7.498-7.478-19.604-7.478-27.082-.019zM306 0C137.012 0 0 136.992 0 306s137.012 306 306 306 306-137.012 306-306S475.008 0 306 0zm0 573.75C158.125 573.75 38.25 453.875 38.25 306S158.125 38.25 306 38.25 573.75 158.125 573.75 306 453.875 573.75 306 573.75z"
-                                                    fill="#007382" opacity="1" data-original="#000000"></path>
-                                            </g>
-                                        </svg>
-                                    </div>
-                                    <div>Download Brochure</div>
-                                </a>
+                                <p class="m-0">The SLF-2025 sixth edition is themed “Ink, Ideas, and Inspiration”, inviting audiences to explore how stories take shape, travel, and transform society at a time when new technologies are reshaping authorship, authenticity, and creativity. SLF 2025 features an impressive line-up including Dr. Shashi Tharoor as Chief Guest at the inaugural, along with cultural icons and celebrated voices such as Javed Akhtar, Pavan K. Varma, and Sushama Deshpande, among many others, who together reflect the festival’s bridge between literature, cinema, art, and public life.</p>
                             </div>
                         </div>
                         <div class="literary_youtub_card_listing">
@@ -717,19 +701,7 @@
                             </a>
                             <div class="literary_youtub_card_content">
                                 <div class="literary_youtub_card_heading">SLF – 2024</div>
-                                <p>The SLF-2024 fifth edition has carried the tagline “Conversations that Matter”, foregrounding SLF’s commitment to literature as a space for critical thought and public dialogue on issues such as democracy, identity, gender, mental health, sustainability, and the environment.</p>
-                                <a href="" class="new_slf_btns_listing">
-                                    <div>
-                                        <svg width="16" height="16" x="0" y="0" viewBox="0 0 612 612">
-                                            <g>
-                                                <path
-                                                    d="m403.939 295.749-78.814 78.833V172.125c0-10.557-8.568-19.125-19.125-19.125s-19.125 8.568-19.125 19.125v202.457l-78.814-78.814c-7.478-7.478-19.584-7.478-27.043 0-7.478 7.478-7.478 19.584 0 27.042L289.208 431c4.59 4.59 10.863 6.005 16.812 4.953 5.929 1.052 12.221-.382 16.811-4.953l108.19-108.19c7.478-7.478 7.478-19.583 0-27.042-7.498-7.478-19.604-7.478-27.082-.019zM306 0C137.012 0 0 136.992 0 306s137.012 306 306 306 306-137.012 306-306S475.008 0 306 0zm0 573.75C158.125 573.75 38.25 453.875 38.25 306S158.125 38.25 306 38.25 573.75 158.125 573.75 306 453.875 573.75 306 573.75z"
-                                                    fill="#007382" opacity="1" data-original="#000000"></path>
-                                            </g>
-                                        </svg>
-                                    </div>
-                                    <div>Download Brochure</div>
-                                </a>
+                                <p class="m-0">The SLF-2024 fifth edition has carried the tagline “Conversations that Matter”, foregrounding SLF’s commitment to literature as a space for critical thought and public dialogue on issues such as democracy, identity, gender, mental health, sustainability, and the environment.</p>
                             </div>
                         </div>
                         <div class="literary_youtub_card_listing">
@@ -756,24 +728,10 @@
                             </a>
                             <div class="literary_youtub_card_content">
                                 <div class="literary_youtub_card_heading">SLF – 2023</div>
-                                <p>The SLF-2023 fourth edition spans two days of keynotes, panels, and book discussions featuring leading scholars, writers, journalists, and cultural figures. Sessions address traditional knowledge and heritage diplomacy, AI and the future of language, culinary tourism, watchdog journalism, and regional media’s role in shaping public opinion with Usha Uthup, Saumya Roy, Javed Akhtar, Girish Kuber, Prof. R. A. Mashelkar and prominent media professionals. – We can provide the direct YouTube link to watch.</p>
-                                <a href="" class="new_slf_btns_listing">
-                                    <div>
-                                        <svg width="16" height="16" x="0" y="0" viewBox="0 0 612 612">
-                                            <g>
-                                                <path
-                                                    d="m403.939 295.749-78.814 78.833V172.125c0-10.557-8.568-19.125-19.125-19.125s-19.125 8.568-19.125 19.125v202.457l-78.814-78.814c-7.478-7.478-19.584-7.478-27.043 0-7.478 7.478-7.478 19.584 0 27.042L289.208 431c4.59 4.59 10.863 6.005 16.812 4.953 5.929 1.052 12.221-.382 16.811-4.953l108.19-108.19c7.478-7.478 7.478-19.583 0-27.042-7.498-7.478-19.604-7.478-27.082-.019zM306 0C137.012 0 0 136.992 0 306s137.012 306 306 306 306-137.012 306-306S475.008 0 306 0zm0 573.75C158.125 573.75 38.25 453.875 38.25 306S158.125 38.25 306 38.25 573.75 158.125 573.75 306 453.875 573.75 306 573.75z"
-                                                    fill="#007382" opacity="1" data-original="#000000"></path>
-                                            </g>
-                                        </svg>
-                                    </div>
-                                    <div>Download Brochure</div>
-                                </a>
+                                <p class="m-0">The SLF-2023 fourth edition spans two days of keynotes, panels, and book discussions featuring leading scholars, writers, journalists, and cultural figures. Sessions address traditional knowledge and heritage diplomacy, AI and the future of language, culinary tourism, watchdog journalism, and regional media’s role in shaping public opinion with Usha Uthup, Saumya Roy, Javed Akhtar, Girish Kuber, Prof. R. A. Mashelkar and prominent media professionals. – We can provide the direct YouTube link to watch.</p>
                             </div>
                         </div>
                     </div>
-
-
                     <!-- <div class="literary_festival_card_mainbox">
                         <div class="literary_festival_card_listing">
                             <div class="literary_festival_card_image">

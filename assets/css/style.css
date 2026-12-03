@@ -63,7 +63,8 @@
   }
 
   html {
-      font-size: clamp(14px, 1.5vw, 16px);
+    font-size: var(--font-size-base);
+      /* font-size: clamp(14px, 1.5vw, 16px); */
       /* scroll-behavior: smooth; */
   }
 
@@ -1319,7 +1320,7 @@
           /* padding: 1.875rem 1.25rem; */
           padding: 0.625rem 1.25rem;
           position: absolute;
-          font-size: 12px;
+          font-size: 16px;
           width: 100%;
           padding: 0.625rem;
           /* background-color: #0073828f; */
@@ -7446,6 +7447,24 @@
       text-align: justify;
   }
 
+  .event_section.innerpaes_event_sections {
+      padding: 60px 0 0 0;
+  }
+
+  .event_section.innerpaes_event_sections {
+      .owl-carousel .owl-stage-outer {
+          padding: 60px 0;
+      }
+
+      &::after {
+          display: none;
+      }
+  }
+
+  .literary_festival_card_section {
+    padding: 60px 0 0 0;
+  }
+
   /*============== Media quiry start   ================*/
   @media (min-width: 1400px) and (max-width: 1440px) {
       .header_banner_section {
@@ -9763,6 +9782,12 @@
       .banner_caption_box {
           padding: 8px 0;
           font-size: 18px;
+      }
+
+      .event_section.innerpaes_event_sections {
+          .owl-carousel .owl-stage-outer {
+              padding: 0;
+          }
       }
 
 

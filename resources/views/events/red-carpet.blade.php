@@ -75,7 +75,7 @@
             </div>
         </div>
     </section>
-    <section class="red_carpet_third_section">
+    <section class="event_section innerpaes_event_sections" data-aos="fade-up">
         <div class="container">
             <div class="row">
                 <div class="col-lg-12">
@@ -83,54 +83,56 @@
                 </div>
             </div>
         </div>
-        <div class="red_carpet owl-carousel">
-            <div class="red_carpet_slider_listing">
-                <div class="red_carpet_slider_listing_imgbox">
-                    <img src="{{ asset('assets/images/events/2025-red-carpet-01.webp') }}" alt="" class="img-fluid">
+        <div class="event_mainbox">
+            <div class="home_event owl-carousel">
+                <div class="event_listing">
+                    <div class="event_listing_imgbox">
+                        <img src="{{ asset('assets/images/events/2025-red-carpet-01.webp') }}" alt="" class="img-fluid">
+                    </div>
+                    <div class="event_listing_discription_box">
+                        Red Carpet
+                    </div>
                 </div>
-                <!-- <div class="red_carpet_slider_discription_box">Red Carpet 2025</div> -->
-            </div>
-            <div class="red_carpet_slider_listing">
-                <div class="red_carpet_slider_listing_imgbox">
-                    <img src="{{ asset('assets/images/events/2025-red-carpet-02.webp') }}" alt="" class="img-fluid">
+                <div class="event_listing">
+                    <div class="event_listing_imgbox">
+                        <img src="{{ asset('assets/images/events/2025-red-carpet-02.webp') }}" alt="" class="img-fluid">
+                    </div>
+                    <div class="event_listing_discription_box">
+                        Red Carpet
+                    </div>
                 </div>
-                <!-- <div class="red_carpet_slider_discription_box">Red Carpet 2025</div> -->
-            </div>
-            <!-- <div class="red_carpet_slider_listing">
-                <div class="red_carpet_slider_listing_imgbox">
-                    <img src="{{ asset('assets/images/events/2025-red-carpet-03.webp') }}" alt="" class="img-fluid">
+                <div class="event_listing">
+                    <div class="event_listing_imgbox">
+                        <img src="{{ asset('assets/images/events/2025-red-carpet-04.webp') }}" alt="" class="img-fluid">
+                    </div>
+                    <div class="event_listing_discription_box">
+                        Red Carpet
+                    </div>
                 </div>
-                <div class="red_carpet_slider_discription_box">Red Carpet 2025</div>
-            </div> -->
-            <div class="red_carpet_slider_listing">
-                <div class="red_carpet_slider_listing_imgbox">
-                    <img src="{{ asset('assets/images/events/2025-red-carpet-04.webp') }}" alt="" class="img-fluid">
+                <div class="event_listing">
+                    <div class="event_listing_imgbox">
+                        <img src="{{ asset('assets/images/events/2024-red-carpet-01.webp') }}" alt="" class="img-fluid">
+                    </div>
+                    <div class="event_listing_discription_box">
+                        Red Carpet
+                    </div>
                 </div>
-                <!-- <div class="red_carpet_slider_discription_box">Red Carpet 2025</div> -->
-            </div>
-            <div class="red_carpet_slider_listing">
-                <div class="red_carpet_slider_listing_imgbox">
-                    <img src="{{ asset('assets/images/events/2024-red-carpet-01.webp') }}" alt="" class="img-fluid">
+                <div class="event_listing">
+                    <div class="event_listing_imgbox">
+                        <img src="{{ asset('assets/images/events/2024-red-carpet-03.webp') }}" alt="" class="img-fluid">
+                    </div>
+                    <div class="event_listing_discription_box">
+                        Red Carpet
+                    </div>
                 </div>
-                <!-- <div class="red_carpet_slider_discription_box">Red Carpet 2024</div> -->
-            </div>
-            <!-- <div class="red_carpet_slider_listing">
-                <div class="red_carpet_slider_listing_imgbox">
-                    <img src="{{ asset('assets/images/events/2024-red-carpet-02.webp') }}" alt="" class="img-fluid">
+                <div class="event_listing">
+                    <div class="event_listing_imgbox">
+                        <img src="{{ asset('assets/images/events/2024-red-carpet-04.webp') }}" alt="" class="img-fluid">
+                    </div>
+                    <div class="event_listing_discription_box">
+                        Red Carpet
+                    </div>
                 </div>
-                <div class="red_carpet_slider_discription_box">Red Carpet 2024</div>
-            </div> -->
-            <div class="red_carpet_slider_listing">
-                <div class="red_carpet_slider_listing_imgbox">
-                    <img src="{{ asset('assets/images/events/2024-red-carpet-03.webp') }}" alt="" class="img-fluid">
-                </div>
-                <!-- <div class="red_carpet_slider_discription_box">Red Carpet 2024</div> -->
-            </div>
-            <div class="red_carpet_slider_listing">
-                <div class="red_carpet_slider_listing_imgbox">
-                    <img src="{{ asset('assets/images/events/2024-red-carpet-04.webp') }}" alt="" class="img-fluid">
-                </div>
-                <!-- <div class="red_carpet_slider_discription_box">Red Carpet 2024</div> -->
             </div>
         </div>
     </section>
