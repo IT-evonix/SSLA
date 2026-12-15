@@ -48,7 +48,7 @@
                         </li>
                     </ul>
                 </div>
-                <div class="inner_tab_content mt-4">
+                <div class="inner_tab_content">
                     <div class="tab-content" id="pills-tabContent">
                         <div class="tab-pane fade show active" id="contact-fist-tab" role="tabpanel"
                             aria-labelledby="contact-tab-1" tabindex="0">

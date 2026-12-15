@@ -4561,4 +4561,68 @@ body{
 
     <!-- Inner section ends  -->
 </main>
+<script>
+    (function () {
+        var scrollKey = 'ssla_courses_scroll';
+        var restoreKey = 'ssla_courses_restore';
+        var tabMap = {
+            '#majors': 'home-tab',
+            '#minors': 'profile-tab',
+            '#cores': 'contact-tab',
+            '#electives': 'settings-tab'
+        };
+
+        // Remember the scroll position whenever the visitor leaves this page
+        window.addEventListener('pagehide', function () {
+            try {
+                sessionStorage.setItem(scrollKey, JSON.stringify({
+                    t: Date.now(),
+                    y: window.scrollY || window.pageYOffset || 0
+                }));
+            } catch (e) { }
+        });
+
+        function showTab(tabId) {
+            var el = document.getElementById(tabId);
+            if (!el) return;
+            if (window.bootstrap && bootstrap.Tab) {
+                bootstrap.Tab.getOrCreateInstance(el).show();
+            } else {
+                el.click();
+            }
+        }
+
+        function restoreScroll() {
+            try {
+                var raw = sessionStorage.getItem(scrollKey);
+                if (raw === null) return;
+                var data = JSON.parse(raw);
+                // only restore a recent position (1 hour)
+                if (!data || typeof data.y !== 'number' || (Date.now() - data.t) > 60 * 60 * 1000) return;
+                window.scrollTo(0, data.y);
+            } catch (e) { }
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            var hash = (window.location.hash || '').toLowerCase();
+            var tabId = tabMap[hash] || null;
+
+            var shouldRestore = false;
+            try {
+                shouldRestore = sessionStorage.getItem(restoreKey) === '1';
+                sessionStorage.removeItem(restoreKey);
+            } catch (e) { }
+
+            if (tabId) {
+                showTab(tabId);
+            }
+
+            if (shouldRestore) {
+                restoreScroll();
+                // second pass once the tab content has settled
+                window.setTimeout(restoreScroll, 350);
+            }
+        });
+    })();
+</script>
 @include('footer')

@@ -218,7 +218,7 @@
                                                 </div>
                                             </li>
                                             <li class="dropdown_menu {{ request()->routeIs('admissions.*') ? 'header_menu_active' : '' }}">
-                                                <a class="mobile_down_anchore upper_white_menu" href="">Admissions
+                                                <a class="mobile_down_anchore upper_white_menu" href="{{url('/set-admission')}}">Admissions
                                                     <span class="mobile_down_arrow" onclick="sub_menu(event)">
                                                         <svg width="20" height="20" x="0" y="0" viewBox="0 0 128 128">
                                                             <g>
@@ -579,7 +579,7 @@
                                                                         </div>
                                                                     </a>
                                                                 </div>
-                                                                <div class="megamenu_listing {{ request()->is('courses') ? 'sub_header_menu_active' : '' }}">
+                                                                <div class="megamenu_listing {{ request()->routeIs('academics.courses*', 'academics.course-*', 'academics.courese-*', 'academics.film-studies', 'academics.performing-arts-*', 'academics.semester-*') ? 'sub_header_menu_active' : '' }}">
                                                                     <a href="{{url('/courses')}}">
                                                                         <div class="mega_menu_icon_box">
                                                                             <svg width="14" height="14" x="0" y="0"
@@ -1001,7 +1001,7 @@
                                                 </div>
                                             </li>
                                             <li class="dropdown_menu {{ request()->routeIs('events.*') ? 'header_menu_active' : '' }}">
-                                                <a class="mobile_down_anchore upper_white_menu" href="#">Events
+                                                <a class="mobile_down_anchore upper_white_menu" href="{{url('/inter-collegiate-event')}}">Events
                                                     <span class="mobile_down_arrow" onclick="sub_menu(event)">
                                                         <svg width="20" height="20" x="0" y="0" viewBox="0 0 128 128">
                                                             <g>

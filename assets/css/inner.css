@@ -89,7 +89,7 @@
 
 .faculty_details_section .teaching-philosophy {
     margin-top: 28px;
-    background: rgba(255, 255, 255, 0.12);
+    background: #ffffff40;
     padding: 20px 24px;
     border-radius: 10px;
 }
@@ -473,7 +473,8 @@
 
 .main-banner-box {
     /* padding: 130px 0 40px 0; */
-    padding: 40px 0 40px 0;
+    /* padding: 40px 0 40px 0; */
+    padding: 20px 0 20px 0;
     text-align: center;
     background: hsl(187, 100%, 25%);
     overflow: hidden;
