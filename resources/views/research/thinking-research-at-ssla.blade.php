@@ -2025,7 +2025,7 @@
             <div class="row">
                 <div class="col-lg-12">
                     <h1 class="inner__red_heading">
-                        SSLA's Major Research Thrust Areas
+                        Research Across Disciplines at SSLA
                     </h1>
                 </div>
             </div>

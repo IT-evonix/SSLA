@@ -388,7 +388,7 @@
   }
 
   .table>tbody {
-      font-size: 14px;
+      /* font-size: 14px; */
       font-family: var(--font-regular);
       color: var(--color-black);
   }
@@ -468,6 +468,83 @@
       .inner_tab_content {
           padding: 40px 0 0 0;
       }
+  }
+
+  /* =======================================================================
+     Side navigation - second tab level (Additional Requirements page only).
+     Scoped to .side-nav-menu so it cannot affect the first tab level or
+     any other page. Matches the screenshot: bordered panel with heading,
+     red arrows, #EC3536 active state, red underline on active item.
+     ======================================================================= */
+
+  .side-nav-panel {
+      border: 1px solid #DEDEDE;
+      border-radius: 8px;
+      /* padding: 20px; */
+      background: var(--color-white);
+  }
+
+  .side-nav-heading {
+    font-family: 'Roboto-Bold';
+    font-size: 18px;
+    color: var(--color-black);
+    margin: 0 0 20px 0;
+    padding: 16px;
+    background: #f5f5f5;
+    border-radius: 8px 8px 0px 0px;
+}
+
+.side-nav-panel .nav-pills .nav-link {
+    padding: 0 0 0 32px !important;
+}
+
+.side-nav-panel .nav-pills {
+    padding: 0 16px 16px 16px;
+    border: 0;
+}
+
+  .side-nav-menu {
+      border: none;
+      background: transparent;
+      padding: 0;
+      margin: 0;
+  }
+
+  .side-nav-menu .nav-link {
+      background: transparent !important;
+      border: none !important;
+      border-radius: 0 !important;
+      color: var(--color-black);
+      font-family: 'Roboto-Medium';
+      font-size: 16px;
+      padding: 12px 0 12px 22px;
+      position: relative;
+      text-align: left;
+      width: 100%;
+      text-decoration: none;
+      display: block;
+      transition: all 0.3s ease;
+  }
+
+  .side-nav-menu .nav-link::before {
+      content: "\276F";
+      position: absolute;
+      left: 0px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #EC3536;
+      font-size: 16px;
+      font-weight: bold;
+  }
+
+  .side-nav-menu .nav-link.active {
+      color: #EC3536 !important;
+      border-bottom: 2px solid #EC3536;
+  }
+
+  .side-nav-menu .nav-link.active::before {
+      color: #EC3536;
+      left: 0px;
   }
 
   .inner__red_heading {
@@ -5506,12 +5583,12 @@
   /* ===== Header ===== */
   .page-header {
       margin-bottom: 40px;
-      display: flex;
-      justify-content: space-between;
-      align-items: end;
+      /* display: flex; */
+      /* justify-content: space-between; */
+      /* align-items: end; */
       border-bottom: 1px solid #c4c6cf;
       padding-bottom: 24px;
-      gap: 24px;
+      /* gap: 24px; */
   }
 
   .page-title {
@@ -5556,12 +5633,12 @@
 
   .legend-pill:first-child {
       border: 1px solid #735c00;
-      background-color: #fbf2d0;
+      background-color: rgba(251, 242, 208, 0.5);
   }
 
   .legend-pill:nth-child(2) {
       border: 1px solid #a43757;
-      background-color: #f7d4de;
+      background-color: rgba(247, 212, 222, 0.5);
   }
 
   .legend-dot {
@@ -5930,14 +6007,14 @@
   }
 
   .page-header .inner__red_heading {
-      margin: 0;
+      /* margin: 0; */
       text-align: start;
   }
 
-  .page-header p {
+  /* .page-header p {
       color: #707070;
       font-size: 14px;
-  }
+  } */
 
   /* calender css ends  */
   /*New Symbiosis Literary Festival page start  */
@@ -7025,6 +7102,152 @@
 
   /* Internationalisatio.n ends */
 
+  /* =======================================================================
+     Responsive rules - /internationlisation page only.
+     Every selector is scoped under .internationlisation_main (the <main>
+     element of that page), so pages that share these class names
+     (financials3, events-archives, research pages, lab membership) are
+     not affected.
+     ======================================================================= */
+
+  @media (max-width: 991.98px) {
+      .internationlisation_main .internationalisation_thirdbox {
+          grid-template-columns: repeat(2, 1fr);
+      }
+
+      .internationlisation_main .internationalisation_sixth_listing_mainbox {
+          grid-template-columns: repeat(2, 1fr);
+      }
+  }
+
+  @media (max-width: 767.98px) {
+      .internationlisation_main .internationalisation_first_section,
+      .internationlisation_main .internationalisation_secondbox,
+      .internationlisation_main .internationalisation_thirdbox,
+      .internationlisation_main .internationalisation_fourth_section,
+      .internationlisation_main .internationalisation_fifth_section,
+      .internationlisation_main .internationalisation_sixth_section {
+          padding-top: 40px;
+      }
+
+      /* intro box: text over map, side divider and chip dividers removed */
+      .internationlisation_main .internationalisation_firstbox {
+          grid-template-columns: 1fr;
+          gap: 25px;
+      }
+
+      .internationlisation_main .internationalisation_leftbox {
+          padding: 0;
+          border-right: 0;
+      }
+
+      .internationlisation_main .internationalisation_left_btnbox {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 6px;
+      }
+
+      .internationlisation_main .internationalisation_left_listing,
+      .internationlisation_main .internationalisation_left_listing:last-child {
+          padding: 0;
+          border-right: 0;
+      }
+
+      /* image + heading box stacks */
+      .internationlisation_main .internationalisation_secondbox {
+          grid-template-columns: 1fr;
+          gap: 25px;
+      }
+
+      /* three exchange cards become a single column */
+      .internationlisation_main .internationalisation_thirdbox {
+          grid-template-columns: 1fr;
+      }
+
+      .internationlisation_main .internationalisation_thirdbox_headingbox {
+          gap: 14px;
+      }
+
+      .internationlisation_main .internationalisation_thirdbox_headingbox .lab_membership_heading {
+          font-size: 17px;
+      }
+
+      /* Deakin pathway box: text over image */
+      .internationlisation_main .internationalisation_fourth_mainbox {
+          grid-template-columns: 1fr;
+          gap: 0;
+      }
+
+      .internationlisation_main .internationalisation_fourth_left {
+          padding: 30px;
+      }
+
+      .internationlisation_main .internationalisation_fourth_right img {
+          height: auto;
+          border-radius: 0 0 20px 20px;
+      }
+
+      /* contact cards become a single column */
+      .internationlisation_main .internationalisation_sixth_listing_mainbox {
+          grid-template-columns: 1fr;
+      }
+
+      .internationlisation_main .internationalisation_sixth_listing {
+          gap: 14px;
+      }
+
+      .internationlisation_main .internationalisation_sixth_listing .lab_membership_heading {
+          font-size: 17px;
+      }
+
+      .internationlisation_main .internationalisation_sixth_content {
+          overflow-wrap: anywhere;
+      }
+  }
+
+  @media (max-width: 575.98px) {
+      .internationlisation_main .internationalisation_firstbox {
+          padding: 20px;
+      }
+
+      .internationlisation_main .internationalisation_thirdbox_listing {
+          padding: 15px;
+      }
+
+      .internationlisation_main .internationalisation_thirdbox_note_box {
+          padding: 12px;
+      }
+
+      .internationlisation_main .internationalisation_fourth_left {
+          padding: 20px;
+      }
+
+      .internationlisation_main .ssla_present_listing_left_mainbox {
+          gap: 12px;
+      }
+
+      .internationlisation_main .new_internationall_email_mainbox {
+          grid-template-columns: 40px 1fr;
+          gap: 12px;
+      }
+
+      .internationlisation_main .new_internationall_email_mainbox_icon svg {
+          width: 40px;
+          height: 40px;
+      }
+
+      .internationlisation_main .internationalisation_sixth_listing {
+          grid-template-columns: 40px 1fr;
+          gap: 12px;
+          padding: 12px;
+      }
+
+      .internationlisation_main .internationalisation_sixth_icon svg {
+          width: 40px;
+          height: 40px;
+      }
+  }
+
   .calendar_card_mainbox {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -7375,13 +7598,15 @@
   }
 
   .new_academic_calender_table .academic_event_color {
-      background-color: #fbf2d0 !important;
-      color: #735c00;
+      /* background-color: #fbf2d0 !important; */
+      background-color: rgba(251, 242, 208, 0.5) !important;
+      color: var(--color-black);
   }
 
   .new_academic_calender_table .national_holiday_color {
-      background-color: #f7d4de !important;
-      color: #a43757;
+      /* background-color: #f7d4de !important; */
+      background-color: rgba(247, 212, 222, 0.5) !important;
+      color: var(--color-black);
   }
 
   .home_banner_mainbox .home_banner .item {
