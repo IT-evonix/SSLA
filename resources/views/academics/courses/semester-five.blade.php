@@ -16,13 +16,14 @@
 </section>
 <!-- Responsive Header ends  -->
 <main class="courses_list_mainbox">
-    @include('layout.back-button')
     <!-- Inner section start -->
     <section class="courses_list_section">
         <div class="container">
             <div class="row">
                 <div class="col-lg-12">
+                    @include('layout.course-nav', ['variant' => 'breadcrumb'])
                     <h1 class="inner__red_heading">Semester Five</h1>
+                    @include('layout.course-nav', ['variant' => 'prevnext'])
                 </div>
             </div>
             <div class="row">
@@ -99,6 +100,7 @@
                 </div>
             </div>
         </div>
+    @include('layout.course-nav', ['variant' => 'bottom'])
     </section>
     <!-- Inner section ends  -->
 </main>

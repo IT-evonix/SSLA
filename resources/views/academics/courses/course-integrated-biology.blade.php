@@ -16,28 +16,29 @@
 </section>
 <!-- Responsive Header ends  -->
 <main class="courses_list_mainbox">
-    @include('layout.back-button')
     <!-- Inner section start -->
     <section class="courses_list_section">
         <div class="container">
             <div class="row">
                 <div class="col-lg-12">
+                    @include('layout.course-nav', ['variant' => 'breadcrumb'])
                     <h1 class="inner__red_heading"> Integrated Biology</h1>
+                    @include('layout.course-nav', ['variant' => 'prevnext'])
                 </div>
             </div>
             <div class="row">
                 <div class="col-lg-12">
                     <div class="new_course_listing_mainbox">
                         <div class="new_course_listing_para">
-                            <p>
-                            <p class="m-0">
+                            <p class="mb-3">
                                 <strong>The Integrated Biology Minor</strong> at SSLA offers a dynamic,
                                 interdisciplinary approach to the
                                 Life Sciences, moving beyond traditional boundaries to sit within a liberal arts
                                 framework. The program is designed for students who want to understand the biosphere
                                 through integrations across the Humanities and the other Natural, Social & Formal
-                                sciences.<br>
-
+                                sciences.
+                            </p>
+                            <p class="mb-3">
                                 <strong>Core Curriculum & Pedagogy</strong> The minor comprises six thematically
                                 coherent papers (4
                                 credits each) that explore biological phenomena across scales of time, space and
@@ -45,19 +46,20 @@
                                 trained not only in core biological concepts but also in effective science communication
                                 and critical thinking. The pedagogy of the course is integrative and one will be
                                 expected to make connections across disciplines outside of the biosciences.
-                                <br>
+                            </p>
+                            <p class="mb-3">
                                 <strong>Who Should Enroll?</strong> While highly beneficial for Psychology and
                                 Anthropology majors, the
                                 program actively encourages students from disparate fields like Philosophy, Literature,
                                 Film and Media Studies and Political Science & Public Policy.
-                                <br>
+                            </p>
+                            <p>
                                 <strong>Future Prospects</strong> Graduates are prepared for diverse pathways, ranging
                                 from conventional
                                 Master’s programs in Genetics or Microbiology to interdisciplinary careers in
                                 Neuroscience, Science Media, and Public Health Policy. Ultimately, the program produces
                                 well-rounded thinkers capable of applying biological insights to complex global
                                 challenges.
-                            </p>
                             </p>
                         </div>
                         <div class="subject_listing_mainbox">
@@ -232,6 +234,7 @@
                 </div>
             </div>
         </div>
+    @include('layout.course-nav', ['variant' => 'bottom'])
     </section>
     <!-- Inner section ends  -->
 </main>

@@ -20,7 +20,10 @@
         <div class="container">
             <div class="row">
                 <div class="col-lg-12">
-                    <h1 class="inner__red_heading">Academic Outcomes</h1>
+                    <h1 class="inner__red_heading">Program Outcomes and Objectives</h1>
+                    <p class="text-center">
+                        The Programme Objectives and Programme Outcomes of Symbiosis School for Liberal Arts (SSLA) reflect the broader aims of a liberal arts education and the learning that students are expected to achieve through their undergraduate journey. The Programme Objectives outline the academic, social, professional and personal development that SSLA seeks to foster, while the Programme Outcomes translate these aims into specific knowledge, skills, values and competencies that students are expected to demonstrate. Together, they provide a framework for a holistic education grounded in interdisciplinary learning, critical inquiry, ethical engagement, social responsibility and lifelong learning.
+                    </p>
                 </div>
             </div>
             <div class="inner_tab_mainbox">
