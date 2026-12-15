@@ -158,7 +158,7 @@
                             <h1 class="inner__red_heading">
                                 Academic Calendar July-Dec 2026
                             </h1>
-                            <p class="m-0">
+                            <p>
                                 All holidays are tentative and subject to change as per the SIU Calendar.
                             </p>
                         </div>

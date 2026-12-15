@@ -2851,6 +2851,23 @@ span.badge {
     margin-bottom: 20px;
 }
 
+/* Additional Academic Requirements page only: clean text, no boxes/lines */
+.additional_requirement_main .cop-card {
+    background: transparent;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    margin-bottom: 25px;
+}
+
+.additional_requirement_main .cop-highlight {
+    background: transparent;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    margin-bottom: 20px;
+}
+
 /* .contact-numbers_listing {
     display: grid;
     grid-template-columns: 20px 1fr;

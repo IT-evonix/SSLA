@@ -14,7 +14,7 @@
 </div>
 </section>
 <!-- Responsive Header ends  -->
-<main class="staff_main research-main-sec">
+<main class="staff_main research-main-sec additional_requirement_main">
     <!-- Inner section start -->
     <section class="inner_section">
         <div class="container">
@@ -55,8 +55,10 @@
                             <div class="container">
                                 <div class="row">
                                     <div class="col-md-3">
+                                        <div class="side-nav-panel">
+                                        <h3 class="side-nav-heading">COP</h3>
                                         <div class="d-flex align-items-start">
-                                            <div class="nav flex-column nav-pills me-3" id="v-pills-tab" role="tablist"
+                                            <div class="nav flex-column nav-pills side-nav-menu " id="v-pills-tab" role="tablist"
                                                 aria-orientation="vertical">
                                                 <button class="nav-link active" id="v-pills-home-tab"
                                                     data-bs-toggle="pill" data-bs-target="#v-pills-home" type="button"
@@ -71,6 +73,7 @@
                                                     aria-controls="v-pills-messages" aria-selected="false">View Past
                                                     Community Outreach Work</button>
                                             </div>
+                                        </div>
                                         </div>
                                     </div>
                                     <div class="col-md-9">
@@ -1045,8 +1048,10 @@
                             <div class="container">
                                 <div class="row">
                                     <div class="col-md-3">
+                                        <div class="side-nav-panel">
+                                        <h3 class="side-nav-heading">Internship</h3>
                                         <div class="d-flex align-items-start">
-                                            <div class="nav flex-column nav-pills me-3" id="v-pills-tab2" role="tablist"
+                                            <div class="nav flex-column nav-pills side-nav-menu " id="v-pills-tab2" role="tablist"
                                                 aria-orientation="vertical">
                                                 <button class="nav-link active" id="v-pills-home-tab2"
                                                     data-bs-toggle="pill" data-bs-target="#v-pills-home2" type="button"
@@ -1060,6 +1065,7 @@
                                                     type="button" role="tab" aria-controls="v-pills-messages2"
                                                     aria-selected="false">List Of Companies</button>
                                             </div>
+                                        </div>
                                         </div>
                                     </div>
                                     <div class="col-md-9">
@@ -1370,8 +1376,10 @@
                             <div class="container">
                                 <div class="row">
                                     <div class="col-md-3">
+                                        <div class="side-nav-panel">
+                                        <h3 class="side-nav-heading">Dissertation</h3>
                                         <div class="d-flex align-items-start">
-                                            <div class="nav flex-column nav-pills me-3" id="v-pills-tab3" role="tablist"
+                                            <div class="nav flex-column nav-pills side-nav-menu " id="v-pills-tab3" role="tablist"
                                                 aria-orientation="vertical">
                                                 <button class="nav-link active" id="v-pills-home-tab3"
                                                     data-bs-toggle="pill" data-bs-target="#v-pills-home3" type="button"
@@ -1386,6 +1394,7 @@
                                                     type="button" role="tab" aria-controls="v-pills-messages3"
                                                     aria-selected="false">Dissertation Reports</button>
                                             </div>
+                                        </div>
                                         </div>
                                     </div>
                                     <div class="col-md-9">
@@ -1539,9 +1548,7 @@
                                             <div class="tab-pane fade" id="v-pills-messages3" role="tabpanel"
                                                 aria-labelledby="v-pills-messages-tab3" tabindex="0">
                                                 <div class="cop-card">
-                                                    <p class="m-0">Hard copies of all dissertations are available in the SSLA
-                                                        Library
-
+                                                    <p class="m-0">Hard copies of all dissertations are available in the <a href="{{url('/ssla-library')}}" class="text_anchore_tag">SSLA Library</a>
                                                     </p>
                                                 </div>
                                             </div>
@@ -1556,8 +1563,10 @@
                             <div class="container">
                                 <div class="row">
                                     <div class="col-md-3">
+                                        <div class="side-nav-panel">
+                                        <h3 class="side-nav-heading">Seminar Paper</h3>
                                         <div class="d-flex align-items-start">
-                                            <div class="nav flex-column nav-pills me-3" id="v-pills-tab4" role="tablist"
+                                            <div class="nav flex-column nav-pills side-nav-menu " id="v-pills-tab4" role="tablist"
                                                 aria-orientation="vertical">
                                                 <button class="nav-link active" id="v-pills-home-tab4"
                                                     data-bs-toggle="pill" data-bs-target="#v-pills-home4" type="button"
@@ -1572,6 +1581,7 @@
                                                     type="button" role="tab" aria-controls="v-pills-messages4"
                                                     aria-selected="false">Seminar Papers</button>
                                             </div>
+                                        </div>
                                         </div>
                                     </div>
                                     <div class="col-md-9">

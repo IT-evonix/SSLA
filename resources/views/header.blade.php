@@ -801,8 +801,7 @@
                                                                                 </g>
                                                                             </svg>
                                                                         </div>
-                                                                        <div class="mega_menu_name_box">Thinking Research at
-                                                                            SSLA </div>
+                                                                        <div class="mega_menu_name_box">Research Across Disciplines at SSLA</div>
                                                                     </a>
                                                                 </div>
                                                                 <div class="megamenu_listing {{ request()->is('confluence-journal-interdisciplinary-studies') ? 'sub_header_menu_active' : '' }}">
@@ -1476,7 +1475,62 @@ document.addEventListener('DOMContentLoaded', function() {
         { title: "Physics (Minor)", path: "/course-physics", category: "Courses", keywords: ["physics", "quantum mechanics", "relativity", "thermodynamics", "science"] },
         { title: "Women & Gender Studies (Minor)", path: "/course-women-gender-studies", category: "Courses", keywords: ["women studies", "gender studies", "feminism", "masculinity", "sexuality"] },
         { title: "Integrated Biology (Minor)", path: "/course-integrated-biology", category: "Courses", keywords: ["biology", "genetics", "evolution", "ecology", "life science"] },
-        { title: "Peace & Conflict Studies (Minor)", path: "/course-peace-conflict-studies", category: "Courses", keywords: ["peace studies", "conflict resolution", "diplomacy", "international relations"] }
+        { title: "Peace & Conflict Studies (Minor)", path: "/course-peace-conflict-studies", category: "Courses", keywords: ["peace studies", "conflict resolution", "diplomacy", "international relations"] },
+
+        // Faculty
+        { title: "Dr. Shweta Sinha Deshpande - Director & Associate Professor", path: "/shweta-deshpande", category: "Faculty", keywords: ["shweta deshpande", "shweta sinha deshpande", "director", "associate professor"] },
+        { title: "Dr. Afshan Majid - Assistant Professor", path: "/afshan-majid", category: "Faculty", keywords: ["afshan majid", "assistant professor"] },
+        { title: "Dr. Gayatri Mendanha - Assistant Professor", path: "/gayatri-mendanha", category: "Faculty", keywords: ["gayatri mendanha", "assistant professor"] },
+        { title: "Mr. Nikhil Thorat - Assistant Professor", path: "/nikhil-thorat", category: "Faculty", keywords: ["nikhil thorat", "assistant professor"] },
+        { title: "Dr. Manjari Jonnalagadda - Assistant Professor", path: "/manjari-jonnalagadda", category: "Faculty", keywords: ["manjari jonnalagadda", "assistant professor"] },
+        { title: "Ms. Ananya Dutta - Assistant Professor", path: "/ananya-dutta", category: "Faculty", keywords: ["ananya dutta", "assistant professor"] },
+        { title: "Ms. Sakshi Juneja - Assistant Professor", path: "/sakshi-juneja", category: "Faculty", keywords: ["sakshi juneja", "assistant professor"] },
+        { title: "Dr. Sumithra Surendralal - Assistant Professor", path: "/sumithra-surendralal", category: "Faculty", keywords: ["sumithra surendralal", "assistant professor"] },
+        { title: "Dr. Richa Minocha - Associate Professor", path: "/richa-minocha", category: "Faculty", keywords: ["richa minocha", "associate professor"] },
+        { title: "Dr. Suchetana Banerjee - Assistant Professor", path: "/suchetana-banerjee", category: "Faculty", keywords: ["suchetana banerjee", "assistant professor"] },
+        { title: "Dr. Sulakshna Sen - Assistant Professor", path: "/faculty", category: "Faculty", keywords: ["sulakshna sen", "sulakshana sen", "assistant professor"] },
+        { title: "Dr. Vasudev Menon - Assistant Professor", path: "/vasudev-menon", category: "Faculty", keywords: ["vasudev menon", "assistant professor"] },
+        { title: "Dr. Kishori Kasat - Associate Professor", path: "/kishori-kasat", category: "Faculty", keywords: ["kishori kasat", "associate professor"] },
+        { title: "Mr. Uday Sinha - Assistant Professor", path: "/uday-sinha", category: "Faculty", keywords: ["uday sinha", "assistant professor"] },
+        { title: "Dr. Manoranjan Ghosh - Assistant Professor", path: "/facultydetails", category: "Faculty", keywords: ["manoranjan ghosh", "assistant professor"] },
+        { title: "Dr. Damini Kulkarni - Assistant Professor", path: "/damini-kulkarni", category: "Faculty", keywords: ["damini kulkarni", "assistant professor"] },
+        { title: "Dr. Gitanjali Roy - Assistant Professor", path: "/gitanjali-roy", category: "Faculty", keywords: ["gitanjali roy", "assistant professor"] },
+        { title: "Dr. Esha Prasad - Assistant Professor", path: "/esha-prasad", category: "Faculty", keywords: ["esha prasad", "assistant professor"] },
+        { title: "Dr. Debapriya Ganguly - Assistant Professor", path: "/debapriya-ganguly", category: "Faculty", keywords: ["debapriya ganguly", "assistant professor"] },
+        { title: "Dr. Anurupa Ghatge - Assistant Professor", path: "/anurupa-ghatge", category: "Faculty", keywords: ["anurupa ghatge", "anurupa r ghatge", "assistant professor"] },
+        { title: "Ms. Atiya Fatima - Adjunct Faculty", path: "/atiya-fatima", category: "Faculty", keywords: ["atiya fatima", "atiya fathima", "adjunct faculty"] },
+        { title: "Dr. Renu Vinod - Adjunct Faculty", path: "/renu-vinod", category: "Faculty", keywords: ["renu vinod", "adjunct faculty"] },
+        { title: "Ms. Karishma Modi - Adjunct Faculty", path: "/karishma-modi", category: "Faculty", keywords: ["karishma modi", "adjunct faculty"] },
+        { title: "Dr. Aditi Athreya - Assistant Professor", path: "/aditi-athreya", category: "Faculty", keywords: ["aditi athreya", "assistant professor"] },
+        { title: "Dr. Silvia Fernandes - Assistant Professor", path: "/silvia-fernandes", category: "Faculty", keywords: ["silvia fernandes", "assistant professor"] },
+        { title: "Dr. Abhik Bhattacharya - Assistant Professor", path: "/abhik-bhattacharya", category: "Faculty", keywords: ["abhik bhattacharya", "assistant professor"] },
+
+        // Staff
+        { title: "Anju Badhe - Administrative Officer", path: "/staff", category: "Staff", keywords: ["anju badhe", "administrative officer"] },
+        { title: "Milind Rane - System Administrator", path: "/staff", category: "Staff", keywords: ["milind rane", "system administrator"] },
+        { title: "Mrs. Smita Kadam - Library Incharge", path: "/staff", category: "Staff", keywords: ["smita kadam", "library incharge"] },
+        { title: "Ranjeet Chavan - Officer", path: "/staff", category: "Staff", keywords: ["ranjeet chavan", "officer"] },
+        { title: "Rahul Ovhal - Sr. Coordinator", path: "/staff", category: "Staff", keywords: ["rahul ovhal", "sr coordinator", "senior coordinator"] },
+        { title: "Nisha Mahajan - Officer", path: "/staff", category: "Staff", keywords: ["nisha mahajan", "officer"] },
+        { title: "Ms. Kavita Iyer - Academic Supervisor", path: "/staff", category: "Staff", keywords: ["kavita iyer", "academic supervisor"] },
+        { title: "Mrs. Suvarna Pawar - Sr. Coordinator", path: "/staff", category: "Staff", keywords: ["suvarna pawar", "sr coordinator", "senior coordinator"] },
+        { title: "Mrs. Shubhangi Sayaji - Coordinator", path: "/staff", category: "Staff", keywords: ["shubhangi sayaji", "coordinator"] },
+        { title: "Ms. Sneha Parte - Coordinator", path: "/staff", category: "Staff", keywords: ["sneha parte", "coordinator"] },
+        { title: "Aroop Banerjee - PA to Director", path: "/staff", category: "Staff", keywords: ["aroop banerjee", "pa to director"] },
+        { title: "Yogesh Patil - Coordinator-IT", path: "/staff", category: "Staff", keywords: ["yogesh patil", "coordinator it", "it coordinator"] },
+        { title: "Mahesh Patil - Library Assistant", path: "/staff", category: "Staff", keywords: ["mahesh patil", "library assistant"] },
+        { title: "Ms. Sharmishtha Kasmalkar - Coordinator", path: "/staff", category: "Staff", keywords: ["sharmishtha kasmalkar", "coordinator"] },
+        { title: "Ms. Priyanka Rajput - Assistant Coordinator", path: "/staff", category: "Staff", keywords: ["priyanka rajput", "assistant coordinator"] },
+        { title: "Nikhil Ranpise - Sr. Office Assistant", path: "/staff", category: "Staff", keywords: ["nikhil ranpise", "sr office assistant"] },
+        { title: "Suryakant Shinde - Sr. Office Assistant", path: "/staff", category: "Staff", keywords: ["suryakant shinde", "sr office assistant"] },
+        { title: "Sanjay Londhe - Library Attendant", path: "/staff", category: "Staff", keywords: ["sanjay londhe", "library attendant"] },
+        { title: "Mayur Gawade - Sr. Office Attendant", path: "/staff", category: "Staff", keywords: ["mayur gawade", "sr office attendant"] },
+        { title: "Sagar Surve - Office Attendant", path: "/staff", category: "Staff", keywords: ["sagar surve", "office attendant"] },
+        { title: "Abhijit Dabhekar - Office Attendant", path: "/staff", category: "Staff", keywords: ["abhijit dabhekar", "office attendant"] },
+        { title: "Sudam Rawate - Office Attendant", path: "/staff", category: "Staff", keywords: ["sudam rawate", "office attendant"] },
+        { title: "Vijaya Nikhare - Supervisor", path: "/staff", category: "Staff", keywords: ["vijaya nikhare", "supervisor"] },
+        { title: "Ravindra Gondhali - Senior Accounts Assistant", path: "/staff", category: "Staff", keywords: ["ravindra gondhali", "senior accounts assistant"] },
+        { title: "Pranay P. Kuruse - Office Attendant", path: "/staff", category: "Staff", keywords: ["pranay kuruse", "pranay p kuruse", "office attendant"] }
     ];
 
     // Popular links displayed when input is empty
