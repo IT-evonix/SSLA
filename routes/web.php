@@ -118,14 +118,14 @@ Route::get('rap-admission', function () {
     return view('/admissions/rap-admission', ['data_arr' => $data_arr]);
 })->name('admissions.rap-admission');
 
-Route::get('deeksharambh-2025', function () {
+Route::get('deeksharambh', function () {
     $data_arr = array();
     $data_arr['title'] = "Deeksharambh 2025 | Liberal Arts & Science College Pune";
     $data_arr['keywords'] = "BA in Liberal Arts, bsc liberal arts, liberal arts courses";
     $data_arr['description'] = "Deeksharambh 2025 at SSLA Pune welcomes new BA and BSc Liberal Arts and Science students, introducing courses, campus culture, faculty, and academic programs.";
-    $data_arr['canonical'] = "https://www.ssla.edu.in/deeksharambh-2025";
-    return view('/admissions/deeksharambh-2025', ['data_arr' => $data_arr]);
-})->name('admissions.deeksharambh-2025');
+    $data_arr['canonical'] = "https://www.ssla.edu.in/deeksharambh";
+    return view('/admissions/deeksharambh', ['data_arr' => $data_arr]);
+})->name('admissions.deeksharambh');
 
 Route::get('set-admission', function () {
     $data_arr = array();

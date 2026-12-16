@@ -3623,3 +3623,44 @@ span.badge {
 .eligibility_main .eligibility_intro_para {
     text-align: left;
 }
+
+/* Deeksharambh page only: day-wise induction & orientation programme tables */
+.deeksharambh_table_section .day_table_wrap + .day_table_wrap {
+    margin-top: 40px;
+}
+
+.deeksharambh_table_section .day_table_heading {
+    margin: 0 0 16px 0;
+    font-family: 'Roboto-Bold';
+    font-size: 21px;
+    color: var(--color-black);
+    text-align: left;
+}
+
+.deeksharambh_table_section .day_table_note {
+    margin: 0 0 10px 0;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--color-black);
+    text-align: left;
+}
+
+.deeksharambh_table_section .day_table {
+    margin-bottom: 0;
+}
+
+.deeksharambh_table_section .orientation_program_end {
+    margin-top: 20px;
+    text-align: center;
+    font-family: 'Roboto-Medium';
+    color: var(--color-black);
+}
+
+.deeksharambh_table_section .orientation_program_end p {
+    margin: 0 0 6px 0;
+    font-size: 15px;
+}
+
+.deeksharambh_table_section .orientation_program_end p:last-child {
+    margin-bottom: 0;
+}

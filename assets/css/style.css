@@ -4867,6 +4867,149 @@
       text-align: justify;
   }
 
+  /* Programme structure page: two boxes side by side using CSS grid */
+  .program_structure_main .program_structure_boxes_grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+  }
+
+  .program_structure_main .program_structure_box_item {
+      display: flex;
+      flex-direction: column;
+      padding-top: 60px;
+  }
+
+  .program_structure_main .program_structure_box_item>.student_research_databox {
+      flex: 1;
+  }
+
+  @media (max-width: 991.98px) {
+      .program_structure_main .program_structure_boxes_grid {
+          grid-template-columns: 1fr;
+          gap: 0px;
+      }
+  }
+
+  /* Majors and Minors buttons */
+  .majors_minors_band {
+      background-color: #f5f5f5;
+      /* margin: 40px 0 0 0; */
+      padding: 45px 0 55px 0;
+  }
+
+  .majors_minors_wrap {
+      display: grid;
+      grid-template-columns: 3fr 1px 2fr;
+      gap: 44px;
+      align-items: stretch;
+  }
+
+  .majors_minors_divider {
+      width: 1px;
+      background-color: #007382;
+  }
+
+  .majors_minors_heading {
+      font-family: 'Roboto-Bold';
+      font-size: 24px;
+      line-height: 1.1;
+      color: #EC3536;
+      text-align: center;
+      margin: 0 0 30px 0;
+  }
+
+  .majors_minors_grid {
+      display: grid;
+      grid-auto-flow: column;
+      gap: 15px;
+  }
+
+  .majors_minors_grid_major,
+  .majors_minors_grid_minor {
+      grid-template-rows: repeat(5, 1fr);
+  }
+
+  .majors_minors_btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      min-height: 80px;
+      padding: 12px 14px;
+      background-color: #007382;
+      color: #ffffff;
+      border-radius: 12px;
+      font-family: 'Roboto-Bold';
+      font-size: 18px;
+      line-height: 1.2;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+  }
+
+  .majors_minors_btn:hover,
+  .majors_minors_btn:focus {
+      background-color: #EC3536;
+      color: #ffffff;
+      text-decoration: none;
+  }
+
+  .majors_minors_btn_sub {
+      font-family: 'Roboto-Regular';
+      font-size: 15px;
+      line-height: 1.2;
+      margin-top: 2px;
+  }
+
+  @media (max-width: 1199.98px) {
+      .majors_minors_wrap {
+          gap: 30px;
+      }
+
+      .majors_minors_btn {
+          font-size: 16px;
+      }
+  }
+
+  @media (max-width: 991.98px) {
+      .majors_minors_wrap {
+          grid-template-columns: 1fr;
+          gap: 40px;
+      }
+
+      .majors_minors_divider {
+          display: none;
+      }
+
+      .majors_minors_grid {
+          grid-auto-flow: row;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          grid-template-rows: none;
+      }
+  }
+
+  @media (max-width: 575.98px) {
+      .majors_minors_band {
+          margin: 30px 0 0 0;
+          padding: 30px 0 40px 0;
+      }
+
+      .majors_minors_heading {
+          margin: 0 0 20px 0;
+      }
+
+      .majors_minors_grid {
+          grid-template-columns: 1fr;
+          gap: 10px;
+      }
+
+      .majors_minors_btn {
+          min-height: 62px;
+          font-size: 16px;
+      }
+  }
+
   /* Program structure page ends  */
   /* Academic bank of credit page start  */
 
@@ -7727,6 +7870,31 @@
       padding: 60px 0 0 0;
   }
 
+  .my_deeksha_firstbox {
+    display: grid;
+    grid-template-columns: 0.6fr 1fr;
+    gap: 60px;
+    align-items: center;
+    margin: 0 0 40px 0;
+}
+
+.my_deeksha_firstbox_left img {
+    border-radius: 20px;
+}
+
+.new_deeksha_third_section {
+    padding: 40px 0 0 0;
+}
+
+.new_deeksha_third_section .new_deeksha_content_mainbox {
+    padding: 0 0 0 0;
+}
+
+.prg_st_imgbox {
+    margin: 40px 0;
+    display: flex;
+    justify-content: center;
+}
   /*============== Media quiry start   ================*/
   @media (min-width: 1400px) and (max-width: 1440px) {
       .header_banner_section {
@@ -8044,6 +8212,10 @@
               height: 50px;
           }
       }
+
+      .student_research_databox_heading {
+        font-size: 18px;
+    }
   }
 
   @media (max-width: 1199.98px) {

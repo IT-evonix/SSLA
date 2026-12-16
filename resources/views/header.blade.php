@@ -401,8 +401,8 @@
                                                                         <div class="mega_menu_name_box">Life After SSLA</div>
                                                                     </a>
                                                                 </div>
-                                                                <div class="megamenu_listing {{ request()->is('deeksharambh-2025') ? 'sub_header_menu_active' : '' }}">
-                                                                    <a href="{{url('/deeksharambh-2025')}}">
+                                                                <div class="megamenu_listing {{ request()->is('deeksharambh') ? 'sub_header_menu_active' : '' }}">
+                                                                    <a href="{{url('/deeksharambh')}}">
                                                                         <div class="mega_menu_icon_box">
                                                                             <svg width="14" height="14" x="0" y="0"
                                                                                 viewBox="0 0 24 24">
@@ -416,7 +416,7 @@
                                                                             </svg>
                                                                         </div>
                                                                         <div class="mega_menu_name_box">Induction and
-                                                                            Orientation–DEEKSHARAMBH 2025</div>
+                                                                            Orientation–DEEKSHARAMBH</div>
                                                                     </a>
                                                                 </div>
                                                             </div>
@@ -471,7 +471,7 @@
                                                                     </a>
                                                                 </div>
                                                                 <div class="megamenu_listing">
-                                                                    <a href="https://www.siu.edu.in/programmes#gAttribute"
+                                                                    <a href="https://www.siu.edu.in/academics/overview#graduate_attributes"
                                                                         target="_blank">
                                                                         <div class="mega_menu_icon_box">
                                                                             <svg width="14" height="14" x="0" y="0"
