@@ -27,17 +27,17 @@
                 <div class="col-lg-12">
                     <div class="life_after_ssla_mainbox">
                         <div class="life_after_ssla_contentbox">
-                            <div class="pull_quote_box pt-0">
+                            <!-- <h3 class="h3_inner_heading">Skills That Travel Across Careers</h3> -->
+                            <p class="m-0">
+                                A liberal arts education prepares graduates to move across professions and career paths. At SSLA, the combination of Core Courses and Electives encourages broad, interdisciplinary thinking, while Majors and Minors provide in-depth knowledge of specific disciplines. Our graduates develop the ability to think critically, ask meaningful questions, connect ideas across disciplines and navigate complexity. These transferable skills remain valuable across professions and different stages of life, helping graduates adapt to a rapidly changing world. Internships, fieldwork and experiential learning further prepare students to enter the professional world with confidence, intellectual curiosity and a sense of social responsibility.
+                            </p>
+                            <div class="pull_quote_box">
                                 <div class="pull_quote_line"></div>
                                 <p class="m-0">
                                     Life after SSLA is about <span>building meaningful careers and lives grounded in reflection, adaptability, and purpose</span>.
                                 </p>
                             </div>
-                            <h3 class="h3_inner_heading">Skills That Travel Across Careers</h3>
-                            <p>A liberal arts education prepares graduates to move across professions and career paths. At SSLA, the combination of Core Courses and Electives encourages broad, interdisciplinary thinking, while Majors and Minors provide in-depth knowledge of specific disciplines.</p>
-                            <p>Our graduates develop the ability to think critically, ask meaningful questions, connect ideas across disciplines and navigate complexity. These transferable skills remain valuable across professions and different stages of life, helping graduates adapt to a rapidly changing world.</p>
-                            <p>Internships, fieldwork and experiential learning further prepare students to enter the professional world with confidence, intellectual curiosity and a sense of social responsibility.</p>
-                            <h3 class="h3_inner_heading">Further Study, Around the World</h3>
+                            <!-- <h3 class="h3_inner_heading">Further Study, Around the World</h3> -->
                             <p>Many SSLA graduates pursue higher education in India and abroad. Their academic pathways include postgraduate degrees and PhD programmes across both discipline-specific and interdisciplinary fields. The academic foundation at SSLA prepares students to explore diverse areas of advanced study.</p>
                             <p><strong>Institutions where SSLA graduates have pursued further studies include:</strong></p>
                             <div class="new_three_column_list">
@@ -82,7 +82,7 @@
                                     <li>Entrepreneurship</li>
                                 </ul>
                             </div>
-                            <p class="mt-3"><strong>Organisations where SSLA graduates have worked include:</strong></p>
+                            <p class="mt-5"><strong>Organisations where SSLA graduates have worked include:</strong></p>
                             <div class="new_three_column_list">
                                 <div class="custom_listing">
                                     <ul>
@@ -111,7 +111,7 @@
                                     </ul>
                                 </div>
                             </div>
-                            <h3 class="h3_inner_heading mt-3">Built for Flexibility, Not One Path</h3>
+                            <!-- <h3 class="h3_inner_heading mt-3">Built for Flexibility, Not One Path</h3> -->
                             <p class="m-0">Life after SSLA is marked by flexibility and lifelong learning. Graduates may explore multiple roles over time, combining professional work with creative pursuits, entrepreneurship or civic engagement. A liberal arts education does not prepare students for just one career; it equips them with the knowledge, skills and adaptability to shape their own paths.</p>
                         </div>
                     </div>

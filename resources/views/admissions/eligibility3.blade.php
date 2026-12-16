@@ -22,7 +22,7 @@
             <div class="row">
                 <div class="col-lg-12">
                     <h1 class="inner__red_heading inner_above_para_heading">Eligibility</h1>
-                    <p class="inner_below_heading_para">
+                    <p class="inner_below_heading_para eligibility_intro_para">
                         Applicants must meet the eligibility requirements based on their qualifying examination, as
                         outlined below:
                     </p>

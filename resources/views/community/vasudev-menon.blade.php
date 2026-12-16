@@ -241,10 +241,9 @@
                         class="header-icon">
                     <h4 class="section-title">Research Interests</h4>
                 </div>
-                <ul class="research-list">
-                    <ul>
-                        <li>
-                            <strong>Biological Individuality</strong>
+                <ul class="research-list research-list-nested">
+                    <li>
+                        <strong>Biological Individuality</strong>
                             <ul>
                                 <li>Process relational ontology of biological phenomena</li>
                                 <li>Metaphysics of immunology and infection biology</li>
@@ -267,7 +266,6 @@
 
                             </ul>
                         </li>
-                    </ul>
                 </ul>
             </div>
             <!-- AWARDS -->

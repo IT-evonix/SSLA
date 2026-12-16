@@ -266,7 +266,7 @@
                                                                                 <tr>
                                                                                     <td>
                                                                                         Closing date for
-                                                                                        <ul class="rap-note-list">
+                                                                                        <div class="rap-note-list">
                                                                                             <ul class="my_sub_list">
                                                                                                 <li>Paid registrations</li>
                                                                                                 <li>Completion of form</li>
@@ -281,7 +281,7 @@
                                                                                                 <li>Opt for PI dates</li>
                                                                                                 <li>Payment of registration fee</li>
                                                                                             </ul>
-                                                                                        </ul>
+                                                                                        </div>
                                                                                     </td>
                                                                                     <td>
                                                                                         Thursday, 11th June 2026

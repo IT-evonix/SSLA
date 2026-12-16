@@ -367,8 +367,8 @@
                                                                         </div>
                                                                     </a>
                                                                 </div>
-                                                                <div class="megamenu_listing {{ request()->is('education-loans3') ? 'sub_header_menu_active' : '' }}">
-                                                                    <a href="{{url('/education-loans3')}}">
+                                                                <div class="megamenu_listing {{ request()->is('education-loans') ? 'sub_header_menu_active' : '' }}">
+                                                                    <a href="{{url('/education-loans')}}">
                                                                         <div class="mega_menu_icon_box">
                                                                             <svg width="14" height="14" x="0" y="0"
                                                                                 viewBox="0 0 24 24">
@@ -1418,7 +1418,7 @@ document.addEventListener('DOMContentLoaded', function() {
         { title: "Admissions Process (SET)", path: "/set-admission", category: "Admissions", keywords: ["admissions", "set exam", "entrance test", "apply", "registration", "admission process"] },
         { title: "Rolling Admission Process (RAP)", path: "/rap-admission", category: "Admissions", keywords: ["rap", "rolling admission", "admissions", "apply", "dates", "schedule"] },
         { title: "Eligibility Criteria", path: "/eligibility3", category: "Admissions", keywords: ["eligibility", "requirements", "criteria", "admission rules", "academic requirement"] },
-        { title: "Education Loans & Scholarships", path: "/education-loans3", category: "Admissions", keywords: ["education loans", "loan", "bank loan", "scholarship", "financial aid"] },
+        { title: "Education Loans & Scholarships", path: "/education-loans", category: "Admissions", keywords: ["education loans", "loan", "bank loan", "scholarship", "financial aid"] },
         { title: "Career Options after SSLA", path: "/career-options3", category: "Admissions", keywords: ["career options", "careers", "jobs", "life after ssla", "placements", "future"] },
         { title: "International Students Admissions", path: "/international-student", category: "Admissions", keywords: ["international students", "nri", "foreign nationals", "fn", "oci", "admissions"] },
         { title: "Admission Webinars", path: "/admissions-webinar", category: "Admissions", keywords: ["webinar", "seminar", "online session", "information session", "admissions info"] },

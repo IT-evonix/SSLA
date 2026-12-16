@@ -2417,7 +2417,7 @@
                                             <h2><span>SSLA</span> Speaks</h2>
                                         </div>
                                         <h3 class="our_blog_heading">
-                                            Our Blogs
+                                            Our Blog
                                         </h3>
                                     </div>
                                 </div>
@@ -2432,21 +2432,7 @@
                                     </p>
                                 </div>
                                 <div class="my_btnbox">
-                                    <a href="">
-                                        <div class="my_btn_namebox">Explore Blogs</div>
-                                        <div class="my_btn_iconbox">
-                                            <svg width="15" height="15" x="0" y="0" viewBox="0 0 24 24">
-                                                <g
-                                                    transform="matrix(1.500000000000001,0,0,1.500000000000001,-5.995321035385141,-6.004678726196296)">
-                                                    <path fill="#007382" fill-rule="evenodd"
-                                                        d="M4.47 18.47a.75.75 0 1 0 1.06 1.06L18.25 6.81V17a.75.75 0 0 0 1.5 0V4.25H7a.75.75 0 0 0 0 1.5h10.19z"
-                                                        clip-rule="evenodd" opacity="1" data-original="#000000"
-                                                        class="">
-                                                    </path>
-                                                </g>
-                                            </svg>
-                                        </div>
-                                    </a>
+                                    <p class="blog_coming_soon">Coming soon.</p>
                                 </div>
                             </div>
                             <div class="blog_rightbox">

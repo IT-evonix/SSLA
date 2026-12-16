@@ -1651,16 +1651,17 @@
                                                                     </ul>
                                                                 </li>
                                                                 <li>Each step of the process is graded. The format for
-                                                                    grading is as follows:</li>
-                                                                <ul>
-                                                                    <li>Attendance & Participation - 20 points</li>
-                                                                    <li>Abstract - 5 points</li>
-                                                                    <li>Draft 1 - 10 points</li>
-                                                                    <li>Draft 2 - 15 points</li>
-                                                                    <li>Final paper - 25 points</li>
-                                                                    <li>Proof of publication - 25 points</li>
-                                                                    <li>TOTAL: 100 points</li>
-                                                                </ul>
+                                                                    grading is as follows:
+                                                                    <ul class="my_sub_list">
+                                                                        <li>Attendance & Participation - 20 points</li>
+                                                                        <li>Abstract - 5 points</li>
+                                                                        <li>Draft 1 - 10 points</li>
+                                                                        <li>Draft 2 - 15 points</li>
+                                                                        <li>Final paper - 25 points</li>
+                                                                        <li>Proof of publication - 25 points</li>
+                                                                        <li>TOTAL: 100 points</li>
+                                                                    </ul>
+                                                                </li>
                                                                 <li>The grading scheme for the publication stipulation
                                                                     is as follows:
                                                                     <ul class="my_sub_list">
