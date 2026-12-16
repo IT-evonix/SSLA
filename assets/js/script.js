@@ -51,7 +51,7 @@ $('.home_event').owlCarousel({
     loop: true,
     dots: true,
     center: true,
-    nav: false,
+    nav: true,
     dotsEach: 1,
      autoplay: true,
     autoplayTimeout: 6000,
@@ -70,6 +70,9 @@ $('.home_event').owlCarousel({
           items: 3
         }
     },
+    navText: ["<img src='assets/images/home/prev-icon-white.svg'>",
+        "<img src='assets/images/home/next-icon-white.svg'>"
+    ]
   }); 
 $('.home_team').owlCarousel({
     loop: true,

@@ -82,14 +82,14 @@ Route::get('newsnevents', function () {
 
 ///////// Admissions Routes Start //////////
 
-Route::get('education-loans3', function () {
+Route::get('education-loans', function () {
     $data_arr = array();
     $data_arr['title'] = "Education Loans | Liberal Arts and Science College Pune";
     $data_arr['keywords'] = "BA in Liberal Arts, bsc liberal arts, bachelor degree in liberal arts and sciences";
     $data_arr['description'] = "SSLA Pune provides education loan guidance for BA and BSc Liberal Arts and Science degrees, helping students plan finances and access institutional support.";
-    $data_arr['canonical'] = "https://www.ssla.edu.in/education-loans3";
-    return view('/admissions/education-loans3', ['data_arr' => $data_arr]);
-})->name('admissions.education-loans3');
+    $data_arr['canonical'] = "https://www.ssla.edu.in/education-loans";
+    return view('/admissions/education-loans', ['data_arr' => $data_arr]);
+})->name('admissions.education-loans');
 
 Route::get('career-options3', function () {
     $data_arr = array();

@@ -39,7 +39,7 @@
                             <td>17th January 2026</td>
                             <td>Saturday</td>
                             <td>3.00 pm – 5.00 pm</td>
-                            <td>Admissions @ SSLA</td>
+                            <td>Admissions At SSLA</td>
                             <td>
                                 <a href="https://zoom.us/meeting/register/G-gRk8_TTJS6C8ioRtsnfg#/registration"
                                     class="webinar_btn" target="_blank" rel="noopener noreferrer">
@@ -52,7 +52,7 @@
                             <td>21st February 2026</td>
                             <td>Saturday</td>
                             <td>3.00 pm – 5.00 pm</td>
-                            <td>Liberal Arts @ SSLA</td>
+                            <td>Liberal Arts At SSLA</td>
                             <td>
                                 <a href="https://zoom.us/meeting/register/F-qMiOtqRVim3ZsAc9Y23Q" class="webinar_btn"
                                     target="_blank" rel="noopener noreferrer">
@@ -65,7 +65,7 @@
                             <td>4th April 2026</td>
                             <td>Saturday</td>
                             <td>3.00 pm – 5.00 pm</td>
-                            <td>Student Life @ SSLA</td>
+                            <td>Student Life At SSLA</td>
                             <td>
                                 <a href="https://zoom.us/meeting/register/7SvkrXRLSvul7gDvZwCSaQ" class="webinar_btn"
                                     target="_blank" rel="noopener noreferrer">
@@ -140,7 +140,7 @@
                             </svg>
                         </div>
                         <div class="academic_bank_of_credit_namebox">
-                            Liberal Arts @SSLA - 8th Mar, 2025
+                            Liberal Arts At SSLA - 8th Mar, 2025
                         </div>
                     </div>
                 </a>

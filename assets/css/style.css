@@ -63,7 +63,7 @@
   }
 
   html {
-    font-size: var(--font-size-base);
+      font-size: var(--font-size-base);
       /* font-size: clamp(14px, 1.5vw, 16px); */
       /* scroll-behavior: smooth; */
   }
@@ -485,23 +485,23 @@
   }
 
   .side-nav-heading {
-    font-family: 'Roboto-Bold';
-    font-size: 18px;
-    color: var(--color-black);
-    margin: 0 0 20px 0;
-    padding: 16px;
-    background: #f5f5f5;
-    border-radius: 8px 8px 0px 0px;
-}
+      font-family: 'Roboto-Bold';
+      font-size: 18px;
+      color: var(--color-black);
+      margin: 0 0 20px 0;
+      padding: 16px;
+      background: #f5f5f5;
+      border-radius: 8px 8px 0px 0px;
+  }
 
-.side-nav-panel .nav-pills .nav-link {
-    padding: 0 0 0 32px !important;
-}
+  .side-nav-panel .nav-pills .nav-link {
+      padding: 0 0 0 32px !important;
+  }
 
-.side-nav-panel .nav-pills {
-    padding: 0 16px 16px 16px;
-    border: 0;
-}
+  .side-nav-panel .nav-pills {
+      padding: 0 16px 16px 16px;
+      border: 0;
+  }
 
   .side-nav-menu {
       border: none;
@@ -1221,6 +1221,25 @@
           margin-bottom: 1rem;
       }
 
+      .owl-carousel .owl-nav {
+          display: flex;
+          justify-content: center;
+          gap: 15px;
+          /* Keep the same visual 20px gap as the Team SSLA slider.
+             The centred slide is scaled 1.3x and overflows the stage by
+             ~3.75vw (0.15 x 4/3 image height), so offset that + the
+             stage padding (5rem) to land the arrows back under the slide. */
+          margin: calc(3.75vw - 60px) 0 0 0;
+      }
+
+      .owl-prev:hover img {
+          content: url('../images/home/prev-icon-green.svg');
+      }
+
+      .owl-next:hover img {
+          content: url('../images/home/next-icon-green.svg');
+      }
+
       .owl-item.active.center {
           /* border: 10px solid #fff; */
           position: relative;
@@ -1309,6 +1328,13 @@
           display: flex;
           justify-content: center;
           margin: 20px 0 0 0;
+      }
+
+      .our_blog_leftbox .blog_coming_soon {
+          color: var(--color-red);
+          font-family: var(--font-medium);
+          font-size: 0.875rem;
+          margin: 0;
       }
 
       .our_blog_leftbox .our_blog_parabox p {
@@ -2915,7 +2941,7 @@
           display: grid;
           grid-template-columns: 1fr 1fr 1fr 1fr;
           padding: 1.875rem;
-          border: 1px solid #E9E5FF;
+          border: 1px solid var(--color-red);
           border-radius: 12px;
           align-items: center;
       }
@@ -2923,10 +2949,13 @@
       .eligibility_cancel_listing_box {
           padding: 0 1.25rem;
           text-align: center;
+          height: 100%;
+          display: flex;
+          align-items: center;
       }
 
       .eligibility_cancel_listing_box:not(:last-child) {
-          border-right: 2px solid #dedede;
+          border-right: 2px solid var(--color-red);
       }
 
       .eligibility_cancel_listing_box p {
@@ -7121,6 +7150,7 @@
   }
 
   @media (max-width: 767.98px) {
+
       .internationlisation_main .internationalisation_first_section,
       .internationlisation_main .internationalisation_secondbox,
       .internationlisation_main .internationalisation_thirdbox,
@@ -7683,13 +7713,18 @@
           padding: 60px 0;
       }
 
+      .owl-carousel .owl-nav {
+          /* 60px stage padding instead of the homepage's 5rem */
+          margin: calc(3.75vw - 40px) 0 0 0;
+      }
+
       &::after {
           display: none;
       }
   }
 
   .literary_festival_card_section {
-    padding: 60px 0 0 0;
+      padding: 60px 0 0 0;
   }
 
   /*============== Media quiry start   ================*/
@@ -9308,6 +9343,12 @@
           }
       }
 
+      /* Stage padding is removed on mobile, so the arrows sit in normal flow */
+      .event_section .owl-carousel .owl-nav,
+      .event_section.innerpaes_event_sections .owl-carousel .owl-nav {
+          margin: 20px 0 0 0;
+      }
+
       .our_blog_section {
           .our_blog_mainbox {
               grid-template-columns: 1fr;
@@ -10037,7 +10078,7 @@
       line-height: 21px;
   }
 
-  .course_breadcrumb .breadcrumb-item + .breadcrumb-item::before {
+  .course_breadcrumb .breadcrumb-item+.breadcrumb-item::before {
       content: "\203A";
       color: #757575;
       padding: 0 8px;
@@ -10115,6 +10156,7 @@
   }
 
   @media (max-width: 767.98px) {
+
       /* breadcrumb: fits on one row, wraps to a second row when it is too long */
       .course_breadcrumb {
           margin-bottom: 14px;
