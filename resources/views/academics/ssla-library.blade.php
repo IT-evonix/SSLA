@@ -20,12 +20,37 @@
         <div class="container">
             <div class="row">
                 <div class="col-lg-12">
-                    <h1 class="inner__red_heading">About Library</h1>
+                    <h1 class="inner__red_heading">SSLA Library</h1>
                 </div>
             </div>
             <div class="row">
                 <div class="col-lg-12">
-                    <div class="lab_mission_box">
+                    <p>
+                        <strong>
+                            SSLA library is a true Learning Resource Center, which will provide latest literature and
+                            other learning aids and information on all topics, as required by Students and Teachers of
+                            the Institute.
+                        </strong>
+                    </p>
+                    <p>
+                        The library has an extensive collection of books covering all Subject like Social Science,
+                        information technology, Mathematics, G.K, Fictions, biography, Auto biography, Music, Art,
+                        Dictionary, Encyclopedia, etc. The Periodical section is also vital source for academic research
+                        & Current information. Also some newspapers, DVD & CD’s are available in library.
+                    </p>
+                    <p>
+                        The SSLA Pune library has a large reading hall and study spaces equipped with computers. There
+                        is also study / discussion tables which can be used for group work sessions. The library houses
+                        a Digital library inside the library premises where students and faculty members can browse
+                        varied databases such as CMIE, Project Muse, ProQuest, and Manupatra and centrally subscribed
+                        other online resources.
+                    </p>
+                    <p class="m-0">
+                        The library is fully automated using KOHA software. KOHA is a true enterprise-class Integrated
+                        Library System with comprehensive functionality including basic and advanced options. It
+                        supports full text searching with enhanced catalogue display.
+                    </p>
+                    <!-- <div class="lab_mission_box">
                         <div class="lab_mission_box_left">
                             <div class="lab_mission_box_qoute">
                                 <svg width="35" height="35" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M125.887 235.044c4.497-34.094 34.635-64.954 89.763-91.846l9.927-4.843-40.699-75.14-9.188 4.657C59.111 126.967 0 210.482 0 316.1c0 36.442 11.568 67.916 34.385 93.55 23.137 25.991 51.215 39.17 83.46 39.17 28.973 0 53.541-10.317 73.021-30.668 19.353-20.22 29.166-45.335 29.166-74.649 0-27.7-9.912-52.386-29.461-73.372-17.242-18.511-38.968-30.286-64.684-35.087m49.683 168.467c-15.546 16.241-34.428 24.135-57.725 24.135-26.305 0-48.431-10.492-67.642-32.075-19.534-21.944-29.03-47.939-29.03-79.472 0-48.407 13.631-92.11 40.512-129.893 25.649-36.049 64.119-67.876 114.44-94.7l20.389 37.642c-61.32 32.134-92.389 70.762-92.389 114.924v9.456l9.395 1.064c25.308 2.865 45.441 12.668 61.558 29.97 16.001 17.178 23.78 36.459 23.78 58.94.001 24.008-7.618 43.636-23.288 60.009M413.206 235.075c4.443-34.122 34.333-64.998 89.019-91.893l9.775-4.807-39.688-75.194-9.279 4.682C345.921 126.955 286.541 210.474 286.541 316.1c0 36.465 11.716 67.956 34.821 93.597 23.393 25.959 51.587 39.122 83.806 39.122 29.009 0 53.464-10.337 72.685-30.725 19.056-20.212 28.719-45.308 28.719-74.592 0-27.701-9.912-52.387-29.459-73.372-17.207-18.471-38.671-30.236-63.907-35.055m49.243 168.494c-15.277 16.202-34.012 24.078-57.281 24.078-26.331 0-48.599-10.507-68.077-32.123-19.769-21.938-29.378-47.917-29.378-79.424 0-48.399 13.693-92.095 40.693-129.874 25.763-36.041 64.399-67.863 114.934-94.684l19.836 37.584c-60.878 32.145-91.725 70.781-91.725 114.947v9.435l9.371 1.082c24.788 2.861 44.674 12.665 60.799 29.973 16.001 17.177 23.778 36.456 23.778 58.94.001 24.038-7.507 43.687-22.95 60.066" fill="#007382" opacity="1" data-original="#000000"></path></g></svg>
@@ -48,7 +73,7 @@
                                 The library is fully automated using KOHA software. KOHA is a true enterprise-class Integrated Library System with comprehensive functionality including basic and advanced options. It supports full text searching with enhanced catalogue display.
                             </p>
                         </div>
-                    </div>
+                    </div> -->
                 </div>
             </div>
             <!-- old tabbing code start  -->
@@ -891,8 +916,7 @@
                                     R&D organizations, medical hospitals, etc.
                                 </p>
                                 <p class="m-0">
-                                    <a href="https://delnet.in/index.html"
-                                        target="_blank">delnet.in/index.html</a>
+                                    <a href="https://delnet.in/index.html" target="_blank">delnet.in/index.html</a>
                                 </p>
                             </div>
                         </div>
@@ -1182,10 +1206,12 @@
     <section class="lab_collection_section">
         <div class="container">
             <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <h2 class="inner__red_heading">Collections</h2>
-                    <p class="text-center">
-                        SSLA Pune Library is well-equipped with a rich collection of books, journals, magazines, and Audiovisual resources. In addition to the institutionally subscribed resources, library users also have access to the resources of the Central Library.
+                <div class="col-lg-12">
+                    <h2 class="inner__subheading">Collections</h2>
+                    <p>
+                        SSLA Pune Library is well-equipped with a rich collection of books, journals, magazines, and
+                        Audiovisual resources. In addition to the institutionally subscribed resources, library users
+                        also have access to the resources of the Central Library.
                     </p>
                 </div>
             </div>
@@ -1194,55 +1220,64 @@
                     <div class="lab_collection_mainbox">
                         <div class="lab_collection_listing">
                             <div class="lab_collection_listing_icon">
-                                <img src="{{ asset('assets/images/research/collection-icon-01.svg') }}" alt="" class="img-fluid">
+                                <img src="{{ asset('assets/images/research/collection-icon-01.svg') }}" alt=""
+                                    class="img-fluid">
                             </div>
                             <div class="lab_collection_listing_name">Books</div>
                         </div>
                         <div class="lab_collection_listing">
                             <div class="lab_collection_listing_icon">
-                                <img src="{{ asset('assets/images/research/collection-icon-02.svg') }}" alt="" class="img-fluid">
+                                <img src="{{ asset('assets/images/research/collection-icon-02.svg') }}" alt=""
+                                    class="img-fluid">
                             </div>
                             <div class="lab_collection_listing_name">Journals</div>
                         </div>
                         <div class="lab_collection_listing">
                             <div class="lab_collection_listing_icon">
-                                <img src="{{ asset('assets/images/research/collection-icon-03.svg') }}" alt="" class="img-fluid">
+                                <img src="{{ asset('assets/images/research/collection-icon-03.svg') }}" alt=""
+                                    class="img-fluid">
                             </div>
                             <div class="lab_collection_listing_name">Magazines</div>
                         </div>
                         <div class="lab_collection_listing">
                             <div class="lab_collection_listing_icon">
-                                <img src="{{ asset('assets/images/research/collection-icon-04.svg') }}" alt="" class="img-fluid">
+                                <img src="{{ asset('assets/images/research/collection-icon-04.svg') }}" alt=""
+                                    class="img-fluid">
                             </div>
                             <div class="lab_collection_listing_name">Newspapers</div>
                         </div>
                         <div class="lab_collection_listing">
                             <div class="lab_collection_listing_icon">
-                                <img src="{{ asset('assets/images/research/collection-icon-05.svg') }}" alt="" class="img-fluid">
+                                <img src="{{ asset('assets/images/research/collection-icon-05.svg') }}" alt=""
+                                    class="img-fluid">
                             </div>
                             <div class="lab_collection_listing_name">CD/DVDs</div>
                         </div>
                         <div class="lab_collection_listing">
                             <div class="lab_collection_listing_icon">
-                                <img src="{{ asset('assets/images/research/collection-icon-06.svg') }}" alt="" class="img-fluid">
+                                <img src="{{ asset('assets/images/research/collection-icon-06.svg') }}" alt=""
+                                    class="img-fluid">
                             </div>
                             <div class="lab_collection_listing_name">Bound Volume</div>
                         </div>
                         <div class="lab_collection_listing">
                             <div class="lab_collection_listing_icon">
-                                <img src="{{ asset('assets/images/research/collection-icon-07.svg') }}" alt="" class="img-fluid">
+                                <img src="{{ asset('assets/images/research/collection-icon-07.svg') }}" alt=""
+                                    class="img-fluid">
                             </div>
                             <div class="lab_collection_listing_name">E-Journals</div>
                         </div>
                         <div class="lab_collection_listing">
                             <div class="lab_collection_listing_icon">
-                                <img src="{{ asset('assets/images/research/collection-icon-08.svg') }}" alt="" class="img-fluid">
+                                <img src="{{ asset('assets/images/research/collection-icon-08.svg') }}" alt=""
+                                    class="img-fluid">
                             </div>
                             <div class="lab_collection_listing_name">E-Books</div>
                         </div>
                         <div class="lab_collection_listing">
                             <div class="lab_collection_listing_icon">
-                                <img src="{{ asset('assets/images/research/collection-icon-09.svg') }}" alt="" class="img-fluid">
+                                <img src="{{ asset('assets/images/research/collection-icon-09.svg') }}" alt=""
+                                    class="img-fluid">
                             </div>
                             <div class="lab_collection_listing_name">Databases</div>
                         </div>
@@ -1257,19 +1292,23 @@
                             <div class="lab_membership_left_listing_main">
                                 <div class="lab_membership_left_listing">
                                     <div class="lab_membership_left_listing_icon">
-                                        <img src="{{ asset('assets/images/research/collection-icon-10.svg') }}" alt="Icon" class="img-fluid">
+                                        <img src="{{ asset('assets/images/research/collection-icon-10.svg') }}"
+                                            alt="Icon" class="img-fluid">
                                     </div>
                                     <div class="lab_membership_left_listing_name">Students of SSLA</div>
                                 </div>
                                 <div class="lab_membership_left_listing">
                                     <div class="lab_membership_left_listing_icon">
-                                        <img src="{{ asset('assets/images/research/collection-icon-11.svg') }}" alt="Icon" class="img-fluid">
+                                        <img src="{{ asset('assets/images/research/collection-icon-11.svg') }}"
+                                            alt="Icon" class="img-fluid">
                                     </div>
-                                    <div class="lab_membership_left_listing_name">All teaching and non-teaching staff of Symbiosis Institutions</div>
+                                    <div class="lab_membership_left_listing_name">All teaching and non-teaching staff of
+                                        Symbiosis Institutions</div>
                                 </div>
                                 <div class="lab_membership_left_listing">
                                     <div class="lab_membership_left_listing_icon">
-                                        <img src="{{ asset('assets/images/research/collection-icon-12.svg') }}" alt="Icon" class="img-fluid">
+                                        <img src="{{ asset('assets/images/research/collection-icon-12.svg') }}"
+                                            alt="Icon" class="img-fluid">
                                     </div>
                                     <div class="lab_membership_left_listing_name">Members of the Symbiosis Society</div>
                                 </div>
@@ -1277,17 +1316,23 @@
                         </div>
                         <div class="lab_membership_right">
                             <div class="lab_membership_right_img">
-                                <img src="{{ asset('assets/images/research/girl-studying.webp') }}" alt="Girl Studying" class="img-fluid">
+                                <img src="{{ asset('assets/images/research/girl-studying.webp') }}" alt="Girl Studying"
+                                    class="img-fluid">
                             </div>
                             <div class="">
                                 <div class="lab_membership_heading">General Library Rules</div>
                                 <div class="custom_listing">
                                     <ul>
                                         <li>The issue of books is available to all library members.</li>
-                                        <li>Members are expected to keep their college ID card at the time of checking out a book.</li>
-                                        <li>Reference books and Journals will not be issued, but are available for study within the Library.</li>
-                                        <li>Members should use their own ID cards to issue books. Members should not lend their ID cards to others. If they do, they will have to suffer the losses incurred in the process.</li>
-                                        <li>Students can issue and return books on all working days from 9:00 a.m. to 7:00 pm.</li>
+                                        <li>Members are expected to keep their college ID card at the time of checking
+                                            out a book.</li>
+                                        <li>Reference books and Journals will not be issued, but are available for study
+                                            within the Library.</li>
+                                        <li>Members should use their own ID cards to issue books. Members should not
+                                            lend their ID cards to others. If they do, they will have to suffer the
+                                            losses incurred in the process.</li>
+                                        <li>Students can issue and return books on all working days from 9:00 a.m. to
+                                            7:00 pm.</li>
                                     </ul>
                                 </div>
                             </div>
@@ -1301,9 +1346,13 @@
         <div class="container">
             <div class="row">
                 <div class="col-lg-12">
-                    <h2 class="inner__red_heading">Services</h2>
+                    <h2 class="inner__subheading">Services</h2>
                     <div class="lab_membership_heading text-center">Borrowing Facility: Rules</div>
-                     <div class="table-responsive">
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="table-responsive">
                         <table class="table">
                             <thead>
                                 <tr>
@@ -1352,16 +1401,23 @@
                     <div class="lab_services_mainbox">
                         <div class="lab_services_leftbox">
                             <div class="lab_membership_heading">E-Resources</div>
-                            <p><strong>Library Portal:</strong> <a class="text_anchore_tag" href="https://elibrary.siu.edu.in/user/login" target="_blank">www.elibrary.siu.edu.in/user/login</a></p>
+                            <p><strong>Library Portal:</strong> <a class="text_anchore_tag"
+                                    href="https://elibrary.siu.edu.in/user/login"
+                                    target="_blank">www.elibrary.siu.edu.in/user/login</a></p>
                             <p>
-                                Library members can get the access of all e-resources on library portal. To access these e-resources you should have the login credentials for it. Every year newly admitted student’s registration is done according to their course duration by the librarian.
+                                Library members can get the access of all e-resources on library portal. To access these
+                                e-resources you should have the login credentials for it. Every year newly admitted
+                                student’s registration is done according to their course duration by the librarian.
                             </p>
                             <p class="m-0">
-                                Once the registration is completed members get the access of all e-resources purchased by the SIU Central library. Also, all institutionally subscribed databases, e-books and e-journals can be accessed through this library portal.
+                                Once the registration is completed members get the access of all e-resources purchased
+                                by the SIU Central library. Also, all institutionally subscribed databases, e-books and
+                                e-journals can be accessed through this library portal.
                             </p>
                         </div>
                         <div class="lab_services_rightbox">
-                            <div class="lab_membership_heading">The following e-resources can be accessed through the Library Portal</div>
+                            <div class="lab_membership_heading">The following e-resources can be accessed through the
+                                Library Portal</div>
                             <div class="custom_listing">
                                 <ul>
                                     <li>Project Muse</li>
@@ -1389,99 +1445,181 @@
         <div class="container">
             <div class="row">
                 <div class="col-lg-12">
-                    <div class="inner__red_heading">Important Links</div>
+                    <div class="inner__subheading">Important Links</div>
                     <div class="lab_important_link_mainbox">
                         <div class="lab_important_link_listing">
                             <div class="lab_important_link_img">
-                                <img src="{{ asset('assets/images/research/important-link-01.webp') }}" alt="logo" class="img-fluid">
+                                <img src="{{ asset('assets/images/research/important-link-01.webp') }}" alt="logo"
+                                    class="img-fluid">
                             </div>
                             <div class="lab_important_link_content">
                                 <div class="lab_important_link_text">
                                     <div class="lab_important_link_heading">National Digital Library</div>
                                     <div class="lab_important_link_para">
                                         <p class="m-0">
-                                            Ministry of Human Resource Development (MHRD) under its National Mission on Education through Information and Communication Technology (NMEICT) has initiated the National Digital Library of India (NDL India) pilot project to develop a framework of virtual repository of learning resources with a single-window search facility. NDL India is designed to hold content of any language and provides interface support for leading Indian languages. It is being arranged to provide support for all academic levels including researchers and life-long learners, all disciplines, all popular form of access devices and differently-abled learners. It is being developed to help students to prepare for entrance and competitive examination, to enable people to learn and prepare from best practices from all over the world and to facilitate researchers to perform inter-linked exploration from multiple sources.
+                                            Ministry of Human Resource Development (MHRD) under its National Mission on
+                                            Education through Information and Communication Technology (NMEICT) has
+                                            initiated the National Digital Library of India (NDL India) pilot project to
+                                            develop a framework of virtual repository of learning resources with a
+                                            single-window search facility. NDL India is designed to hold content of any
+                                            language and provides interface support for leading Indian languages. It is
+                                            being arranged to provide support for all academic levels including
+                                            researchers and life-long learners, all disciplines, all popular form of
+                                            access devices and differently-abled learners. It is being developed to help
+                                            students to prepare for entrance and competitive examination, to enable
+                                            people to learn and prepare from best practices from all over the world and
+                                            to facilitate researchers to perform inter-linked exploration from multiple
+                                            sources.
                                         </p>
                                     </div>
                                 </div>
                             </div>
                             <a href="https://ndl.iitkgp.ac.in/" target="_blank" class="lab_important_link_btn">
                                 <div class="lab_important_link_icon">
-                                    <img src="{{ asset('assets/images/research/collection-icon-07.svg') }}" alt="" class="img-fluid">
+                                    <img src="{{ asset('assets/images/research/collection-icon-07.svg') }}" alt=""
+                                        class="img-fluid">
                                 </div>
                                 <div class="lab_important_link_name">www.ndl.iitkgp.ac.in/</div>
                                 <div class="lab_important_link_arrow">
-                                    <svg width="16" height="16" x="0" y="0" viewBox="0 0 24 24"><g><g data-name="19"><path d="M12 19a1 1 0 0 1-.71-1.71l5.3-5.29-5.3-5.29A1 1 0 0 1 12.7 5.3l6 6a1 1 0 0 1 0 1.41l-6 6a1 1 0 0 1-.7.29" fill="#007382" opacity="1" data-original="#000000"></path><path d="M6 19a1 1 0 0 1-.71-1.71l5.3-5.29-5.3-5.29a1 1 0 0 1 1.42-1.42l6 6a1 1 0 0 1 0 1.41l-6 6A1 1 0 0 1 6 19" fill="#007382" opacity="1" data-original="#000000"></path></g></g></svg>
+                                    <svg width="16" height="16" x="0" y="0" viewBox="0 0 24 24">
+                                        <g>
+                                            <g data-name="19">
+                                                <path
+                                                    d="M12 19a1 1 0 0 1-.71-1.71l5.3-5.29-5.3-5.29A1 1 0 0 1 12.7 5.3l6 6a1 1 0 0 1 0 1.41l-6 6a1 1 0 0 1-.7.29"
+                                                    fill="#007382" opacity="1" data-original="#000000"></path>
+                                                <path
+                                                    d="M6 19a1 1 0 0 1-.71-1.71l5.3-5.29-5.3-5.29a1 1 0 0 1 1.42-1.42l6 6a1 1 0 0 1 0 1.41l-6 6A1 1 0 0 1 6 19"
+                                                    fill="#007382" opacity="1" data-original="#000000"></path>
+                                            </g>
+                                        </g>
+                                    </svg>
                                 </div>
                             </a>
                         </div>
                         <div class="lab_important_link_listing">
                             <div class="lab_important_link_img">
-                                <img src="{{ asset('assets/images/research/important-link-02.webp') }}" alt="logo" class="img-fluid">
+                                <img src="{{ asset('assets/images/research/important-link-02.webp') }}" alt="logo"
+                                    class="img-fluid">
                             </div>
                             <div class="lab_important_link_content">
                                 <div class="lab_important_link_text">
                                     <div class="lab_important_link_heading">Swayam</div>
                                     <div class="lab_important_link_para">
-                                        <p class="m-0">SWAYAM is a programme initiated by Government of India and designed to achieve the three cardinal principles of Education Policy viz., access, equity and quality. The objective of this effort is to take the best teaching learning resources to all, including the most disadvantaged. SWAYAM seeks to bridge the digital divide for students who have hitherto remained untouched by the digital revolution and have not been able to join the mainstream of the knowledge economy.</p>
+                                        <p class="m-0">SWAYAM is a programme initiated by Government of India and
+                                            designed to achieve the three cardinal principles of Education Policy viz.,
+                                            access, equity and quality. The objective of this effort is to take the best
+                                            teaching learning resources to all, including the most disadvantaged. SWAYAM
+                                            seeks to bridge the digital divide for students who have hitherto remained
+                                            untouched by the digital revolution and have not been able to join the
+                                            mainstream of the knowledge economy.</p>
                                     </div>
                                 </div>
                             </div>
                             <a href="https://swayam.gov.in/Home" target="_blank" class="lab_important_link_btn">
                                 <div class="lab_important_link_icon">
-                                    <img src="{{ asset('assets/images/research/collection-icon-07.svg') }}" alt="" class="img-fluid">
+                                    <img src="{{ asset('assets/images/research/collection-icon-07.svg') }}" alt=""
+                                        class="img-fluid">
                                 </div>
                                 <div class="lab_important_link_name">www.swayam.gov.in/Home</div>
                                 <div class="lab_important_link_arrow">
-                                    <svg width="16" height="16" x="0" y="0" viewBox="0 0 24 24"><g><g data-name="19"><path d="M12 19a1 1 0 0 1-.71-1.71l5.3-5.29-5.3-5.29A1 1 0 0 1 12.7 5.3l6 6a1 1 0 0 1 0 1.41l-6 6a1 1 0 0 1-.7.29" fill="#007382" opacity="1" data-original="#000000"></path><path d="M6 19a1 1 0 0 1-.71-1.71l5.3-5.29-5.3-5.29a1 1 0 0 1 1.42-1.42l6 6a1 1 0 0 1 0 1.41l-6 6A1 1 0 0 1 6 19" fill="#007382" opacity="1" data-original="#000000"></path></g></g></svg>
+                                    <svg width="16" height="16" x="0" y="0" viewBox="0 0 24 24">
+                                        <g>
+                                            <g data-name="19">
+                                                <path
+                                                    d="M12 19a1 1 0 0 1-.71-1.71l5.3-5.29-5.3-5.29A1 1 0 0 1 12.7 5.3l6 6a1 1 0 0 1 0 1.41l-6 6a1 1 0 0 1-.7.29"
+                                                    fill="#007382" opacity="1" data-original="#000000"></path>
+                                                <path
+                                                    d="M6 19a1 1 0 0 1-.71-1.71l5.3-5.29-5.3-5.29a1 1 0 0 1 1.42-1.42l6 6a1 1 0 0 1 0 1.41l-6 6A1 1 0 0 1 6 19"
+                                                    fill="#007382" opacity="1" data-original="#000000"></path>
+                                            </g>
+                                        </g>
+                                    </svg>
                                 </div>
                             </a>
                         </div>
                         <div class="lab_important_link_listing">
                             <div class="lab_important_link_img">
-                                <img src="{{ asset('assets/images/research/important-link-03.webp') }}" alt="logo" class="img-fluid">
+                                <img src="{{ asset('assets/images/research/important-link-03.webp') }}" alt="logo"
+                                    class="img-fluid">
                             </div>
                             <div class="lab_important_link_content">
                                 <div class="lab_important_link_text">
                                     <div class="lab_important_link_heading">Shodhganga</div>
                                     <div class="lab_important_link_para">
                                         <p class="m-0">
-                                            The Shodhganga@INFLIBNET is set-up using an open source digital repository software called DSpace developed by MIT (Massachusetts Institute of Technology) in partnership between Hewlett- Packard (HP). The DSpace uses internationally recognized protocols and interoperability standards. Shodhganga provides a platform for research scholars to deposit their Ph.D. theses and make it available to the entire scholarly community in open access. The repository has the ability to capture, index, store, disseminate and preserve ETDs (Electronic Theses and Dissertations) submitted by the researchers.
+                                            The Shodhganga@INFLIBNET is set-up using an open source digital repository
+                                            software called DSpace developed by MIT (Massachusetts Institute of
+                                            Technology) in partnership between Hewlett- Packard (HP). The DSpace uses
+                                            internationally recognized protocols and interoperability standards.
+                                            Shodhganga provides a platform for research scholars to deposit their Ph.D.
+                                            theses and make it available to the entire scholarly community in open
+                                            access. The repository has the ability to capture, index, store, disseminate
+                                            and preserve ETDs (Electronic Theses and Dissertations) submitted by the
+                                            researchers.
                                         </p>
                                     </div>
                                 </div>
                             </div>
-                            <a href="https://shodhganga.inflibnet.ac.in/" target="_blank" class="lab_important_link_btn">
+                            <a href="https://shodhganga.inflibnet.ac.in/" target="_blank"
+                                class="lab_important_link_btn">
                                 <div class="lab_important_link_icon">
-                                    <img src="{{ asset('assets/images/research/collection-icon-07.svg') }}" alt="" class="img-fluid">
+                                    <img src="{{ asset('assets/images/research/collection-icon-07.svg') }}" alt=""
+                                        class="img-fluid">
                                 </div>
                                 <div class="lab_important_link_name">www.shodhganga.inflibnet.ac.in/</div>
                                 <div class="lab_important_link_arrow">
-                                    <svg width="16" height="16" x="0" y="0" viewBox="0 0 24 24"><g><g data-name="19"><path d="M12 19a1 1 0 0 1-.71-1.71l5.3-5.29-5.3-5.29A1 1 0 0 1 12.7 5.3l6 6a1 1 0 0 1 0 1.41l-6 6a1 1 0 0 1-.7.29" fill="#007382" opacity="1" data-original="#000000"></path><path d="M6 19a1 1 0 0 1-.71-1.71l5.3-5.29-5.3-5.29a1 1 0 0 1 1.42-1.42l6 6a1 1 0 0 1 0 1.41l-6 6A1 1 0 0 1 6 19" fill="#007382" opacity="1" data-original="#000000"></path></g></g></svg>
+                                    <svg width="16" height="16" x="0" y="0" viewBox="0 0 24 24">
+                                        <g>
+                                            <g data-name="19">
+                                                <path
+                                                    d="M12 19a1 1 0 0 1-.71-1.71l5.3-5.29-5.3-5.29A1 1 0 0 1 12.7 5.3l6 6a1 1 0 0 1 0 1.41l-6 6a1 1 0 0 1-.7.29"
+                                                    fill="#007382" opacity="1" data-original="#000000"></path>
+                                                <path
+                                                    d="M6 19a1 1 0 0 1-.71-1.71l5.3-5.29-5.3-5.29a1 1 0 0 1 1.42-1.42l6 6a1 1 0 0 1 0 1.41l-6 6A1 1 0 0 1 6 19"
+                                                    fill="#007382" opacity="1" data-original="#000000"></path>
+                                            </g>
+                                        </g>
+                                    </svg>
                                 </div>
                             </a>
                         </div>
                         <div class="lab_important_link_listing">
                             <div class="lab_important_link_img">
-                                <img src="{{ asset('assets/images/research/important-link-04.webp') }}" alt="logo" class="img-fluid">
+                                <img src="{{ asset('assets/images/research/important-link-04.webp') }}" alt="logo"
+                                    class="img-fluid">
                             </div>
                             <div class="lab_important_link_content">
                                 <div class="lab_important_link_text">
                                     <div class="lab_important_link_heading">DELNET</div>
                                     <div class="lab_important_link_para">
                                         <p class="m-0">
-                                            Developing Library Network, New Delhi is a major resource-sharing library Network in India connecting more than 8800 institutions in 28 States and 6 Union Territories in India and a few other countries comprising Universities, Colleges, R&D organizations, medical hospitals, etc.
+                                            Developing Library Network, New Delhi is a major resource-sharing library
+                                            Network in India connecting more than 8800 institutions in 28 States and 6
+                                            Union Territories in India and a few other countries comprising
+                                            Universities, Colleges, R&D organizations, medical hospitals, etc.
                                         </p>
                                     </div>
                                 </div>
                             </div>
                             <a href="https://delnet.in/index.html" target="_blank" class="lab_important_link_btn">
                                 <div class="lab_important_link_icon">
-                                    <img src="{{ asset('assets/images/research/collection-icon-07.svg') }}" alt="" class="img-fluid">
+                                    <img src="{{ asset('assets/images/research/collection-icon-07.svg') }}" alt=""
+                                        class="img-fluid">
                                 </div>
                                 <div class="lab_important_link_name">www.delnet.in/index.html</div>
                                 <div class="lab_important_link_arrow">
-                                    <svg width="16" height="16" x="0" y="0" viewBox="0 0 24 24"><g><g data-name="19"><path d="M12 19a1 1 0 0 1-.71-1.71l5.3-5.29-5.3-5.29A1 1 0 0 1 12.7 5.3l6 6a1 1 0 0 1 0 1.41l-6 6a1 1 0 0 1-.7.29" fill="#007382" opacity="1" data-original="#000000"></path><path d="M6 19a1 1 0 0 1-.71-1.71l5.3-5.29-5.3-5.29a1 1 0 0 1 1.42-1.42l6 6a1 1 0 0 1 0 1.41l-6 6A1 1 0 0 1 6 19" fill="#007382" opacity="1" data-original="#000000"></path></g></g></svg>
+                                    <svg width="16" height="16" x="0" y="0" viewBox="0 0 24 24">
+                                        <g>
+                                            <g data-name="19">
+                                                <path
+                                                    d="M12 19a1 1 0 0 1-.71-1.71l5.3-5.29-5.3-5.29A1 1 0 0 1 12.7 5.3l6 6a1 1 0 0 1 0 1.41l-6 6a1 1 0 0 1-.7.29"
+                                                    fill="#007382" opacity="1" data-original="#000000"></path>
+                                                <path
+                                                    d="M6 19a1 1 0 0 1-.71-1.71l5.3-5.29-5.3-5.29a1 1 0 0 1 1.42-1.42l6 6a1 1 0 0 1 0 1.41l-6 6A1 1 0 0 1 6 19"
+                                                    fill="#007382" opacity="1" data-original="#000000"></path>
+                                            </g>
+                                        </g>
+                                    </svg>
                                 </div>
                             </a>
                         </div>

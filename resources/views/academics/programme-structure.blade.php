@@ -27,7 +27,7 @@
                 <div class="col-lg-12">
                     <div class="life_after_ssla_mainbox">
                         <div class="life_after_ssla_contentbox">
-                            <p>
+                            <p class="m-0">
                                 Following the Liberal Arts tradition, Symbiosis School for Liberal Arts believes that
                                 intellectual freedom and growth is the result of a balance of theory, practice and
                                 experiential knowledge; open-minded scrutiny and logical arguments. It offers a learning
@@ -35,6 +35,9 @@
                                 thinking to develop competencies and values required for employability, leadership and
                                 social justice in a dynamic global community.
                             </p>
+                            <div class="prg_st_imgbox">
+                                <img src="{{ asset('assets/images/academics/SSLA-Program-Structure-Diagram.webp') }}" alt="SSLA-Program-Structure-Diagram" class="img-fluid">
+                            </div>
                             <p class="m-0">
                                 SSLA offers a 4-year B.A./B.Sc. (Liberal Arts) Honours with Research and B.A./B.Sc.
                                 (Liberal Arts) Honours with a minimum of 176 credits. The programme includes mandatory
@@ -53,16 +56,17 @@
     <!-- Inner section ends  -->
     <section class="new_program_structure_first_section" data-aos="fade-up">
         <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="student_research_databox student_research_databox_data_with_margin">
+            <div class="program_structure_boxes_grid">
+                <div class="program_structure_box_item">
+                    <div class="student_research_databox">
                         <div class="student_research_databox_heading">For B.A./B.Sc. (Liberal Arts) Honours</div>
                         <div class="student_research_databox_data">
+                            <p class="m-0 mb-3">
+                                <strong>1 Major Specialisation + 1 Minor Specialisations + Cores + Electives +
+                                    Multidisciplinary Courses + COP + Internship + Additional Courses and/or
+                                    Internship.</strong>
+                            </p>
                             <ul>
-                                <li>
-                                    1 Major Specialisation + 1 Minor Specialisations + Cores + Electives +
-                                    Multidisciplinary Courses + COP + Internship + Additional Courses and/or Internship.
-                                </li>
                                 <li>
                                     Certain forms of knowledge are essential for every student, therefore, there are 18
                                     Core compulsory courses spread across eight semesters and ensure a holistic and
@@ -82,18 +86,20 @@
                             </ul>
                         </div>
                     </div>
-                    <div class="student_research_databox student_research_databox_data_with_margin">
+                </div>
+                <div class="program_structure_box_item">
+                    <div class="student_research_databox">
                         <div class="student_research_databox_heading">For B.A./B.Sc. (Liberal Arts) Honours with
                             Research</div>
                         <div class="student_research_databox_data">
+                            <p class="m-0 mb-3">
+                                <strong>1 Major Specialisation + 1 Minor Specialisations + Cores + Electives +
+                                    Multidisciplinary Courses + COP + Internship + Research Project.</strong>
+                            </p>
                             <ul>
                                 <li>
-                                    1 Major Specialisation + 1 Minor Specialisations + Cores + Electives +
-                                    Multidisciplinary Courses + COP + Internship + Research Project.
-                                </li>
-                                <li>
                                     Certain forms of knowledge are essential for every student, therefore, there are
-                                    18Core compulsory courses spread across eight semesters and ensure a holistic and
+                                    18 Core compulsory courses spread across eight semesters and ensure a holistic and
                                     practical knowledge applicable across professions. Some of these skill-oriented
                                     courses include Creative Writing, Computer Fundamentals, Quantitative Reasoning with
                                     Mathematics, Statistics& Finance, Legal Awareness among others.
@@ -121,8 +127,64 @@
                 </div>
             </div>
         </div>
-        <div class="new_program_structure_second_imgbox">
-            <img src="{{ asset('assets/images/about/about-creative.webp') }}" alt="About courses" class="img-fluid">
+        <div class="majors_minors_band">
+            <div class="container">
+                <div class="majors_minors_wrap">
+                    <div class="majors_minors_group">
+                        <h2 class="inner__subheading">Major</h2>
+                        <div class="majors_minors_grid majors_minors_grid_major">
+                            <a href="{{url('/course-anthropology')}}" class="majors_minors_btn">Anthropology</a>
+                            <a href="{{url('/course-appliedenviroment')}}" class="majors_minors_btn">Applied
+                                Environmental and Sustainability Science</a>
+                            <a href="{{url('/course-business-studies')}}" class="majors_minors_btn">Business Studies</a>
+                            <a href="{{url('/course-computer-studies')}}" class="majors_minors_btn">Computer Studies</a>
+                            <a href="{{url('/course-economics')}}" class="majors_minors_btn">Economics</a>
+                            <a href="{{url('/course-education')}}" class="majors_minors_btn">Education</a>
+                            <a href="{{url('/course-english')}}" class="majors_minors_btn">English</a>
+                            <a href="{{url('/course-history')}}" class="majors_minors_btn">History</a>
+                            <a href="{{url('/course-international')}}" class="majors_minors_btn">International Relations</a>
+                            <a href="{{url('/course-mathematics-statistics')}}" class="majors_minors_btn">Mathematics
+                                &amp; Statistics</a>
+                            <a href="{{url('/courese-media-studies')}}" class="majors_minors_btn">Media Studies</a>
+                            <a href="{{url('/course-philoshpy')}}" class="majors_minors_btn">Philosophy</a>
+                            <a href="{{url('/course-political-science-public-policy')}}" class="majors_minors_btn">Political
+                                Science &amp; Public Policy</a>
+                            <a href="{{url('/course-psychology')}}" class="majors_minors_btn">Psychology</a>
+                            <a href="{{url('/course-sociology')}}" class="majors_minors_btn">Sociology</a>
+                        </div>
+                    </div>
+                    <div class="majors_minors_divider"></div>
+                    <div class="majors_minors_group">
+                        <h2 class="inner__subheading">Minor</h2>
+                        <div class="majors_minors_grid majors_minors_grid_minor">
+                            <a href="{{url('/course-integrated-biology')}}" class="majors_minors_btn">Biology</a>
+                            <a href="{{url('/film-studies')}}" class="majors_minors_btn">Film Studies</a>
+                            <a href="{{url('/courses-law')}}" class="majors_minors_btn">Law</a>
+                            <a href="{{url('/course-peace-conflict-studies')}}" class="majors_minors_btn">Peace &amp;
+                                Conflict Studies</a>
+                            <a href="{{url('/performing-arts-dance')}}" class="majors_minors_btn">
+                                <span class="majors_minors_btn_title">Performing Arts</span>
+                                <span class="majors_minors_btn_sub">Dance</span>
+                            </a>
+                            <a href="{{url('/courses')}}" class="majors_minors_btn">
+                                <span class="majors_minors_btn_title">Performing Arts</span>
+                                <span class="majors_minors_btn_sub">Dance, Theatre &amp; Music</span>
+                            </a>
+                            <a href="{{url('/course-performing-arts-music')}}" class="majors_minors_btn">
+                                <span class="majors_minors_btn_title">Performing Arts</span>
+                                <span class="majors_minors_btn_sub">Music</span>
+                            </a>
+                            <a href="{{url('/course-performing-arts-theatre')}}" class="majors_minors_btn">
+                                <span class="majors_minors_btn_title">Performing Arts</span>
+                                <span class="majors_minors_btn_sub">Theatre</span>
+                            </a>
+                            <a href="{{url('/course-physics')}}" class="majors_minors_btn">Physics</a>
+                            <a href="{{url('/course-women-gender-studies')}}" class="majors_minors_btn">Women &amp;
+                                Gender Studies</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
         <div class="container">
             <div class="row">
@@ -161,7 +223,7 @@
                                     with an Internship Project Report along with a viva and presentation.
                                 </li>
                                 <li>
-                                    Research Project (as applicable) and the Seminar Paper: SSLA encourages a culture of
+                                    <strong>Research Project (as applicable) and the Seminar Paper:</strong> SSLA encourages a culture of
                                     research
                                     through the Dissertation or the Research Project and the Seminar Paper. Core courses
                                     on Research
@@ -179,7 +241,7 @@
                                     or grades but are mandatory for the completion of the Programme and Degree.
                                 </li>
                                 <li>
-                                    Other Academic Opportunities: Extra Courses / Audit Courses / Global Immersion
+                                    <strong>Other Academic Opportunities:</strong> Extra Courses / Audit Courses / Global Immersion
                                     Programme are
                                     some other opportunities that students may engage with as per SSLA / SIU policies.
                                 </li>
