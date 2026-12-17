@@ -1,4 +1,59 @@
 @include('header')
+<style>
+    .faculty-page .faculty_content_box {
+        text-align: center;
+        align-items: center;
+    }
+
+    .faculty-page .faculty_name {
+        font-weight: 700;
+        text-align: center;
+    }
+
+    .faculty-page .faculty_position {
+        color: #000;
+        text-align: center;
+    }
+
+    .faculty-page .know_more_btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .faculty-page .know_more_btn a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        padding: 7px 18px 7px 18px;
+        color: #007382;
+        background-color: transparent;
+        background-image: none;
+        box-shadow: inset 0 0 0 1px #007382;
+    }
+
+    .faculty-page .know_more_btn a::after {
+        content: "";
+        flex-shrink: 0;
+        width: 11px;
+        height: 11px;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg transform='matrix(1.5 0 0 1.5 -5.995 -6.005)'%3E%3Cpath fill='%23007382' fill-rule='evenodd' d='M4.47 18.47a.75.75 0 1 0 1.06 1.06L18.25 6.81V17a.75.75 0 0 0 1.5 0V4.25H7a.75.75 0 0 0 0 1.5h10.19z'/%3E%3C/g%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-size: contain;
+        background-position: center;
+    }
+
+    .faculty-page .know_more_btn a:hover {
+        color: #fff;
+        background-color: #EC3536;
+        background-image: none;
+        box-shadow: inset 0 0 0 1px #D72728;
+    }
+
+    .faculty-page .know_more_btn a:hover::after {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg transform='matrix(1.5 0 0 1.5 -5.995 -6.005)'%3E%3Cpath fill='%23ffffff' fill-rule='evenodd' d='M4.47 18.47a.75.75 0 1 0 1.06 1.06L18.25 6.81V17a.75.75 0 0 0 1.5 0V4.25H7a.75.75 0 0 0 0 1.5h10.19z'/%3E%3C/g%3E%3C/svg%3E");
+    }
+</style>
 <!-- <div class="banner_box">
     <img src="{{ asset('assets/images/about/about-banner-image.webp') }}" alt="Banner image" class="img-fluid">
 </div> -->
@@ -14,7 +69,7 @@
 </div>
 </section>
 <!-- Responsive Header ends  -->
-<main class="staff_main">
+<main class="staff_main faculty-page">
     <!-- Inner section start -->
     <section class="inner_section">
         <div class="container">
@@ -30,7 +85,7 @@
                         </div>
                         <div class="faculty_content_box">
                             <div class="faculty_name">Dr. Shweta Sinha Deshpande</div>
-                            <div class="faculty_position">(Director & Associate Professor)</div>
+                            <div class="faculty_position">Director & Associate Professor</div>
                             <a class="faculty_mail" href="mailto:shwetasdeshpande@yahoo.com">
                                 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M467 76H45C20.137 76 0 96.262 0 121v270c0 24.885 20.285 45 45 45h422c24.655 0 45-20.03 45-45V121c0-24.694-20.057-45-45-45m-6.302 30L287.82 277.967c-8.5 8.5-19.8 13.18-31.82 13.18s-23.32-4.681-31.848-13.208L51.302 106zM30 384.894V127.125L159.638 256.08zM51.321 406l129.587-128.763 22.059 21.943c14.166 14.166 33 21.967 53.033 21.967s38.867-7.801 53.005-21.939l22.087-21.971L460.679 406zM482 384.894 352.362 256.08 482 127.125z" fill="#007382" opacity="1" data-original="#000000" class=""></path></g></svg>
                                 director@ssla.edu.in
@@ -51,7 +106,7 @@
                         </div>
                         <div class="faculty_content_box">
                             <div class="faculty_name">Dr. Afshan Majid</div>
-                            <div class="faculty_position">(Assistant Professor)</div>
+                            <div class="faculty_position">Assistant Professor</div>
                             <a class="faculty_mail" href="mailto:afshan.majid@ssla.edu.in">
                                 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M467 76H45C20.137 76 0 96.262 0 121v270c0 24.885 20.285 45 45 45h422c24.655 0 45-20.03 45-45V121c0-24.694-20.057-45-45-45m-6.302 30L287.82 277.967c-8.5 8.5-19.8 13.18-31.82 13.18s-23.32-4.681-31.848-13.208L51.302 106zM30 384.894V127.125L159.638 256.08zM51.321 406l129.587-128.763 22.059 21.943c14.166 14.166 33 21.967 53.033 21.967s38.867-7.801 53.005-21.939l22.087-21.971L460.679 406zM482 384.894 352.362 256.08 482 127.125z" fill="#007382" opacity="1" data-original="#000000" class=""></path></g></svg>
                                 afshan.majid@ssla.edu.in
@@ -73,7 +128,7 @@
 
                         <div class="faculty_content_box">
                             <div class="faculty_name">Dr. Barry H. Rodrigue</div>
-                            <div class="faculty_position">(Professor and Scholar-in-Residence)</div>
+                            <div class="faculty_position">Professor and Scholar-in-Residence</div>
 
                             <a class="faculty_mail" href="mailto:barry.rodrigue@ssla.edu.in">
                                 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M467 76H45C20.137 76 0 96.262 0 121v270c0 24.885 20.285 45 45 45h422c24.655 0 45-20.03 45-45V121c0-24.694-20.057-45-45-45m-6.302 30L287.82 277.967c-8.5 8.5-19.8 13.18-31.82 13.18s-23.32-4.681-31.848-13.208L51.302 106zM30 384.894V127.125L159.638 256.08zM51.321 406l129.587-128.763 22.059 21.943c14.166 14.166 33 21.967 53.033 21.967s38.867-7.801 53.005-21.939l22.087-21.971L460.679 406zM482 384.894 352.362 256.08 482 127.125z" fill="#007382" opacity="1" data-original="#000000" class=""></path></g></svg>
@@ -98,7 +153,7 @@
                         </div>
                         <div class="faculty_content_box">
                             <div class="faculty_name">Dr. Gayatri Mendanha</div>
-                            <div class="faculty_position">(Assistant Professor)</div>
+                            <div class="faculty_position">Assistant Professor</div>
                             <a class="faculty_mail" href="mailto: gayatri@ssla.edu.in">
                                 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M467 76H45C20.137 76 0 96.262 0 121v270c0 24.885 20.285 45 45 45h422c24.655 0 45-20.03 45-45V121c0-24.694-20.057-45-45-45m-6.302 30L287.82 277.967c-8.5 8.5-19.8 13.18-31.82 13.18s-23.32-4.681-31.848-13.208L51.302 106zM30 384.894V127.125L159.638 256.08zM51.321 406l129.587-128.763 22.059 21.943c14.166 14.166 33 21.967 53.033 21.967s38.867-7.801 53.005-21.939l22.087-21.971L460.679 406zM482 384.894 352.362 256.08 482 127.125z" fill="#007382" opacity="1" data-original="#000000" class=""></path></g></svg>
                                 gayatri@ssla.edu.in
@@ -119,7 +174,7 @@
                         </div>
                         <div class="faculty_content_box">
                             <div class="faculty_name">Mr. Nikhil Thorat</div>
-                            <div class="faculty_position">(Assistant Professor)</div>
+                            <div class="faculty_position">Assistant Professor</div>
                             <a class="faculty_mail" href="mailto:nikhil.thorat@ssla.edu.in">
                                 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M467 76H45C20.137 76 0 96.262 0 121v270c0 24.885 20.285 45 45 45h422c24.655 0 45-20.03 45-45V121c0-24.694-20.057-45-45-45m-6.302 30L287.82 277.967c-8.5 8.5-19.8 13.18-31.82 13.18s-23.32-4.681-31.848-13.208L51.302 106zM30 384.894V127.125L159.638 256.08zM51.321 406l129.587-128.763 22.059 21.943c14.166 14.166 33 21.967 53.033 21.967s38.867-7.801 53.005-21.939l22.087-21.971L460.679 406zM482 384.894 352.362 256.08 482 127.125z" fill="#007382" opacity="1" data-original="#000000" class=""></path></g></svg>
                                 nikhil.thorat@ssla.edu.in
@@ -140,7 +195,7 @@
                         </div>
                         <div class="faculty_content_box">
                             <div class="faculty_name">Dr. Manjari Jonnalagadda</div>
-                            <div class="faculty_position">(Assistant Professor)</div>
+                            <div class="faculty_position">Assistant Professor</div>
                             <a class="faculty_mail" href="mailto:manjari.jonnalagadda@ssla.edu.in">
                                 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M467 76H45C20.137 76 0 96.262 0 121v270c0 24.885 20.285 45 45 45h422c24.655 0 45-20.03 45-45V121c0-24.694-20.057-45-45-45m-6.302 30L287.82 277.967c-8.5 8.5-19.8 13.18-31.82 13.18s-23.32-4.681-31.848-13.208L51.302 106zM30 384.894V127.125L159.638 256.08zM51.321 406l129.587-128.763 22.059 21.943c14.166 14.166 33 21.967 53.033 21.967s38.867-7.801 53.005-21.939l22.087-21.971L460.679 406zM482 384.894 352.362 256.08 482 127.125z" fill="#007382" opacity="1" data-original="#000000" class=""></path></g></svg>
                                 manjari.jonnalagadda@ssla.edu.in
@@ -161,7 +216,7 @@
                         </div>
                         <div class="faculty_content_box">
                             <div class="faculty_name">Ms. Ananya Dutta</div>
-                            <div class="faculty_position">(Assistant Professor)</div>
+                            <div class="faculty_position">Assistant Professor</div>
                             <a class="faculty_mail" href="mailto:Ananya.dutta@ssla.edu.in">
                                 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M467 76H45C20.137 76 0 96.262 0 121v270c0 24.885 20.285 45 45 45h422c24.655 0 45-20.03 45-45V121c0-24.694-20.057-45-45-45m-6.302 30L287.82 277.967c-8.5 8.5-19.8 13.18-31.82 13.18s-23.32-4.681-31.848-13.208L51.302 106zM30 384.894V127.125L159.638 256.08zM51.321 406l129.587-128.763 22.059 21.943c14.166 14.166 33 21.967 53.033 21.967s38.867-7.801 53.005-21.939l22.087-21.971L460.679 406zM482 384.894 352.362 256.08 482 127.125z" fill="#007382" opacity="1" data-original="#000000" class=""></path></g></svg>
                                 Ananya.dutta@ssla.edu.in
@@ -184,13 +239,13 @@
                         <div class="faculty_content_box new_faculty_content_box">
                             <div class="new_faculty_namebox">
                                 <div class="faculty_name">Ms. Sakshi Juneja</div>
-                                <div class="faculty_position">(Assistant Professor)</div>
+                                <div class="faculty_position">Assistant Professor</div>
                             </div>
 
-                            <!-- <a class="faculty_mail" href="mailto:anurupa.ghatge@ssla.edu.in">
+                            <a class="faculty_mail" href="mailto:sakshi.juneja@ssla.edu.in">
                                 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M467 76H45C20.137 76 0 96.262 0 121v270c0 24.885 20.285 45 45 45h422c24.655 0 45-20.03 45-45V121c0-24.694-20.057-45-45-45m-6.302 30L287.82 277.967c-8.5 8.5-19.8 13.18-31.82 13.18s-23.32-4.681-31.848-13.208L51.302 106zM30 384.894V127.125L159.638 256.08zM51.321 406l129.587-128.763 22.059 21.943c14.166 14.166 33 21.967 53.033 21.967s38.867-7.801 53.005-21.939l22.087-21.971L460.679 406zM482 384.894 352.362 256.08 482 127.125z" fill="#007382" opacity="1" data-original="#000000" class=""></path></g></svg>
-                                anurupa.ghatge@ssla.edu.in
-                            </a> -->
+                                sakshi.juneja@ssla.edu.in
+                            </a>
 
                             <div class="know_more_btn">
                                 <a href="{{url('/sakshi-juneja')}}">Read More</a>
@@ -211,7 +266,7 @@
 
                         <div class="faculty_content_box">
                             <div class="faculty_name">Dr. Sumithra Surendralal</div>
-                            <div class="faculty_position">(Assistant Professor)</div>
+                            <div class="faculty_position">Assistant Professor</div>
 
                             <a class="faculty_mail" href="mailto:sumithra.surendralal@ssla.edu.in">
                                 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M467 76H45C20.137 76 0 96.262 0 121v270c0 24.885 20.285 45 45 45h422c24.655 0 45-20.03 45-45V121c0-24.694-20.057-45-45-45m-6.302 30L287.82 277.967c-8.5 8.5-19.8 13.18-31.82 13.18s-23.32-4.681-31.848-13.208L51.302 106zM30 384.894V127.125L159.638 256.08zM51.321 406l129.587-128.763 22.059 21.943c14.166 14.166 33 21.967 53.033 21.967s38.867-7.801 53.005-21.939l22.087-21.971L460.679 406zM482 384.894 352.362 256.08 482 127.125z" fill="#007382" opacity="1" data-original="#000000" class=""></path></g></svg>
@@ -236,7 +291,7 @@
                         </div>
                         <div class="faculty_content_box">
                             <div class="faculty_name">Dr. Richa Minocha</div>
-                            <div class="faculty_position">(Associate Professor)</div>
+                            <div class="faculty_position">Associate Professor</div>
                             <a class="faculty_mail" href="mailto:richa.minocha@ssla.edu.in">
                                 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M467 76H45C20.137 76 0 96.262 0 121v270c0 24.885 20.285 45 45 45h422c24.655 0 45-20.03 45-45V121c0-24.694-20.057-45-45-45m-6.302 30L287.82 277.967c-8.5 8.5-19.8 13.18-31.82 13.18s-23.32-4.681-31.848-13.208L51.302 106zM30 384.894V127.125L159.638 256.08zM51.321 406l129.587-128.763 22.059 21.943c14.166 14.166 33 21.967 53.033 21.967s38.867-7.801 53.005-21.939l22.087-21.971L460.679 406zM482 384.894 352.362 256.08 482 127.125z" fill="#007382" opacity="1" data-original="#000000" class=""></path></g></svg>
                                 richa.minocha@ssla.edu.in
@@ -257,7 +312,7 @@
                         </div>
                         <div class="faculty_content_box">
                             <div class="faculty_name">Dr. Suchetana Banerjee</div>
-                            <div class="faculty_position">(Assistant Professor)</div>
+                            <div class="faculty_position">Assistant Professor</div>
                             <a class="faculty_mail" href="mailto:suchetana.banerjee@ssla.edu.in">
                                 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M467 76H45C20.137 76 0 96.262 0 121v270c0 24.885 20.285 45 45 45h422c24.655 0 45-20.03 45-45V121c0-24.694-20.057-45-45-45m-6.302 30L287.82 277.967c-8.5 8.5-19.8 13.18-31.82 13.18s-23.32-4.681-31.848-13.208L51.302 106zM30 384.894V127.125L159.638 256.08zM51.321 406l129.587-128.763 22.059 21.943c14.166 14.166 33 21.967 53.033 21.967s38.867-7.801 53.005-21.939l22.087-21.971L460.679 406zM482 384.894 352.362 256.08 482 127.125z" fill="#007382" opacity="1" data-original="#000000" class=""></path></g></svg>
                                 suchetana.banerjee@ssla.edu.in
@@ -278,7 +333,7 @@
                         </div>
                         <div class="faculty_content_box">
                             <div class="faculty_name">Dr. Sulakshna Sen</div>
-                            <div class="faculty_position">(Assistant Professor)</div>
+                            <div class="faculty_position">Assistant Professor</div>
                             <a class="faculty_mail" href="mailto: sulakshana@ssla.edu.in">
                                 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M467 76H45C20.137 76 0 96.262 0 121v270c0 24.885 20.285 45 45 45h422c24.655 0 45-20.03 45-45V121c0-24.694-20.057-45-45-45m-6.302 30L287.82 277.967c-8.5 8.5-19.8 13.18-31.82 13.18s-23.32-4.681-31.848-13.208L51.302 106zM30 384.894V127.125L159.638 256.08zM51.321 406l129.587-128.763 22.059 21.943c14.166 14.166 33 21.967 53.033 21.967s38.867-7.801 53.005-21.939l22.087-21.971L460.679 406zM482 384.894 352.362 256.08 482 127.125z" fill="#007382" opacity="1" data-original="#000000" class=""></path></g></svg>
                                 sulakshana@ssla.edu.in
@@ -299,7 +354,7 @@
                         </div>
                         <div class="faculty_content_box">
                             <div class="faculty_name">Dr. Vasudev Menon</div>
-                            <div class="faculty_position">(Assistant Professor)</div>
+                            <div class="faculty_position">Assistant Professor</div>
                             <a class="faculty_mail" href="mailto:vasudev.menon@ssla.edu.in">
                                 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M467 76H45C20.137 76 0 96.262 0 121v270c0 24.885 20.285 45 45 45h422c24.655 0 45-20.03 45-45V121c0-24.694-20.057-45-45-45m-6.302 30L287.82 277.967c-8.5 8.5-19.8 13.18-31.82 13.18s-23.32-4.681-31.848-13.208L51.302 106zM30 384.894V127.125L159.638 256.08zM51.321 406l129.587-128.763 22.059 21.943c14.166 14.166 33 21.967 53.033 21.967s38.867-7.801 53.005-21.939l22.087-21.971L460.679 406zM482 384.894 352.362 256.08 482 127.125z" fill="#007382" opacity="1" data-original="#000000" class=""></path></g></svg>
                                 vasudev.menon@ssla.edu.in
@@ -320,7 +375,7 @@
                         </div>
                         <div class="faculty_content_box">
                             <div class="faculty_name">Dr. Kishori Kasat</div>
-                            <div class="faculty_position">(Associate Professor)</div>
+                            <div class="faculty_position">Associate Professor</div>
                             <a class="faculty_mail" href="mailto:kishori.kasat@ssla.edu.in">
                                 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M467 76H45C20.137 76 0 96.262 0 121v270c0 24.885 20.285 45 45 45h422c24.655 0 45-20.03 45-45V121c0-24.694-20.057-45-45-45m-6.302 30L287.82 277.967c-8.5 8.5-19.8 13.18-31.82 13.18s-23.32-4.681-31.848-13.208L51.302 106zM30 384.894V127.125L159.638 256.08zM51.321 406l129.587-128.763 22.059 21.943c14.166 14.166 33 21.967 53.033 21.967s38.867-7.801 53.005-21.939l22.087-21.971L460.679 406zM482 384.894 352.362 256.08 482 127.125z" fill="#007382" opacity="1" data-original="#000000" class=""></path></g></svg>
                                 kishori.kasat@ssla.edu.in
@@ -342,7 +397,7 @@
 
                         <div class="faculty_content_box">
                             <div class="faculty_name">Mr. Uday Sinha</div>
-                            <div class="faculty_position">(Assistant Professor)</div>
+                            <div class="faculty_position">Assistant Professor</div>
 
                             <a class="faculty_mail" href="mailto:uday.sinha@ssla.edu.in">
                                 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M467 76H45C20.137 76 0 96.262 0 121v270c0 24.885 20.285 45 45 45h422c24.655 0 45-20.03 45-45V121c0-24.694-20.057-45-45-45m-6.302 30L287.82 277.967c-8.5 8.5-19.8 13.18-31.82 13.18s-23.32-4.681-31.848-13.208L51.302 106zM30 384.894V127.125L159.638 256.08zM51.321 406l129.587-128.763 22.059 21.943c14.166 14.166 33 21.967 53.033 21.967s38.867-7.801 53.005-21.939l22.087-21.971L460.679 406zM482 384.894 352.362 256.08 482 127.125z" fill="#007382" opacity="1" data-original="#000000" class=""></path></g></svg>
@@ -367,7 +422,7 @@
                         </div>
                         <div class="faculty_content_box">
                             <div class="faculty_name">Dr. Manoranjan Ghosh</div>
-                            <div class="faculty_position">(Assistant Professor)</div>
+                            <div class="faculty_position">Assistant Professor</div>
                             <a class="faculty_mail" href="mailto:manoranjan.ghosh@ssla.edu.in">
                                 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M467 76H45C20.137 76 0 96.262 0 121v270c0 24.885 20.285 45 45 45h422c24.655 0 45-20.03 45-45V121c0-24.694-20.057-45-45-45m-6.302 30L287.82 277.967c-8.5 8.5-19.8 13.18-31.82 13.18s-23.32-4.681-31.848-13.208L51.302 106zM30 384.894V127.125L159.638 256.08zM51.321 406l129.587-128.763 22.059 21.943c14.166 14.166 33 21.967 53.033 21.967s38.867-7.801 53.005-21.939l22.087-21.971L460.679 406zM482 384.894 352.362 256.08 482 127.125z" fill="#007382" opacity="1" data-original="#000000" class=""></path></g></svg>
                                 manoranjan.ghosh@ssla.edu.in
@@ -389,7 +444,7 @@
 
                         <div class="faculty_content_box">
                             <div class="faculty_name">Dr. Damini Kulkarni</div>
-                            <div class="faculty_position">(Assistant Professor)</div>
+                            <div class="faculty_position">Assistant Professor</div>
 
                             <a class="faculty_mail" href="mailto:damini.kulkarni@ssla.edu.in">
                                 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M467 76H45C20.137 76 0 96.262 0 121v270c0 24.885 20.285 45 45 45h422c24.655 0 45-20.03 45-45V121c0-24.694-20.057-45-45-45m-6.302 30L287.82 277.967c-8.5 8.5-19.8 13.18-31.82 13.18s-23.32-4.681-31.848-13.208L51.302 106zM30 384.894V127.125L159.638 256.08zM51.321 406l129.587-128.763 22.059 21.943c14.166 14.166 33 21.967 53.033 21.967s38.867-7.801 53.005-21.939l22.087-21.971L460.679 406zM482 384.894 352.362 256.08 482 127.125z" fill="#007382" opacity="1" data-original="#000000" class=""></path></g></svg>
@@ -415,7 +470,7 @@
 
                         <div class="faculty_content_box">
                             <div class="faculty_name">Dr. Gitanjali Roy</div>
-                            <div class="faculty_position">(Assistant Professor)</div>
+                            <div class="faculty_position">Assistant Professor</div>
 
                             <a class="faculty_mail" href="mailto:gitanjali.roy@ssla.edu.in">
                                 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M467 76H45C20.137 76 0 96.262 0 121v270c0 24.885 20.285 45 45 45h422c24.655 0 45-20.03 45-45V121c0-24.694-20.057-45-45-45m-6.302 30L287.82 277.967c-8.5 8.5-19.8 13.18-31.82 13.18s-23.32-4.681-31.848-13.208L51.302 106zM30 384.894V127.125L159.638 256.08zM51.321 406l129.587-128.763 22.059 21.943c14.166 14.166 33 21.967 53.033 21.967s38.867-7.801 53.005-21.939l22.087-21.971L460.679 406zM482 384.894 352.362 256.08 482 127.125z" fill="#007382" opacity="1" data-original="#000000" class=""></path></g></svg>
@@ -441,7 +496,7 @@
 
                         <div class="faculty_content_box">
                             <div class="faculty_name">Dr. Esha Prasad</div>
-                            <div class="faculty_position">(Assistant Professor)</div>
+                            <div class="faculty_position">Assistant Professor</div>
 
                             <a class="faculty_mail" href="mailto:esha.prasad@ssla.edu.in">
                                 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M467 76H45C20.137 76 0 96.262 0 121v270c0 24.885 20.285 45 45 45h422c24.655 0 45-20.03 45-45V121c0-24.694-20.057-45-45-45m-6.302 30L287.82 277.967c-8.5 8.5-19.8 13.18-31.82 13.18s-23.32-4.681-31.848-13.208L51.302 106zM30 384.894V127.125L159.638 256.08zM51.321 406l129.587-128.763 22.059 21.943c14.166 14.166 33 21.967 53.033 21.967s38.867-7.801 53.005-21.939l22.087-21.971L460.679 406zM482 384.894 352.362 256.08 482 127.125z" fill="#007382" opacity="1" data-original="#000000" class=""></path></g></svg>
@@ -467,7 +522,7 @@
 
                         <div class="faculty_content_box">
                             <div class="faculty_name">Dr. Debapriya Ganguly</div>
-                            <div class="faculty_position">(Assistant Professor)</div>
+                            <div class="faculty_position">Assistant Professor</div>
 
                             <a class="faculty_mail" href="mailto:debapriya.ganguly@ssla.edu.in ">
                                 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M467 76H45C20.137 76 0 96.262 0 121v270c0 24.885 20.285 45 45 45h422c24.655 0 45-20.03 45-45V121c0-24.694-20.057-45-45-45m-6.302 30L287.82 277.967c-8.5 8.5-19.8 13.18-31.82 13.18s-23.32-4.681-31.848-13.208L51.302 106zM30 384.894V127.125L159.638 256.08zM51.321 406l129.587-128.763 22.059 21.943c14.166 14.166 33 21.967 53.033 21.967s38.867-7.801 53.005-21.939l22.087-21.971L460.679 406zM482 384.894 352.362 256.08 482 127.125z" fill="#007382" opacity="1" data-original="#000000" class=""></path></g></svg>
@@ -493,7 +548,7 @@
 
                         <div class="faculty_content_box">
                             <div class="faculty_name">Dr. Anurupa Ghatge</div>
-                            <div class="faculty_position">(Assistant Professor)</div>
+                            <div class="faculty_position">Assistant Professor</div>
 
                             <a class="faculty_mail" href="mailto:Demo@ssla.edu.in">
                                 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M467 76H45C20.137 76 0 96.262 0 121v270c0 24.885 20.285 45 45 45h422c24.655 0 45-20.03 45-45V121c0-24.694-20.057-45-45-45m-6.302 30L287.82 277.967c-8.5 8.5-19.8 13.18-31.82 13.18s-23.32-4.681-31.848-13.208L51.302 106zM30 384.894V127.125L159.638 256.08zM51.321 406l129.587-128.763 22.059 21.943c14.166 14.166 33 21.967 53.033 21.967s38.867-7.801 53.005-21.939l22.087-21.971L460.679 406zM482 384.894 352.362 256.08 482 127.125z" fill="#007382" opacity="1" data-original="#000000" class=""></path></g></svg>
@@ -518,7 +573,7 @@
                         </div>
                         <div class="faculty_content_box">
                             <div class="faculty_name">Ms. Atiya Fatima </div>
-                            <div class="faculty_position">(Adjunct Faculty)</div>
+                            <div class="faculty_position">Adjunct Faculty</div>
                             <a class="faculty_mail" href="mailto:atiya.fathima@ssla.edu.in">
                                 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M467 76H45C20.137 76 0 96.262 0 121v270c0 24.885 20.285 45 45 45h422c24.655 0 45-20.03 45-45V121c0-24.694-20.057-45-45-45m-6.302 30L287.82 277.967c-8.5 8.5-19.8 13.18-31.82 13.18s-23.32-4.681-31.848-13.208L51.302 106zM30 384.894V127.125L159.638 256.08zM51.321 406l129.587-128.763 22.059 21.943c14.166 14.166 33 21.967 53.033 21.967s38.867-7.801 53.005-21.939l22.087-21.971L460.679 406zM482 384.894 352.362 256.08 482 127.125z" fill="#007382" opacity="1" data-original="#000000" class=""></path></g></svg>
                                 atiya.fathima@ssla.edu.in
@@ -539,7 +594,7 @@
                         </div>
                         <div class="faculty_content_box">
                             <div class="faculty_name">Dr. Renu Vinod</div>
-                            <div class="faculty_position">(Adjunct Faculty)</div>
+                            <div class="faculty_position">Adjunct Faculty</div>
                             <a class="faculty_mail" href="mailto:renu.vinod@ssla.edu.in">
                                 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M467 76H45C20.137 76 0 96.262 0 121v270c0 24.885 20.285 45 45 45h422c24.655 0 45-20.03 45-45V121c0-24.694-20.057-45-45-45m-6.302 30L287.82 277.967c-8.5 8.5-19.8 13.18-31.82 13.18s-23.32-4.681-31.848-13.208L51.302 106zM30 384.894V127.125L159.638 256.08zM51.321 406l129.587-128.763 22.059 21.943c14.166 14.166 33 21.967 53.033 21.967s38.867-7.801 53.005-21.939l22.087-21.971L460.679 406zM482 384.894 352.362 256.08 482 127.125z" fill="#007382" opacity="1" data-original="#000000" class=""></path></g></svg>
                                 renu.vinod@ssla.edu.in
@@ -560,7 +615,7 @@
                         </div>
                         <div class="faculty_content_box">
                             <div class="faculty_name">Ms. Karishma Modi</div>
-                            <div class="faculty_position">(Adjunct Faculty)</div>
+                            <div class="faculty_position">Adjunct Faculty</div>
                             <a class="faculty_mail" href="mailto:karishma.modi@ssla.edu.in">
                                 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M467 76H45C20.137 76 0 96.262 0 121v270c0 24.885 20.285 45 45 45h422c24.655 0 45-20.03 45-45V121c0-24.694-20.057-45-45-45m-6.302 30L287.82 277.967c-8.5 8.5-19.8 13.18-31.82 13.18s-23.32-4.681-31.848-13.208L51.302 106zM30 384.894V127.125L159.638 256.08zM51.321 406l129.587-128.763 22.059 21.943c14.166 14.166 33 21.967 53.033 21.967s38.867-7.801 53.005-21.939l22.087-21.971L460.679 406zM482 384.894 352.362 256.08 482 127.125z" fill="#007382" opacity="1" data-original="#000000" class=""></path></g></svg>
                                 karishma.modi@ssla.edu.in
@@ -581,7 +636,7 @@
                         </div>
                         <div class="faculty_content_box">
                             <div class="faculty_name">Dr. Aditi Athreya</div>
-                            <div class="faculty_position">(Assistant Professor)</div>
+                            <div class="faculty_position">Assistant Professor</div>
                             <a class="faculty_mail" href="mailto:aditi.athreya@ssla.edu.in ">
                                 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M467 76H45C20.137 76 0 96.262 0 121v270c0 24.885 20.285 45 45 45h422c24.655 0 45-20.03 45-45V121c0-24.694-20.057-45-45-45m-6.302 30L287.82 277.967c-8.5 8.5-19.8 13.18-31.82 13.18s-23.32-4.681-31.848-13.208L51.302 106zM30 384.894V127.125L159.638 256.08zM51.321 406l129.587-128.763 22.059 21.943c14.166 14.166 33 21.967 53.033 21.967s38.867-7.801 53.005-21.939l22.087-21.971L460.679 406zM482 384.894 352.362 256.08 482 127.125z" fill="#007382" opacity="1" data-original="#000000" class=""></path></g></svg>
                               aditi.athreya@ssla.edu.in 
@@ -602,7 +657,7 @@
                         </div>
                         <div class="faculty_content_box">
                             <div class="faculty_name">Dr. Silvia Fernandes</div>
-                            <div class="faculty_position">(Assistant Professor)</div>
+                            <div class="faculty_position">Assistant Professor</div>
                             <a class="faculty_mail" href="mailto:silvia.fernandes09@gmail.com">
                                 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M467 76H45C20.137 76 0 96.262 0 121v270c0 24.885 20.285 45 45 45h422c24.655 0 45-20.03 45-45V121c0-24.694-20.057-45-45-45m-6.302 30L287.82 277.967c-8.5 8.5-19.8 13.18-31.82 13.18s-23.32-4.681-31.848-13.208L51.302 106zM30 384.894V127.125L159.638 256.08zM51.321 406l129.587-128.763 22.059 21.943c14.166 14.166 33 21.967 53.033 21.967s38.867-7.801 53.005-21.939l22.087-21.971L460.679 406zM482 384.894 352.362 256.08 482 127.125z" fill="#007382" opacity="1" data-original="#000000" class=""></path></g></svg>
                                 silvia.fernandes09@gmail.com
@@ -622,7 +677,7 @@
                     </div>
                     <div class="faculty_content_box">
                         <div class="faculty_name">Dr. Abhik Bhattacharya  </div>
-                        <div class="faculty_position">(Assistant Professor)</div>
+                        <div class="faculty_position">Assistant Professor</div>
                         <a class="faculty_mail" href="mailto:abhik.bhattacharya@ssla.edu.in">
                             <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
                                 <path

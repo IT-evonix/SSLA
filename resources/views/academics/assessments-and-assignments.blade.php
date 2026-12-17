@@ -34,12 +34,20 @@
                                 develop innovative solutions to problems rather than just focusing on facts and figures
                                 or theoretical concepts.
                             </p>
-                            <p>
+                            <p class="m-0">
                                 The programme structure at SSLA follows a semester pattern with Continuous Assessments
                                 (CAs) and a Semester End Evaluation/Term End Evaluation (SEE/TE). Both components are
                                 designed and conducted by the faculty to suit the needs and learning outcomes of the
                                 course.
                             </p>
+                            <div class="row justify-content-center">
+                                <div class="col-lg-6">
+                                    <div class="assessment_growth_map_imgbox">
+                                        <img src="{{ asset('assets/images/academics/Assessment-Evaluation-Growth-Map.webp') }}"
+                                            alt="Assessment and Evaluation Growth Map" class="img-fluid d-block mx-auto">
+                                    </div>
+                                </div>
+                            </div>
                             <p>
                                 The minimum number of assessments/evaluations is determined as n+1, where n refers to
                                 the total number of credits for a course.

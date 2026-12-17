@@ -3803,7 +3803,24 @@
   }
 
   .cjids_main .inner_section {
-      padding: 120px 0 0 0;
+      padding: 60px 0 0 0;
+  }
+
+  .cjids_main .cjids_intro_mainbox {
+      display: grid;
+      grid-template-columns: 0.8fr 1fr;
+      gap: 50px;
+  }
+
+  .cjids_main .cjids_intro_leftbox img {
+      width: 100%;
+      height: auto;
+      border: 1px solid #dedede;
+      border-radius: 20px;
+  }
+
+  .cjids_main .cjids_intro_rightbox {
+      align-self: center;
   }
 
   .conflunence_content_heading {
@@ -3926,6 +3943,12 @@
       color: var(--color-white);
   }
 
+  .cjids_main .cjids_knownmore_content_btn a {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+  }
+
   .cjids_knownmore_margin {
       margin: 30px 0 0 0;
   }
@@ -3941,6 +3964,36 @@
 
   .cjids_table_section table {
       color: var(--color-black);
+  }
+
+  .cjids_main .cjids_table_email,
+  .cjids_main .cjids_table_phone {
+      display: inline-flex;
+      align-items: center;
+  }
+
+  .cjids_main .cjids_table_email a,
+  .cjids_main .cjids_table_phone a {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--color-green);
+      font-family: 'Roboto-Medium';
+      font-size: 16px;
+      text-decoration: none;
+      transition: color 0.3s ease;
+  }
+
+  .cjids_main .cjids_table_email a:hover,
+  .cjids_main .cjids_table_phone a:hover {
+      color: var(--color-red);
+  }
+
+  .cjids_main .cjids_table_email_icon,
+  .cjids_main .cjids_table_phone_icon {
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
   }
 
   /* CJIDS page ends  */
@@ -5090,8 +5143,8 @@
   /* Assessments and assignments page start  */
 
   .assessment_assignment_section {
-      padding: 60px 0;
-      background-color: #F0F9FA;
+      padding: 60px 0 0 0;
+      /* background-color: #F0F9FA; */
   }
 
   .assessment_assignment_mainbox p {
@@ -5111,6 +5164,10 @@
       padding: 60px 0 0 0;
   }
 
+  .assessment_assignment_main .assessment_growth_map_imgbox {
+      margin: 40px 0;
+  }
+
   .assignment_para_listingbox {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -5119,6 +5176,266 @@
 
   .assignment_table_mainbox .table {
       margin-bottom: 0;
+  }
+
+  /* CA + TE evaluation overview */
+  .assessment_assignment_main .ca_te_wrapper {
+      max-width: 860px;
+      margin: 40px auto;
+  }
+
+  .assessment_assignment_main .ca_te_cards {
+      display: grid;
+      grid-template-columns: 1fr 54px 1fr;
+      align-items: stretch;
+  }
+
+  .assessment_assignment_main .ca_te_card {
+      display: flex;
+      flex-direction: column;
+      border-radius: 18px;
+      overflow: hidden;
+  }
+
+  .assessment_assignment_main .ca_te_card_head {
+      font-family: 'Roboto-Bold';
+      font-size: 30px;
+      line-height: 1.15;
+      color: #14213a;
+      text-align: center;
+      padding: 12px 16px 14px;
+  }
+
+  .assessment_assignment_main .ca_te_card_ca .ca_te_card_head {
+      background-color: #BDDAD7;
+  }
+
+  .assessment_assignment_main .ca_te_card_te .ca_te_card_head {
+      background-color: #F5D1CA;
+  }
+
+  .assessment_assignment_main .ca_te_card_body {
+      flex: 1;
+      padding: 24px 30px 28px;
+  }
+
+  .assessment_assignment_main .ca_te_card_ca .ca_te_card_body {
+      background-color: #E8F1F0;
+  }
+
+  .assessment_assignment_main .ca_te_card_te .ca_te_card_body {
+      background-color: #FAECE6;
+  }
+
+  .assessment_assignment_main .ca_te_tagline {
+      font-family: 'Roboto-Medium';
+      font-size: 20px;
+      line-height: 1.3;
+      color: #14213a;
+      text-align: center;
+      margin: 0 0 6px;
+  }
+
+  .assessment_assignment_main .ca_te_icon {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 116px;
+      margin: 8px 0 16px;
+  }
+
+  .assessment_assignment_main .ca_te_icon svg {
+      display: block;
+      width: auto;
+  }
+
+  .assessment_assignment_main .ca_te_card_te .ca_te_icon {
+      margin-top: 34px;
+  }
+
+  .assessment_assignment_main .ca_te_card_ca .ca_te_icon svg {
+      height: 104px;
+  }
+
+  .assessment_assignment_main .ca_te_card_te .ca_te_icon svg {
+      height: 112px;
+  }
+
+  .assessment_assignment_main .ca_te_divider {
+      height: 1px;
+      margin: 0 0 18px;
+  }
+
+  .assessment_assignment_main .ca_te_card_ca .ca_te_divider {
+      background-color: #CBE1DE;
+  }
+
+  .assessment_assignment_main .ca_te_card_te .ca_te_divider {
+      background-color: #F0C7BF;
+  }
+
+  .assessment_assignment_main .ca_te_list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+  }
+
+  .assessment_assignment_main .ca_te_list li {
+      position: relative;
+      padding: 0 0 0 24px;
+      margin: 0 0 11px;
+      font-family: 'Roboto-Regular';
+      font-size: 19px;
+      line-height: 1.3;
+      color: #14213a;
+      text-align: left;
+  }
+
+  .assessment_assignment_main .ca_te_list li:last-child {
+      margin-bottom: 0;
+  }
+
+  .assessment_assignment_main .ca_te_list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 7px;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+  }
+
+  .assessment_assignment_main .ca_te_list_ca li::before {
+      background-color: #26978A;
+  }
+
+  .assessment_assignment_main .ca_te_list_te li::before {
+      background-color: #D35C58;
+  }
+
+  .assessment_assignment_main .ca_te_plus {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+  }
+
+  .assessment_assignment_main .ca_te_plus svg {
+      display: block;
+  }
+
+  .assessment_assignment_main .ca_te_brace {
+      padding: 0 18px;
+      margin-top: 6px;
+      height: 44px;
+  }
+
+  .assessment_assignment_main .ca_te_brace svg {
+      display: block;
+      width: 100%;
+      height: 100%;
+  }
+
+  .assessment_assignment_main .ca_te_banner {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      background-color: #DBD1EA;
+      border-radius: 16px;
+      padding: 16px 26px;
+      min-height: 96px;
+      margin-top: 6px;
+  }
+
+  .assessment_assignment_main .ca_te_banner_icon {
+      flex: 0 0 auto;
+  }
+
+  .assessment_assignment_main .ca_te_banner_icon svg {
+      display: block;
+      height: 64px;
+      width: auto;
+  }
+
+  .assessment_assignment_main .ca_te_banner_sep {
+      flex: 0 0 auto;
+      width: 2px;
+      height: 56px;
+      background-color: #14213a;
+      border-radius: 2px;
+  }
+
+  .assessment_assignment_main .ca_te_banner_text {
+      min-width: 0;
+  }
+
+  .assessment_assignment_main .ca_te_banner_heading {
+      font-family: 'Roboto-Bold';
+      font-size: 22px;
+      line-height: 1.25;
+      color: #14213a;
+      margin: 0 0 4px;
+  }
+
+  .assessment_assignment_main .ca_te_banner_sub {
+      font-family: 'Roboto-Regular';
+      font-size: 16px;
+      line-height: 1.3;
+      color: #14213a;
+  }
+
+  @media (max-width: 767.98px) {
+      .assessment_assignment_main .ca_te_cards {
+          grid-template-columns: 1fr;
+          gap: 14px;
+      }
+
+      .assessment_assignment_main .ca_te_brace {
+          margin-top: 2px;
+      }
+
+      .assessment_assignment_main .ca_te_card_te .ca_te_icon {
+          margin-top: 8px;
+      }
+
+      .assessment_assignment_main .ca_te_banner {
+          flex-wrap: wrap;
+          gap: 12px 16px;
+          padding: 16px 18px;
+      }
+
+      .assessment_assignment_main .ca_te_banner_text {
+          flex: 1 1 220px;
+      }
+  }
+
+  @media (max-width: 575.98px) {
+      .assessment_assignment_main .ca_te_card_head {
+          font-size: 22px;
+      }
+
+      .assessment_assignment_main .ca_te_tagline {
+          font-size: 17px;
+      }
+
+      .assessment_assignment_main .ca_te_list li {
+          font-size: 17px;
+      }
+
+      .assessment_assignment_main .ca_te_banner_heading {
+          font-size: 17px;
+      }
+
+      .assessment_assignment_main .ca_te_banner_sub {
+          font-size: 13.5px;
+      }
+
+      .assessment_assignment_main .ca_te_banner_icon svg {
+          height: 46px;
+      }
+
+      .assessment_assignment_main .ca_te_banner_sep {
+          height: 42px;
+      }
   }
 
   /* Assessments and assignments page ends  */
@@ -5607,9 +5924,9 @@
       transition: all 0.3s;
   }
 
-  .new_tab_courses_listing:hover {
+  /* .new_tab_courses_listing:hover {
       box-shadow: 4px 4px 12px #00738273;
-  }
+  } */
 
   .new_tab_courses_listing>* {
       grid-area: 1/1;
@@ -6414,7 +6731,8 @@
 
   .cjids_gallary_section {
       padding: 40px 0;
-      background-color: #f5f5f5;
+      /* background-color: #f5f5f5; */
+      background-color: var(--color-red);
       margin: 60px 0 0 0;
   }
 
@@ -6748,8 +7066,8 @@
   }
 
   .lab_collection_section {
-      padding: 60px 0;
-      background-color: #fff5f5;
+      /* padding: 60px 0; */
+      /* background-color: #fff5f5; */
       margin: 60px 0 0 0;
   }
 
@@ -6787,10 +7105,10 @@
   }
 
   .lab_collection_listing {
-      border: 1px solid #dedede;
+      /* border: 1px solid #dedede; */
       padding: 12px;
-      border-radius: 12px;
-      background-color: #ffffff;
+      /* border-radius: 12px; */
+      /* background-color: #ffffff; */
   }
 
   .lab_membership_mainbox {
@@ -6828,8 +7146,8 @@
       gap: 10px;
       align-items: center;
       padding: 10px;
-      background-color: #f2f2f2;
-      border-radius: 12px;
+      /* background-color: #f2f2f2; */
+      /* border-radius: 12px; */
   }
 
   .lab_membership_left_listing:not(:last-child) {
@@ -7895,6 +8213,12 @@
     display: flex;
     justify-content: center;
 }
+
+.abc_new_listing {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
   /*============== Media quiry start   ================*/
   @media (min-width: 1400px) and (max-width: 1440px) {
       .header_banner_section {
@@ -8870,6 +9194,11 @@
       }
 
       .about_ssla_mainbox {
+          grid-template-columns: 1fr;
+          gap: 30px;
+      }
+
+      .cjids_main .cjids_intro_mainbox {
           grid-template-columns: 1fr;
           gap: 30px;
       }

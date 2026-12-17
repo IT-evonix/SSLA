@@ -1,4 +1,19 @@
 @include('header')
+<style>
+    .staff-page .faculty_content_box {
+        text-align: center;
+    }
+
+    .staff-page .faculty_name {
+        font-weight: 700;
+        text-align: center;
+    }
+
+    .staff-page .faculty_position {
+        color: #000;
+        text-align: center;
+    }
+</style>
 <!-- <div class="banner_box">
     <img src="{{ asset('assets/images/about/about-banner-image.webp') }}') }}" alt="Banner image" class="img-fluid">
 </div> -->
@@ -13,7 +28,7 @@
 </div>
 </section>
 <!-- Responsive Header ends  -->
-<main class="staff_main">
+<main class="staff_main staff-page">
     <!-- Inner section start -->
     <section class="inner_section">
         <h1 class="inner__red_heading">Staff</h1>

@@ -29,6 +29,9 @@ body{
             <div class="row">
                 <div class="col-lg-12" id="top">
                     <h1 class="inner__red_heading">Explore Our Courses</h1>
+                    <p class="text-center">
+                        Discover a curriculum that combines interdisciplinary learning with opportunities to develop both depth and breadth in your chosen areas of study.
+                    </p>
                 </div>
             </div>
             <div class="row">
@@ -68,13 +71,7 @@ body{
                                     <div class="new_tab_courses_mainbox">
                                         <div class="new_tab_courses_parabox">
                                             <p>
-                                                It closely mirrors international standards for Liberal Arts where
-                                                students are offered a wide range of learning experiences through the
-                                                Electives, Cores, Majors and Minors. The Electives and Cores offer an
-                                                interdisciplinary base and the Major and Minor provide an in depth
-                                                understanding of the disciplines. Liberal Arts at SSLA also aims to
-                                                fulfil a niche gap in the industry by inculcating core transferable
-                                                skills among its students
+                                                Provide in-depth knowledge and disciplinary expertise in a chosen field of study, developing the foundations for advanced learning, research and professional engagement.
                                             </p>
                                         </div>
                                         <div class="new_tab_courses_listing_mainbox">
@@ -377,8 +374,12 @@ body{
                                 </div>
                                 <div class="tab-pane fade" id="profile-tab-pane" role="tabpanel"
                                     aria-labelledby="profile-tab" tabindex="0">
+                                    <div class="new_tab_courses_parabox">
+                                        <p>
+                                            Allow students to explore a second area of study, complementing their major and broadening their academic perspectives.
+                                        </p>
+                                    </div>
                                     <div class="our_courses_list_mainbox">
-
                                         <div class="new_tab_courses_listing_mainbox">
 
                                             <a href="{{url('/course-integrated-biology')}}"
@@ -584,15 +585,16 @@ body{
                                                 </div>
                                             </a>
                                         </div>
-
-
                                     </div>
                                 </div>
                                 <div class="tab-pane fade" id="contact-tab-pane" role="tabpanel"
                                     aria-labelledby="contact-tab" tabindex="0">
-
+                                    <div class="new_tab_courses_parabox">
+                                        <p>
+                                            Build a common foundation in liberal arts and sciences, introducing students to diverse disciplines, modes of inquiry and essential academic skills.
+                                        </p>
+                                    </div>
                                     <div class="our_courses_list_mainbox">
-
                                         <div class="new_tab_courses_listing_mainbox">
 
                                             <a href="{{url('/semester-one')}}" class="new_tab_courses_listing">
@@ -754,12 +756,15 @@ body{
 
 
                                         </div>
-
-
                                     </div>
                                 </div>
                                 <div class="tab-pane fade" id="settings-tab-pane" role="tabpanel"
                                     aria-labelledby="settings-tab" tabindex="0">
+                                    <div class="new_tab_courses_parabox">
+                                        <p>
+                                            Give students the flexibility to explore subjects beyond their major and minor, pursue personal interests and engage with new areas of knowledge.
+                                        </p>
+                                    </div>
                                     <div class="our_courses_list_mainbox table__our_courses_list_mainbox m-0">
                                         <div class="table-responsive" style="min-width: 100%;">
                                             <table class="table">
