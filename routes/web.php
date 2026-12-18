@@ -712,14 +712,18 @@ Route::get('gitanjali-roy', function () {
     return view('/community/gitanjalifacultydetails', ['data_arr' => $data_arr]);
 })->name('community.gitanjali-roy');
 
-Route::get('student', function () {
+Route::get('students', function () {
     $data_arr = array();
     $data_arr['title'] = "Students at SSLA Pune | Liberal Arts Programme India";
     $data_arr['keywords'] = "liberal arts programme, BA hons humanities and social sciences, bachelor of arts honours";
     $data_arr['description'] = "Student life at SSLA Pune within a liberal arts programme offering BA Hons Humanities and Social Sciences and Bachelor of Arts Honours degrees in Pune.";
-    $data_arr['canonical'] = "https://www.ssla.edu.in/student";
-    return view('/community/student', ['data_arr' => $data_arr]);
-})->name('community.student');
+    $data_arr['canonical'] = "https://www.ssla.edu.in/students";
+    return view('/community/students', ['data_arr' => $data_arr]);
+})->name('community.students');
+
+Route::get('student', function () {
+    return redirect('/students', 301);
+});
 
 Route::get('anurupa-ghatge', function () {
     $data_arr = array();
@@ -1010,6 +1014,24 @@ Route::get('orientation-week', function () {
     $data_arr['description'] = "Pursue a BA in Arts and Science or Bachelor of Arts Honours at SSLA Pune. Enjoy a comprehensive curriculum that fosters critical thinking and interdisciplinary learning.";
     $data_arr['canonical'] = "https://www.ssla.edu.in/orientation-week";
     return view('/events/orientation-week', ['data_arr' => $data_arr]);
+})->name('events.');
+
+Route::get('student-lead-events', function () {
+    $data_arr = array();
+    $data_arr['title'] = "Student Lead Events | Symbiosis School for Liberal Arts Pune";
+    $data_arr['keywords'] = "student lead events, student-led initiatives, SSLA events, Symbiosis School for Liberal Arts Pune, student clubs, campus events";
+    $data_arr['description'] = "Explore student-led events and initiatives at Symbiosis School for Liberal Arts (SSLA), Pune, celebrating creativity, leadership and community.";
+    $data_arr['canonical'] = "https://www.ssla.edu.in/student-lead-events";
+    return view('/events/student-lead-events', ['data_arr' => $data_arr]);
+})->name('events.');
+
+Route::get('ssla-farewell-ceremony', function () {
+    $data_arr = array();
+    $data_arr['title'] = "SSLA Farewell Ceremony | Symbiosis School for Liberal Arts Pune";
+    $data_arr['keywords'] = "SSLA farewell ceremony, Symbiosis School for Liberal Arts farewell, graduating students celebration, SSLA Pune events";
+    $data_arr['description'] = "SSLA Farewell Ceremony celebrates the achievements, experiences and growth of graduating students at Symbiosis School for Liberal Arts, Pune.";
+    $data_arr['canonical'] = "https://www.ssla.edu.in/ssla-farewell-ceremony";
+    return view('/events/ssla-farewell-ceremony', ['data_arr' => $data_arr]);
 })->name('events.');
 
 ///////// Events Routes Ends //////////

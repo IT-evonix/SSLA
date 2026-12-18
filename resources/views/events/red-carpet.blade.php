@@ -25,35 +25,6 @@
             </div>
             <div class="row">
                 <div class="col-lg-12">
-                    <div class="red_carpet_first_mainbox">
-                        <!-- <div class="red_carpet_background_img">
-                            <img src="{{ asset('assets/images/events/red-carpet-award.webp') }}" alt="Award image"
-                                class="img-fluid">
-                        </div> -->
-                        <div class="row">
-                            <div class="col-lg-12">
-                                <p class="m-0">
-                                    Red Carpet at Symbiosis School for Liberal Arts (SSLA) is the institute’s signature
-                                    annual
-                                    farewell and celebration evening, styled as SSLA’s own version of the Oscars and
-                                    dedicated
-                                    to its graduating cohort. Blending awards, performances, memory-making and glamour,
-                                    it acts
-                                    as both a convocation-adjacent rite of passage and a showcase of SSLA’s creative,
-                                    academic
-                                    and community spirit.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="red_carpet_second_section">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
                     <div class="red_carpet_second_mainbox">
                         <p>
                             Red Carpet at Symbiosis School for Liberal Arts (SSLA) is the institute’s signature annual farewell and celebration evening, styled as SSLA’s own version of the Oscars and dedicated to its graduating cohort. Blending awards, performances, memory-making and glamour, it acts as both a convocation-adjacent rite of passage and a showcase of SSLA’s creative, academic and community spirit.
@@ -73,6 +44,31 @@
                     </div>
                 </div>
             </div>
+            <!-- <div class="row">
+                <div class="col-lg-12">
+                    <div class="red_carpet_first_mainbox">
+                        <div class="red_carpet_background_img">
+                            <img src="{{ asset('assets/images/events/red-carpet-award.webp') }}" alt="Award image"
+                                class="img-fluid">
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <p class="m-0">
+                                    Red Carpet at Symbiosis School for Liberal Arts (SSLA) is the institute’s signature
+                                    annual
+                                    farewell and celebration evening, styled as SSLA’s own version of the Oscars and
+                                    dedicated
+                                    to its graduating cohort. Blending awards, performances, memory-making and glamour,
+                                    it acts
+                                    as both a convocation-adjacent rite of passage and a showcase of SSLA’s creative,
+                                    academic
+                                    and community spirit.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div> -->
         </div>
     </section>
     <section class="event_section innerpaes_event_sections" data-aos="fade-up">
