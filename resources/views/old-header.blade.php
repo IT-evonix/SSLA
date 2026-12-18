@@ -927,7 +927,7 @@
                                                                 </a>
                                                             </div>
                                                             <div class="megamenu_listing">
-                                                                <a href="{{url('/student')}}">
+                                                                <a href="{{url('/students')}}">
                                                                     <div class="mega_menu_icon_box">
                                                                         <svg width="14" height="14" x="0" y="0"
                                                                             viewBox="0 0 24 24">
@@ -940,7 +940,7 @@
                                                                             </g>
                                                                         </svg>
                                                                     </div>
-                                                                    <div class="mega_menu_name_box">Student</div>
+                                                                    <div class="mega_menu_name_box">Students</div>
                                                                 </a>
                                                             </div>
                                                             <div class="megamenu_listing">

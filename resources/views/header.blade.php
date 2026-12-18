@@ -925,8 +925,8 @@
                                                                         <div class="mega_menu_name_box">Staff</div>
                                                                     </a>
                                                                 </div>
-                                                                <div class="megamenu_listing {{ request()->is('student') ? 'sub_header_menu_active' : '' }}">
-                                                                    <a href="{{url('/student')}}">
+                                                                <div class="megamenu_listing {{ request()->is('students') ? 'sub_header_menu_active' : '' }}">
+                                                                    <a href="{{url('/students')}}">
                                                                         <div class="mega_menu_icon_box">
                                                                             <svg width="14" height="14" x="0" y="0"
                                                                                 viewBox="0 0 24 24">
@@ -939,7 +939,7 @@
                                                                                 </g>
                                                                             </svg>
                                                                         </div>
-                                                                        <div class="mega_menu_name_box">Student</div>
+                                                                        <div class="mega_menu_name_box">Students</div>
                                                                     </a>
                                                                 </div>
                                                                 <div class="megamenu_listing {{ request()->is('alumni') ? 'sub_header_menu_active' : '' }}">
@@ -1061,8 +1061,9 @@
                                                                         <div class="mega_menu_name_box">Red Carpet</div>
                                                                     </a>
                                                                 </div>
-                                                                <div class="megamenu_listing {{ request()->is('orientation-week') ? 'sub_header_menu_active' : '' }}">
-                                                                    <a href="{{url('/orientation-week')}}">
+                                                                <!-- <div class="megamenu_listing {{ request()->is('orientation-week') ? 'sub_header_menu_active' : '' }}"> -->
+                                                                <div class="megamenu_listing">
+                                                                    <a href="{{url('/deeksharambh')}}">
                                                                         <div class="mega_menu_icon_box">
                                                                             <svg width="14" height="14" x="0" y="0"
                                                                                 viewBox="0 0 24 24">
@@ -1165,6 +1166,40 @@
                                                                         </div>
                                                                         <div class="mega_menu_name_box">Symbiosis Literary
                                                                             Festival</div>
+                                                                    </a>
+                                                                </div>
+                                                                <div class="megamenu_listing {{ request()->is('student-lead-events') ? 'sub_header_menu_active' : '' }}">
+                                                                    <a href="{{url('/student-lead-events')}}">
+                                                                        <div class="mega_menu_icon_box">
+                                                                            <svg width="14" height="14" x="0" y="0"
+                                                                                viewBox="0 0 24 24">
+                                                                                <g
+                                                                                    transform="matrix(1.500000000000001,0,0,1.500000000000001,-5.999943256378181,-6.00239682197572)">
+                                                                                    <path fill="#ffffff" fill-rule="evenodd"
+                                                                                        d="M12.346 7.507a.75.75 0 0 1 1.059-.072l4.588 4a.75.75 0 0 1 0 1.13l-4.588 4a.75.75 0 1 1-.986-1.13l3.08-2.685H6.5a.75.75 0 0 1 0-1.5h8.998l-3.08-2.685a.75.75 0 0 1-.072-1.058z"
+                                                                                        clip-rule="evenodd" opacity="1"
+                                                                                        data-original="#000000"></path>
+                                                                                </g>
+                                                                            </svg>
+                                                                        </div>
+                                                                        <div class="mega_menu_name_box">Student Lead Events</div>
+                                                                    </a>
+                                                                </div>
+                                                                <div class="megamenu_listing {{ request()->is('ssla-farewell-ceremony') ? 'sub_header_menu_active' : '' }}">
+                                                                    <a href="{{url('/ssla-farewell-ceremony')}}">
+                                                                        <div class="mega_menu_icon_box">
+                                                                            <svg width="14" height="14" x="0" y="0"
+                                                                                viewBox="0 0 24 24">
+                                                                                <g
+                                                                                    transform="matrix(1.500000000000001,0,0,1.500000000000001,-5.999943256378181,-6.00239682197572)">
+                                                                                    <path fill="#ffffff" fill-rule="evenodd"
+                                                                                        d="M12.346 7.507a.75.75 0 0 1 1.059-.072l4.588 4a.75.75 0 0 1 0 1.13l-4.588 4a.75.75 0 1 1-.986-1.13l3.08-2.685H6.5a.75.75 0 0 1 0-1.5h8.998l-3.08-2.685a.75.75 0 0 1-.072-1.058z"
+                                                                                        clip-rule="evenodd" opacity="1"
+                                                                                        data-original="#000000"></path>
+                                                                                </g>
+                                                                            </svg>
+                                                                        </div>
+                                                                        <div class="mega_menu_name_box">SSLA Farewell Ceremony</div>
                                                                     </a>
                                                                 </div>
                                                                 <div class="megamenu_listing {{ request()->is('events-archives') ? 'sub_header_menu_active' : '' }}">
@@ -1439,7 +1474,7 @@ document.addEventListener('DOMContentLoaded', function() {
         { title: "Explore Our Courses (Majors/Minors)", path: "/courses", category: "Academics", keywords: ["courses", "explore courses", "majors", "minors", "cores", "electives"] },
         { title: "Faculty Profiles", path: "/faculty", category: "Community", keywords: ["faculty", "teachers", "professors", "lecturers", "staff list", "instructors"] },
         { title: "Staff Directory", path: "/staff", category: "Community", keywords: ["staff", "administration", "directory", "support staff", "office staff"] },
-        { title: "Student Life & Clubs", path: "/student", category: "Community", keywords: ["student", "student life", "clubs", "activities", "campus life", "committees"] },
+        { title: "Student Life & Clubs", path: "/students", category: "Community", keywords: ["student", "student life", "clubs", "activities", "campus life", "committees"] },
         { title: "Alumni Network & Success", path: "/alumni", category: "Community", keywords: ["alumni", "graduates", "alumni network", "success stories"] },
         { title: "Achievements & Awards", path: "/achievements", category: "Community", keywords: ["achievements", "awards", "ranking", "recognition", "success"] },
         { title: "Contact Us & Location", path: "/contact-us", category: "Contact Us", keywords: ["contact", "email", "phone number", "location", "address", "map", "office hours"] },
@@ -1448,7 +1483,9 @@ document.addEventListener('DOMContentLoaded', function() {
         { title: "Research Colloquia & Workshops", path: "/research-colloquium", category: "Research", keywords: ["colloquium", "colloquia", "workshops", "seminars", "research cafe"] },
         { title: "Thinking Research at SSLA", path: "/thinking-research-at-ssla", category: "Research", keywords: ["thinking research", "research philosophy", "methodology"] },
         { title: "Symbiosis Literary Festival", path: "/symbiosis-literary-festival", category: "Events", keywords: ["literary festival", "lit fest", "events", "speakers", "books", "authors"] },
+        { title: "Student Lead Events", path: "/student-lead-events", category: "Events", keywords: ["student lead events", "student-led initiatives", "student events", "clubs", "campus events"] },
         { title: "Red Carpet Event", path: "/red-carpet", category: "Events", keywords: ["red carpet", "annual event", "showcase", "exhibition", "celebration"] },
+        { title: "SSLA Farewell Ceremony", path: "/ssla-farewell-ceremony", category: "Events", keywords: ["farewell", "farewell ceremony", "graduating students", "celebration", "events"] },
         { title: "Inter-Collegiate Event (I.C.E.)", path: "/inter-collegiate-event", category: "Events", keywords: ["ice", "inter-collegiate", "festival", "competitions", "college fest"] },
         { title: "Life After SSLA Placement / Studies", path: "/life-after-ssla", category: "Admissions", keywords: ["life after ssla", "placements", "higher education", "jobs", "employability"] },
         
