@@ -629,8 +629,7 @@
 .director-profile-section .director-desk {
     /* margin-top: 30px;
     border-top: 1px solid #ddd; */
-    margin-bottom: 30px;
-    border-bottom: 1px solid #ddd;
+    /* margin-bottom: 30px; */
 }
 
 .director-profile-section .desk-toggle {

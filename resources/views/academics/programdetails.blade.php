@@ -42,21 +42,21 @@
                 <div class="col-lg-12">
                     <div class="inner_section_mainbox">
                         <div class="inner_section_left_box">
-                            <div class="row">
-                                <div class="col-lg-12">
-                                    <div>
-                                        <div class="row">
-                                            <div class="col-lg-12">
-                                                <p>
-                                                    Symbiosis School for Liberal Arts offers faculty and students the opportunity to engage with, understand, and reconcile a wide range of ideas, viewpoints, and perspectives across several disciplines within a flexible learning environment. It seeks to provide a cultural orientation to the world in which we live and equip students with ideas, analytical and communication skills, global perspectives, as well as the ability to synthesize knowledge and make informed and flexible value judgments.
-                                                </p>
-                                                <p class="m-0">
-                                                    SSLA endeavours to position itself as the preferred destination for students, faculty, larger academic fraternity, and industry to engage in interdisciplinary studies, rigorous research, community engagement, personal development growth and sustainable employability.  It aspires to provide a programme that assists young students to grow into critically conscious citizens who are able to find a healthy balance between personal, professional and civic life with a focus on strong academic foundation, sound ethical norms, civic mindedness, problem solving capabilities and transferable skills.
-                                                </p>
-                                            </div>
-                                        </div>
-                                    </div>
+                            <div class="ssla_media_flow_layout">
+                                <div class="ssla_media_flow_image">
+                                    <img src="{{ asset('assets/images/academics/what-SSLA-offer-program.webp') }}"
+                                        alt="SSLA transdisciplinary learning" width="1080" height="795"
+                                        class="img-fluid">
                                 </div>
+                                <div class="ssla_media_flow_content">
+                                    <p>
+                                        Symbiosis School for Liberal Arts offers faculty and students the opportunity to engage with, understand, and reconcile a wide range of ideas, viewpoints, and perspectives across several disciplines within a flexible learning environment. It seeks to provide a cultural orientation to the world in which we live and equip students with ideas, analytical and communication skills, global perspectives, as well as the ability to synthesize knowledge and make informed and flexible value judgments.
+                                    </p>
+                                    <p class="m-0">
+                                        SSLA endeavours to position itself as the preferred destination for students, faculty, larger academic fraternity, and industry to engage in interdisciplinary studies, rigorous research, community engagement, personal development growth and sustainable employability.  It aspires to provide a programme that assists young students to grow into critically conscious citizens who are able to find a healthy balance between personal, professional and civic life with a focus on strong academic foundation, sound ethical norms, civic mindedness, problem solving capabilities and transferable skills.
+                                    </p>
+                                </div>
+                                <div class="ssla_media_flow_below"></div>
                             </div>
                             <div class="modal fade" id="exampleModal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
                                 <div class="modal-dialog modal-dialog-centered modal-xl modal-dialog-scrollable">
