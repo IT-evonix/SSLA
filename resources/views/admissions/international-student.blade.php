@@ -160,13 +160,9 @@
     <div class="container">
         <div class="row">
             <div class="col-lg-12">
-                <div class="cjids_knownmore_content">
-                    International students seeking admission-related information <br> can contact us at the email address below.
-                </div>
-                <div class="cjids_knownmore_content_btn text-center">
-                    <a href="mailto:intadmissions@symbiosis.ac.in" class="green_anchore_tag">
-                        intadmissions@symbiosis.ac.in
-                    </a>
+                <div class="cjids_knownmore_content new_inter_stud_email_content">
+                    International students seeking admission-related information <br> can contact us at
+                    <a href="mailto:intadmissions@symbiosis.ac.in" class="green_anchore_tag">intadmissions@symbiosis.ac.in</a>
                 </div>
             </div>
         </div>

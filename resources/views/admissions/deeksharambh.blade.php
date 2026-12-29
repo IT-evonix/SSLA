@@ -35,13 +35,13 @@
                                             <div class="row">
                                                 <div class="col-lg-12">
                                                     <div class="deeksha_content_mainbox">
-                                                        <div class="my_deeksha_firstbox">
-                                                            <div class="my_deeksha_firstbox_left">
+                                                        <div class="ssla_media_flow_layout">
+                                                            <div class="ssla_media_flow_image ssla_media_flow_image_rounded">
                                                                 <img src="{{ asset('assets/images/admissions/Pawan-Varma-Orientation2026.webp') }}"
                                                                     alt="Pawan-Varma" class="img-fluid">
                                                             </div>
-                                                            <div class="my_deeksha_firstbox_right">
-                                                                <p class="m-0">
+                                                            <div class="ssla_media_flow_content">
+                                                                <p>
                                                                     Orientation Week at Symbiosis School for Liberal
                                                                     Arts marks the beginning of an exciting intellectual
                                                                     journey. Designed to welcome incoming students into
@@ -55,17 +55,18 @@
                                                                     academic journey with confidence, curiosity and a
                                                                     sense of belonging.
                                                                 </p>
+                                                                <p class="m-0">
+                                                                    Through a series of interactive sessions, discussions,
+                                                                    activities and campus experiences, students gain an
+                                                                    understanding of what to expect from their undergraduate
+                                                                    years. The programme also provides parents with an
+                                                                    opportunity to understand the institution and the support
+                                                                    available to their children as they transition into
+                                                                    university life.
+                                                                </p>
                                                             </div>
+                                                            <div class="ssla_media_flow_below"></div>
                                                         </div>
-                                                        <p class="m-0">
-                                                            Through a series of interactive sessions, discussions,
-                                                            activities and campus experiences, students gain an
-                                                            understanding of what to expect from their undergraduate
-                                                            years. The programme also provides parents with an
-                                                            opportunity to understand the institution and the support
-                                                            available to their children as they transition into
-                                                            university life.
-                                                        </p>
                                                     </div>
                                                     <div class="new_deeksha_content_mainbox">
                                                         <div class="new_deeksha_content_mainbox_listing">

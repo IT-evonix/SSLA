@@ -29,40 +29,18 @@
                         <div class="inner_section_left_box">
                             <div class="vision_mission_mainbox">
                                 <div class="new_about_ssla_mainbox">
-                                    <div class="about_ssla_mainbox" data-aos="fade-up">
-                                        <div class="about_ssla_main_leftbox">
-                                            <!-- <div class="about_ssla_first_box">
-                                                <div class="about_ssla_first_imgbox">
-                                                    <img src="{{ asset('assets/images/about/viman-nagar-campus.webp') }}"
-                                                        alt="Symbiosis Image" class="img-fluid">
-                                                </div>
-                                                <div class="about_ssla_first_estbox">
-                                                    EST 2011
-                                                </div>
-                                            </div>
-                                            <div class="about_ssla_secound_box">
-                                                <div class="about_ssla_second_patternbox">
-                                                    <img src="{{ asset('assets/images/about/lines-image.png') }}" alt=""
-                                                        class="img-fluid">
-                                                </div>
-                                                <div class="about_ssla_second_imgbox">
-                                                    <img src="{{ asset('assets/images/about/degree-image.webp') }}"
-                                                        alt="" class="img-fluid">
-                                                </div>
-                                            </div> -->
+                                    <div class="ssla_media_flow_layout" data-aos="fade-up">
+                                        <div class="ssla_media_flow_image ssla_media_flow_image_rounded">
                                             <img src="{{ asset('assets/images/about/viman-nagar-campus.webp') }}"
-                                                        alt="Symbiosis Image" class="img-fluid">
+                                                alt="Symbiosis Image" width="1536" height="785" class="img-fluid">
                                         </div>
-                                        <div class="about_ssla_main_rightbox">
-                                            <div class="about_ssla_firstbox">
-                                                <p>
-                                                    Symbiosis School for Liberal Arts (SSLA) is India’s first liberal
-                                                    arts college to offer a four-year full time degree: Bachelor of Arts
-                                                    / Bachelor of Science (Liberal Arts) Honours with Research and
-                                                    Bachelor of Arts / Bachelor of Science (Liberal Arts) Honours.
-                                                </p>
-                                            </div>
-
+                                        <div class="ssla_media_flow_content about_ssla_main_rightbox">
+                                            <p class="about_ssla_firstbox_para">
+                                                Symbiosis School for Liberal Arts (SSLA) is India’s first liberal
+                                                arts college to offer a four-year full time degree: Bachelor of Arts
+                                                / Bachelor of Science (Liberal Arts) Honours with Research and
+                                                Bachelor of Arts / Bachelor of Science (Liberal Arts) Honours.
+                                            </p>
                                             <p class="m-0">
                                                 Established 15 years ago, SSLA offers a wide spectrum of 24
                                                 specialisations from diverse fields such as Social Sciences, Humanities,
@@ -72,27 +50,35 @@
                                                 excellence and legacy of Symbiosis International (Deemed University).
                                             </p>
                                         </div>
+                                        <div class="ssla_media_flow_below"></div>
                                     </div>
-                                    <div class="about_ssla_thirdbox" data-aos="fade-up">
-                                        <p class="m-0">
-                                            It closely mirrors international standards for Liberal Arts where students
-                                            are offered a wide range of learning experiences through the Electives,
-                                            Cores, Majors and Minors. The Electives and Cores offer an interdisciplinary
-                                            base and the Major and Minor provide an in depth understanding of the
-                                            disciplines. Liberal Arts at SSLA also aims to fulfil a niche gap in the
-                                            industry by inculcating core transferable skills among its students that
-                                            include analytical and critical thinking, problem-solving skills,
-                                            creativity, resilience and the capabilities to adapt to diverse
-                                            environments. The guiding vision at SSLA is to foster an environment that
-                                            encourages all its members to participate in the learning process.
-                                            Innovative pedagogies, research, community outreach, experiential learning
-                                            such as internships, field trips, industry visits and international exposure
-                                            are strongly embedded in the programme . At SSLA, we aim to nurture students
-                                            into sensitive, ethical and critically conscious citizens who will
-                                            contribute responsibly to their communities and society.
-                                        </p>
+                                    <div class="ssla_media_flow_layout ssla_media_flow_reverse about_ssla_thirdbox" data-aos="fade-up">
+                                        <div class="ssla_media_flow_image ssla_media_flow_image_rounded">
+                                            <img src="{{ asset('assets/images/about/about-us-image-02.webp') }}"
+                                                alt="Liberal Arts learning at SSLA" width="1000" height="667"
+                                                class="img-fluid">
+                                        </div>
+                                        <div class="ssla_media_flow_content">
+                                            <p class="m-0">
+                                                It closely mirrors international standards for Liberal Arts where students
+                                                are offered a wide range of learning experiences through the Electives,
+                                                Cores, Majors and Minors. The Electives and Cores offer an interdisciplinary
+                                                base and the Major and Minor provide an in depth understanding of the
+                                                disciplines. Liberal Arts at SSLA also aims to fulfil a niche gap in the
+                                                industry by inculcating core transferable skills among its students that
+                                                include analytical and critical thinking, problem-solving skills,
+                                                creativity, resilience and the capabilities to adapt to diverse
+                                                environments. The guiding vision at SSLA is to foster an environment that
+                                                encourages all its members to participate in the learning process.
+                                                Innovative pedagogies, research, community outreach, experiential learning
+                                                such as internships, field trips, industry visits and international exposure
+                                                are strongly embedded in the programme . At SSLA, we aim to nurture students
+                                                into sensitive, ethical and critically conscious citizens who will
+                                                contribute responsibly to their communities and society.
+                                            </p>
+                                        </div>
+                                        <div class="ssla_media_flow_below"></div>
                                     </div>
-
                                 </div>
                             </div>
                         </div>
