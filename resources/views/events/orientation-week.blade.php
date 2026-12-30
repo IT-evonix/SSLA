@@ -102,7 +102,7 @@
                                         <td rowspan="8">14th July</td>
                                         <td>9.00 am to 10.00am</td>
                                         <td>Attendance and Registration, SIU & SSLA Film</td>
-                                        <td rowspan="8">Viman nagar campus Auditorium</td>
+                                        <td rowspan="8">Viman Nagar campus Auditorium</td>
                                     </tr>
                                     <tr>
                                         <td>10:00am-11:00am</td>

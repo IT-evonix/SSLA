@@ -1,4 +1,32 @@
 @include('header')
+<style>
+    /* Financials page only: Scholarships tab spacing */
+    .ssla-scholarships-tab .table-heading {
+        margin-top: 32px;
+        margin-bottom: 8px;
+    }
+
+    .ssla-scholarships-tab .table-heading:first-of-type {
+        margin-top: 28px;
+    }
+
+    .ssla-scholarships-tab .custom_listing ul {
+        margin: 0;
+    }
+
+    .ssla-scholarships-tab .custom_listing ul li {
+        padding-bottom: 8px;
+        line-height: 1.5;
+    }
+
+    .ssla-scholarships-tab .custom_listing ul li:last-child {
+        padding-bottom: 0;
+    }
+
+    .ssla-scholarships-tab .custom_listing + p {
+        margin-top: 16px;
+    }
+</style>
 <!-- <div class="banner_box">
     <img src="{{ asset('assets/images/about/about-banner-image.webp') }}" alt="Banner image" class="img-fluid">
 </div> -->
@@ -54,9 +82,9 @@
                                     <div class="row">
                                         <div class="col-lg-12 text-center new_academic_fee_tab_content_content">
                                             <h2 class="inner__subheading">Academic Fees</h2>
-                                            <p>
+                                            <h3 class="h3_inner_heading">Approved Fee Structure for Batch 2027-2031 in the Academic Year 2027-2028</h3>
                                                 Approved Fee Structure for Batch 2027-2031 in the Academic Year 2027-2028 - INDIAN STUDENTS
-                                            </p>
+                                            </h3>
                                             <p>
                                                 The fees mentioned here are only for the First Year of the programme. Please note that Academic Fees can be increased up to 10% over the duration of the entire programme. Government taxes (if any) would be additional as and when applicable.
                                             </p>
@@ -671,8 +699,9 @@
                                                 <p>
                                                     Few seats are reserved as Discretionary Quota Seats. Only students with goad academic record and with goad entrance test scares are considered far Discretionary Quota Seats. The fees far Discretionary Quota seats will be double the academic fees of open category as approved by the Fee Structure Committee, ta be paid ta the institute by way of 0nline transfer/demand draft. Once admission is taken in Discretionary Quota, the fees applicable to Discretionary Quota will have to be paid by the student for the entire duration of the programme. No donation or capitation fee is charged for admission to any program at any institute of SIU.
                                                 </p>
+                                                <h3 class="h3_inner_heading text-center">Approved Fee Structure for Batch 2027-2031 in the Academic Year 2027-2028 - INTERNATIONAL STUDENTS</h3>
                                                 <p>
-                                                    Approved Fee Structure for Batch 2027-2031 in the Academic Year 2027-2028 - INTERNATIONAL STUDENTS Note: International students are admitted from two categories and the fees for each are as given below –
+                                                     Note: International students are admitted from two categories and the fees for each are as given below –
                                                 </p>
                                                 <p>(a) NRI, PIO, OCI Category</p>
                                                 <p>(b) Foreign National Category</p>
@@ -1947,7 +1976,7 @@
                                                     </table>
                                                 </div>
                                                 <p class="">
-                                                    # ONLY Foreign National Students taking Admission in the year 2027 for the Batch 2027-2031, will beeligible for the Symbiosis GoldenJubilee Scholarships. Designed to celebrate 50 glorious years of Symbiosis being established to offer quality education to foreign national students, these include:
+                                                    # ONLY Foreign National Students taking Admission in the year 2027 for the Batch 2027-2031, will be eligible for the Symbiosis Golden Jubilee Scholarships. Designed to celebrate 50 glorious years of Symbiosis being established to offer quality education to foreign national students, these include:
                                                 </p>
                                                 <div class="custom_listing">
                                                     <ul>
@@ -1971,7 +2000,7 @@
                         </div>
                         <div class="tab-pane fade" id="contact-fourth-tab" role="tabpanel"
                             aria-labelledby="contact-tab-3" tabindex="0">
-                            <div class="rw-academic-modern">
+                            <div class="rw-academic-modern ssla-scholarships-tab">
                                 <div class="container">
                                     <!-- Header -->
                                     <div class="row">
@@ -2002,14 +2031,14 @@
                                             <li>A student can avail only one SIU scholarship per semester.</li>
                                         </ul>
                                     </div>
-                                    <h3 class="table-heading mt-3">Awarded to:</h3>
+                                    <h3 class="table-heading">Awarded to:</h3>
                                     <div class="custom_listing">
                                         <ul>
                                             <li>Four semester toppers in the order of merit of every batch of every degree programme (UG and PG) under SIU.</li>
                                             <li>Four toppers which follow annual pattern.</li>
                                         </ul>
                                     </div>
-                                    <h3 class="table-heading mt-3">Nature of the scholarship:</h3>
+                                    <h3 class="table-heading">Nature of the scholarship:</h3>
                                     <p>First four toppers in the order of merit of every batch of every programme in every semester/ annually will be awarded the Merit Scholarship.</p>
                                     <p>The Scholarship recipients are granted concession in Academic Fees of the semester, applicable to all full time Post Graduate and Undergraduate degree programmes of all the Constituents of SIU, as below:</p>
                                     <div class="custom_listing">
@@ -2020,7 +2049,7 @@
                                             <li>4th topper gets 5%</li>
                                         </ul>
                                     </div>
-                                    <p class="mt-3">The scholarship amount will not be paid directly to the students. It will be transferred by the University directly to the Constituent, for the adjustment in academic fee of the following semester.</p>
+                                    <p>The scholarship amount will not be paid directly to the students. It will be transferred by the University directly to the Constituent, for the adjustment in academic fee of the following semester.</p>
                                     <p>In case the student is a topper in the last semester of the programme, the scholarship amount will be transferred to the student’s bank account as per available records.</p>
                                     <p class="mb-1">SIU Scholarships details and other scholarships offered by SIU can be seen at -</p>
                                     <a class="text_anchore_tag" href="https://www.siu.edu.in/admissions/scholarship" target="_blank">www.siu.edu.in/admissions/scholarship</a>
@@ -2069,7 +2098,7 @@
                                     <div data-aos="fade-up">
                                         <div class="set-registration">
                                             <h3 class="table-heading text-center">
-                                                Hostel and mess fees for freshers: new viman nagar campus – AY 2023–24
+                                                Hostel and Mess Fees for Freshers: New Viman Nagar Campus – AY 2023–24
                                             </h3>
                                             <div class="table-responsive">
                                                 <table class="table">
@@ -2112,7 +2141,7 @@
                                                         <tr class="row_group_green">
                                                             <td>2</td>
                                                             <td>
-                                                                <strong>Symbiosis KOPOU Hostel (Boys)</strong><br>
+                                                                <strong>Symbiosis Kopou Hostel (Boys)</strong><br>
                                                                 (Ishanya Campus)<br>
                                                                 3 Sharing Regular Room
                                                             </td>
@@ -2138,7 +2167,7 @@
                                         <div data-aos="fade-up">
                                             <div class="set-registration">
                                                 <h3 class="table-heading text-center">
-                                                    Hostel and mess fees for freshers: viman nagar campus – AY 2023-24
+                                                    Hostel and Mess Fees for Freshers: Viman Nagar Campus – AY 2023-24
                                                 </h3>
                                                 <div class="table-responsive">
                                                     <table class="table">
@@ -2178,7 +2207,7 @@
                                                                 <td>2</td>
                                                                 <td>
                                                                     <strong>Symbiosis Daisy Hostel (Girls)</strong><br>
-                                                                    (Mhada / Rohan Mithila)<br>
+                                                                    (MHADA / Rohan Mithila)<br>
                                                                     3 Sharing Regular Room<br>
                                                                     <span>(Only SID, SCMS, SCMC
                                                                         Students)</span>
@@ -2235,10 +2264,10 @@
                                                 <!-- Header -->
                                                 <div class="neft-title">
                                                     <span class="neft-tag">NEFT / RTGS</span>
-                                                    <h2>Payment Facility Available</h2>
+                                                    <h2 class="rc-title">Payment Facility Available</h2>
                                                     <p>
                                                         Details of bank account of campus administration for
-                                                        neft/rtgs transaction of hostel, mess & bus fees
+                                                        NEFT/RTGS transaction of hostel, mess & bus fees
                                                     </p>
                                                 </div>
 
@@ -2318,7 +2347,7 @@
 
                                                 <!-- Email Strip -->
                                                 <div class="neft-footer">
-                                                    <div class="lab_membership_heading">Send Transaction Details To
+                                                    <div class="lab_membership_heading">Send Transaction Details to
                                                     </div>
                                                     <div class="email-list">
                                                         <a
@@ -2340,8 +2369,8 @@
                                             <!-- Header -->
                                             <div class="row">
                                                 <div class="col-lg-12 text-center">
-                                                    <h2 class="rc-title" data-aos="fade-up">Hostel details Viman Nagar
-                                                        campus
+                                                    <h2 class="rc-title" data-aos="fade-up">Hostel Details – Viman Nagar
+                                                        Campus
                                                     </h2>
                                                 </div>
                                             </div>
@@ -2361,7 +2390,7 @@
                                                     <h3>Orchid</h3>
                                                     <p class="sharing">2 x sharing</p>
                                                     <p class="distance">
-                                                        co-located with daisy
+                                                        Co-located with Daisy
                                                     </p>
                                                 </div>
 
@@ -2379,7 +2408,7 @@
                                                     <h3>Tulip</h3>
                                                     <p class="sharing">3 x sharing</p>
                                                     <p class="distance">
-                                                        new viman nagar campus
+                                                        New Viman Nagar Campus
                                                     </p>
                                                 </div>
 
@@ -2397,8 +2426,8 @@
                                             <div class="neft-footer">
                                                 <div class="lab_membership_heading">The seats of the hostels are limited
                                                     in number and are allotted on
-                                                    first cum first serve basis. All correspondence is by e-mail. The
-                                                    contact E- mail IDs are</div>
+                                                    first-come, first-served basis. All correspondence is by e-mail. The
+                                                    contact email IDs are</div>
                                                 <div class="email-list">
                                                     <a
                                                         href="mailto:samir.pawar@symbiosis.ac.in">samir.pawar@symbiosis.ac.in</a>
@@ -2430,7 +2459,7 @@
                                                 </svg>
                                             </div>
                                             <div class="note-content">
-                                                <h5>hostel allotment notice</h5>
+                                                <h5>Hostel Allotment Notice</h5>
                                                 <p>
                                                     Hostel allotment will be done only on submission of
                                                     “Proof of Admission” i.e.
@@ -2454,7 +2483,7 @@
                                                         </g>
                                                     </svg>
                                                 </span>
-                                                <h5>hostel contact details</h5>
+                                                <h5>Hostel Contact Details</h5>
                                             </div>
 
                                             <p class="contact-info">
