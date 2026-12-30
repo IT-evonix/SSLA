@@ -38,12 +38,14 @@
 
 .rc_entry_right {
     position: relative;
+    display: flex;
+    flex-direction: column;
 }
 
 .rc_entry_content {
     overflow: hidden;
-    max-height: 320px;
-    margin: 0;
+    max-height: var(--rc_preview_height, 320px);
+    margin: 0 0 auto 0;
     transition: max-height 0.4s ease;
 }
 
@@ -59,6 +61,7 @@
     color: var(--color-green);
     font-family: var(--font-medium);
     cursor: pointer;
+    align-self: flex-start;
     transition: color 0.3s ease;
 }
 
@@ -260,6 +263,43 @@
 
     #contact-second-tab .rc_entry_content .proceedings-image {
         margin: 0;
+    }
+
+    /* Research Workshops: primary image below the subheading in the left column */
+    #contact-second-tab .rc_entry_left .rc_entry_left_image {
+        margin: 20px 0 0 0;
+    }
+
+    #contact-second-tab .rc_entry_left .rc_entry_left_image img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    #contact-second-tab .rc_entry_left .rc_entry_left_image .img-name-below {
+        margin: 10px 0 0;
+    }
+
+    /* Research Workshops: secondary images at the end of expanded content */
+    #contact-second-tab .rc_entry_content .rc_entry_extra_images {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        margin: 0;
+    }
+
+    #contact-second-tab .rc_entry_right:not(.expanded) .rc_entry_content .rc_entry_extra_images {
+        display: none;
+    }
+
+    #contact-second-tab .rc_entry_content .rc_entry_extra_images .proceedings-image {
+        margin: 0;
+    }
+
+    #contact-second-tab .rc_entry_content .rc_entry_extra_images .proceedings-image img {
+        width: 100%;
+        height: auto;
+        display: block;
     }
 
 @media (max-width: 991.98px) {
@@ -743,6 +783,9 @@
                                     <div class="rc_entry_left">
                                         <h3 class="rc_entry_heading">Academic Integrity &amp; Ethics</h3>
                                         <div class="rc_entry_subheading">Dr. Sumitra Surendralal &amp; Prof. Uday Sinha</div>
+                                        <div class="proceedings-image rc_entry_left_image">
+                                            <img src="{{ asset('/assets/images/research/r11.webp') }}" alt="Banner image" class="img-fluid">
+                                        </div>
                                     </div>
                                     <div class="rc_entry_right">
                                         <div class="rc_entry_content">
@@ -757,9 +800,6 @@
                                                 <p>The session also introduced different forms of plagiarism, citation practices and referencing styles, including APA and MLA. Particular attention was given to the ethical challenges associated with generative AI, paraphrasing and the use of digital tools in academic work.</p>
                                                 <p>The workshop emphasised the importance of developing responsible research and writing practices, including originality, transparency and proper attribution.</p>
                                                 </div>
-                                                <div class="proceedings-image">
-                                                    <img src="{{ asset('/assets/images/research/r11.webp') }}" alt="Banner image" class="img-fluid">
-                                                </div>
                                                 <div class="objective">
                                                     <h4>Facilitators</h4>
                                                 <p>Dr. Sumitra Surendralal and Prof. Uday Sinha, Faculty-in-Charge of the Research Cell at SSLA, jointly conducted the workshop. Dr. Sumitra teaches Physics, Mathematics and Explorations of Natural Sciences, while Prof. Sinha teaches Economics, Quantitative Reasoning and Research Methodology.</p>
@@ -773,6 +813,9 @@
                                     <div class="rc_entry_left">
                                         <h3 class="rc_entry_heading">Academic Writing: Constructing an Argument</h3>
                                         <div class="rc_entry_subheading">Dr. Damini Kulkarni</div>
+                                        <div class="proceedings-image rc_entry_left_image">
+                                            <img src="{{ asset('/assets/images/research/r13.webp') }}" alt="Banner image" class="img-fluid">
+                                        </div>
                                     </div>
                                     <div class="rc_entry_right">
                                         <div class="rc_entry_content">
@@ -787,17 +830,14 @@
                                                 <p>Key concepts included epistemology, ontology, research limitations and delimitations, novelty and the development of knowledge. The session also considered how researchers select appropriate methodologies and theoretical frameworks in relation to their research questions.</p>
                                                 <p>Students were encouraged to apply these ideas to their own dissertation topics by developing arguments around their research questions and receiving feedback on their proposed approaches.</p>
                                                 </div>
-                                                <div class="rc_workshop_gallery">
-                                                    <div class="proceedings-image">
-                                                        <img src="{{ asset('/assets/images/research/r13.webp') }}" alt="Banner image" class="img-fluid">
-                                                    </div>
-                                                    <div class="proceedings-image">
-                                                        <img src="{{ asset('/assets/images/research/r14.webp') }}" alt="Banner image" class="img-fluid">
-                                                    </div>
-                                                </div>
                                                 <div class="objective">
                                                     <h4>Facilitator</h4>
                                                 <p>Dr. Damini Kulkarni is an Assistant Professor at SSLA, where she teaches Media and Film Studies. Her academic interests include theoretical frameworks, research methodologies and the ways in which ideas and theoretical paradigms shape our understanding of reality and representation.</p>
+                                                </div>
+                                                <div class="rc_entry_extra_images">
+                                                    <div class="proceedings-image">
+                                                        <img src="{{ asset('/assets/images/research/r14.webp') }}" alt="Banner image" class="img-fluid">
+                                                    </div>
                                                 </div>
                                             </div>
                                         </div>
@@ -808,6 +848,10 @@
                                     <div class="rc_entry_left">
                                         <h3 class="rc_entry_heading">Workshop on Gender Equity and Inclusion: Transformative Pathways in Higher Education</h3>
                                         <div class="rc_entry_subheading">WISCOMP Collaboration</div>
+                                        <div class="proceedings-image rc_entry_left_image">
+                                            <img src="{{ asset('/assets/images/research/sslapi13.webp') }}" alt="Banner image" class="img-fluid">
+                                            <p class="img-name-below">Wiscomp participants and Team at SSLA MPH on 23rd August 2019</p>
+                                        </div>
                                     </div>
                                     <div class="rc_entry_right">
                                         <div class="rc_entry_content">
@@ -816,10 +860,6 @@
                                                     <h4>Workshop Overview</h4>
                                                 <p>How can higher education institutions create more equitable and inclusive environments? This workshop, organised in collaboration with Women in Security, Conflict Management and Peace (WISCOMP), explored ways to promote gender equity and institutionalise gender-just policies and practices in colleges and universities.</p>
                                                 <p>Held at SSLA, Pune, from 22–24 August 2019, the workshop brought together perspectives on gender, inclusion and women's participation and leadership.</p>
-                                                </div>
-                                                <div class="proceedings-image">
-                                                    <img src="{{ asset('/assets/images/research/sslapi13.webp') }}" alt="Banner image" class="img-fluid">
-                                                    <p class="img-name-below">Wiscomp participants and Team at SSLA MPH on 23rd August 2019</p>
                                                 </div>
                                                 <div class="objective">
                                                     <h4>What the Workshop Covered</h4>
@@ -839,6 +879,9 @@
                                     <div class="rc_entry_left">
                                         <h3 class="rc_entry_heading">Women's Medical Camps</h3>
                                         <div class="rc_entry_subheading">Community Health Initiative</div>
+                                        <div class="proceedings-image rc_entry_left_image">
+                                            <img src="{{ asset('/assets/images/research/r15.webp') }}" alt="Banner image" class="img-fluid">
+                                        </div>
                                     </div>
                                     <div class="rc_entry_right">
                                         <div class="rc_entry_content">
@@ -847,9 +890,6 @@
                                                     <h4>Workshop Overview</h4>
                                                 <p>In September 2019, Symbiosis School for Liberal Arts, in partnership with external organisations, supported medical camps aimed at improving access to preventive healthcare and health awareness among women.</p>
                                                 <p>The camps were conducted at Bopkhel on 11 September 2019 and at the Symbiosis Viman Nagar New Campus on 16 September 2019.</p>
-                                                </div>
-                                                <div class="proceedings-image">
-                                                    <img src="{{ asset('/assets/images/research/r15.webp') }}" alt="Banner image" class="img-fluid">
                                                 </div>
                                                 <div class="objective">
                                                     <h4>Activities and Outreach</h4>
@@ -876,6 +916,9 @@
                                     <div class="rc_entry_left">
                                         <h3 class="rc_entry_heading">Workshop on Gender Sensitisation</h3>
                                         <div class="rc_entry_subheading">Ms. Renuka Mukadam</div>
+                                        <div class="proceedings-image rc_entry_left_image">
+                                            <img src="{{ asset('/assets/images/research/r16.webp') }}" alt="Banner image" class="img-fluid">
+                                        </div>
                                     </div>
                                     <div class="rc_entry_right">
                                         <div class="rc_entry_content">
@@ -890,9 +933,6 @@
                                                 <p>The discussion examined gender through the interconnected themes of power, patriarchy and the expression of sexuality. Participants explored how these factors influence experiences of inequality and sexual harassment.</p>
                                                 <p>The workshop also introduced the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 (POSH Act). It addressed the provisions of the law, the mechanisms available for reporting and addressing workplace harassment, and the importance of understanding the rights and protections it provides.</p>
                                                 </div>
-                                                <div class="proceedings-image">
-                                                    <img src="{{ asset('/assets/images/research/r16.webp') }}" alt="Banner image" class="img-fluid">
-                                                </div>
                                                 <div class="objective">
                                                     <h4>Facilitator</h4>
                                                 <p>Ms. Renuka Mukadam is an independent POSH consultant and trainer. She also serves as an external member of Internal Committees constituted under the law on sexual harassment at the workplace.</p>
@@ -906,6 +946,10 @@
                                     <div class="rc_entry_left">
                                         <h3 class="rc_entry_heading">Thinking and Doing Gender: Community Outreach Cell – COP Module</h3>
                                         <div class="rc_entry_subheading">Dr. Sneha Gole</div>
+                                        <div class="proceedings-image rc_entry_left_image">
+                                            <img src="{{ asset('/assets/images/research/r18.webp') }}" alt="Banner image" class="img-fluid">
+                                            <p class="img-name-below">Panel on Engendering Big History and Envisioning Common Futures</p>
+                                        </div>
                                     </div>
                                     <div class="rc_entry_right">
                                         <div class="rc_entry_content">
@@ -914,22 +958,6 @@
                                                     <h4>Workshop Overview</h4>
                                                 <p>The Thinking and Doing Gender module introduced students to gender as a social structure and an analytical framework for understanding everyday life and broader social and political developments.</p>
                                                 <p>Conducted by Dr. Sneha Gole of the Krantijyoti Savitribai Phule Women's Studies Centre, the module was offered to SSLA students across three academic years: 2019–20, 2020–21 and 2021–22.</p>
-                                                </div>
-                                                <div class="rc_workshop_gallery">
-                                                    <div class="proceedings-image">
-                                                        <img src="{{ asset('/assets/images/research/r18.webp') }}" alt="Banner image" class="img-fluid">
-                                                        <p class="img-name-below">Panel on Engendering Big History and Envisioning Common Futures</p>
-                                                    </div>
-                                                    <div class="proceedings-image">
-                                                        <img src="{{ asset('/assets/images/research/r19.webp') }}" alt="Banner image" class="img-fluid">
-                                                    </div>
-                                                    <div class="proceedings-image">
-                                                        <img src="{{ asset('/assets/images/research/r20.webp') }}" alt="Banner image" class="img-fluid">
-                                                    </div>
-                                                    <div class="proceedings-image">
-                                                        <img src="{{ asset('/assets/images/research/r21.webp') }}" alt="Banner image" class="img-fluid">
-                                                        <p class="img-name-below">EVENTS RELATED TO GENDER ORGANISED BY STUDENTS</p>
-                                                    </div>
                                                 </div>
                                                 <div class="objective">
                                                     <h4>What the Workshop Covered</h4>
@@ -942,6 +970,18 @@
                                                     <h4>Facilitator</h4>
                                                 <p>Dr. Sneha Gole teaches at the Krantijyoti Savitribai Phule Women's Studies Centre and facilitated the Thinking and Doing Gender module at SSLA.</p>
                                                 </div>
+                                                <div class="rc_entry_extra_images">
+                                                    <div class="proceedings-image">
+                                                        <img src="{{ asset('/assets/images/research/r19.webp') }}" alt="Banner image" class="img-fluid">
+                                                    </div>
+                                                    <div class="proceedings-image">
+                                                        <img src="{{ asset('/assets/images/research/r20.webp') }}" alt="Banner image" class="img-fluid">
+                                                    </div>
+                                                    <div class="proceedings-image">
+                                                        <img src="{{ asset('/assets/images/research/r21.webp') }}" alt="Banner image" class="img-fluid">
+                                                        <p class="img-name-below">EVENTS RELATED TO GENDER ORGANISED BY STUDENTS</p>
+                                                    </div>
+                                                </div>
                                             </div>
                                         </div>
                                         <button class="rc_entry_toggle" type="button">Read More</button>
@@ -951,6 +991,9 @@
                                     <div class="rc_entry_left">
                                         <h3 class="rc_entry_heading">Tryst with Sustainability: Mainstreaming Sustainability and Climate Through Storytelling</h3>
                                         <div class="rc_entry_subheading">CEEW Collaboration</div>
+                                        <div class="proceedings-image rc_entry_left_image">
+                                            <img src="{{ asset('/assets/images/research/Workshop-on-Tryst.webp') }}" alt="Dr. Gitanjali Roy" class="img-fluid">
+                                        </div>
                                     </div>
                                     <div class="rc_entry_right">
                                         <div class="rc_entry_content">
@@ -959,9 +1002,6 @@
                                                     <h4>Workshop Overview</h4>
                                                 <p>How can storytelling make conversations about sustainability and climate change more accessible and engaging? This workshop explored the intersection of environmental issues and communication, encouraging students to consider how narratives can be used to build awareness and engage wider audiences.</p>
                                                 <p>Organised by Symbiosis School for Liberal Arts in collaboration with the Council on Energy, Environment and Water (CEEW), New Delhi, the workshop was held at SSLA on 9 January 2025.</p>
-                                                </div>
-                                                <div class="proceedings-image">
-                                                    <img src="{{ asset('/assets/images/research/Workshop-on-Tryst.webp') }}" alt="Dr. Gitanjali Roy" class="img-fluid">
                                                 </div>
                                                 <div class="objective">
                                                     <h4>What the Workshop Covered</h4>
@@ -981,6 +1021,9 @@
                                     <div class="rc_entry_left">
                                         <h3 class="rc_entry_heading">Basics of APA Citation Style – 5th Annual Research Workshop Series</h3>
                                         <div class="rc_entry_subheading">Vaidyanatha Gundlupet</div>
+                                        <div class="proceedings-image rc_entry_left_image">
+                                            <img src="{{ asset('/assets/images/research/r11.webp') }}" alt="Banner image" class="img-fluid">
+                                        </div>
                                     </div>
                                     <div class="rc_entry_right">
                                         <div class="rc_entry_content">
@@ -1006,9 +1049,6 @@
                                                 <div class="objective">
                                                     <p>The workshop provided practical guidance on applying APA citation rules and using reference resources to support accurate and organised academic writing.</p>
                                                 </div>
-                                                <div class="proceedings-image">
-                                                    <img src="{{ asset('/assets/images/research/r11.webp') }}" alt="Banner image" class="img-fluid">
-                                                </div>
                                                 <div class="objective">
                                                     <h4>Facilitator</h4>
                                                 <p>Mr. Vaidyanatha Gundlupet is an Assistant Professor of Political Science at SSLA. He holds a PhD in Political Science and his research interests include political rhetoric, modern Indian politics, international relations theory and international security. He also has a particular interest in the philosophy of social science and qualitative research methods.</p>
@@ -1022,6 +1062,9 @@
                                     <div class="rc_entry_left">
                                         <h3 class="rc_entry_heading">Research Methods in Business Studies: Fast-Tracking Research Capabilities Using SPSS</h3>
                                         <div class="rc_entry_subheading">Dr. Anurupa Ghatge</div>
+                                        <div class="proceedings-image rc_entry_left_image">
+                                            <img src="{{ asset('/assets/images/research/Business-Studies1.jpg') }}" alt="Banner image" class="img-fluid">
+                                        </div>
                                     </div>
                                     <div class="rc_entry_right">
                                         <div class="rc_entry_content">
@@ -1030,14 +1073,6 @@
                                                     <h4>Workshop Overview</h4>
                                                 <p>Designed primarily for third-year Business Studies majors, this two-day workshop introduced students to the research methods and statistical tools required for conducting rigorous business research.</p>
                                                 <p>Organised by the SSLA Research Cell in collaboration with Dr. Anurupa Ghatge, the workshop also welcomed students pursuing a minor in Business Studies. It focused on developing the skills needed to formulate research questions, construct hypotheses and use statistical methods to analyse evidence.</p>
-                                                </div>
-                                                <div class="rc_workshop_gallery">
-                                                    <div class="proceedings-image">
-                                                        <img src="{{ asset('/assets/images/research/Business-Studies1.jpg') }}" alt="Banner image" class="img-fluid">
-                                                    </div>
-                                                    <div class="proceedings-image">
-                                                        <img src="{{ asset('/assets/images/research/Business-Studies2.jpg') }}" alt="Banner image" class="img-fluid">
-                                                    </div>
                                                 </div>
                                                 <div class="objective">
                                                     <h4>What the Workshop Covered</h4>
@@ -1051,6 +1086,11 @@
                                                 <div class="objective">
                                                     <h4>Facilitators</h4>
                                                 <p>The workshop was organised by the SSLA Research Cell in collaboration with Dr. Anurupa Ghatge.</p>
+                                                </div>
+                                                <div class="rc_entry_extra_images">
+                                                    <div class="proceedings-image">
+                                                        <img src="{{ asset('/assets/images/research/Business-Studies2.jpg') }}" alt="Banner image" class="img-fluid">
+                                                    </div>
                                                 </div>
                                             </div>
                                         </div>
@@ -1076,6 +1116,74 @@ document.addEventListener('DOMContentLoaded', function() {
             btn.textContent = expanded ? 'Read Less' : 'Read More';
         });
     });
+
+    var workshopTab = document.getElementById('contact-second-tab');
+    if (!workshopTab) return;
+
+    var desktopQuery = window.matchMedia('(min-width: 992px)');
+    var resizeTimer;
+
+    function updateWorkshopPreviewHeights() {
+        workshopTab.querySelectorAll('.rc_entry_listing').forEach(function(listing) {
+            var current = listing.style.getPropertyValue('--rc_preview_height');
+
+            if (!desktopQuery.matches) {
+                if (current) listing.style.removeProperty('--rc_preview_height');
+                return;
+            }
+
+            var left = listing.querySelector('.rc_entry_left');
+            var right = listing.querySelector('.rc_entry_right');
+            var button = listing.querySelector('.rc_entry_toggle');
+            if (!left || !right || !button || !left.offsetParent) return;
+
+            var lastChild = left.lastElementChild;
+            if (!lastChild) return;
+
+            var leftTop = left.getBoundingClientRect().top;
+            var intrinsicHeight = lastChild.getBoundingClientRect().bottom - leftTop;
+            if (intrinsicHeight <= 0) return;
+
+            var buttonStyle = window.getComputedStyle(button);
+            var buttonHeight = button.getBoundingClientRect().height +
+                (parseFloat(buttonStyle.marginTop) || 0);
+            var availableHeight = Math.floor(intrinsicHeight - buttonHeight);
+            var previewHeight = Math.max(320, availableHeight);
+            var nextValue = previewHeight + 'px';
+
+            if (current !== nextValue) {
+                listing.style.setProperty('--rc_preview_height', nextValue);
+            }
+        });
+    }
+
+    function scheduleUpdate() {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(updateWorkshopPreviewHeights, 100);
+    }
+
+    updateWorkshopPreviewHeights();
+    window.addEventListener('resize', scheduleUpdate);
+    window.addEventListener('load', updateWorkshopPreviewHeights);
+
+    workshopTab.querySelectorAll('.rc_entry_left_image img').forEach(function(img) {
+        if (!img.complete) img.addEventListener('load', updateWorkshopPreviewHeights, { once: true });
+    });
+
+    var tabButton = document.getElementById('contact-tab-2');
+    if (tabButton) {
+        tabButton.addEventListener('shown.bs.tab', updateWorkshopPreviewHeights);
+        tabButton.addEventListener('click', function() {
+            setTimeout(updateWorkshopPreviewHeights, 150);
+        });
+    }
+
+    if (window.ResizeObserver) {
+        var observer = new ResizeObserver(scheduleUpdate);
+        workshopTab.querySelectorAll('.rc_entry_left').forEach(function(left) {
+            observer.observe(left);
+        });
+    }
 });
 </script>
 
