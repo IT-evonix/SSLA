@@ -242,6 +242,41 @@
             </div>
         </div>
     </section>
+    <section class="inner_about_section_creative about_cta_section" data-aos="fade-up">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="about_cta_cards about_cta_cards_single">
+                        <div class="about_cta_card">
+                            <div class="about_cta_visual about_cta_visual_icon">
+                                <img src="{{ asset('assets/images/home/community_icon.svg') }}" alt="SSLA Alumni" class="img-fluid">
+                            </div>
+                            <div class="about_cta_content">
+                                <div class="lab_membership_heading">Find out the many spaces in which our students are thriving after SSLA</div>
+                                <div class="my_btnbox">
+                                    <a href="{{ url('/alumni') }}">
+                                        <div class="my_btn_namebox">Explore Alumni</div>
+                                        <div class="my_btn_iconbox">
+                                            <svg width="15" height="15" x="0" y="0" viewBox="0 0 24 24">
+                                                <g
+                                                    transform="matrix(1.500000000000001,0,0,1.500000000000001,-5.995321035385141,-6.004678726196296)">
+                                                    <path fill="#ffffff" fill-rule="evenodd"
+                                                        d="M4.47 18.47a.75.75 0 1 0 1.06 1.06L18.25 6.81V17a.75.75 0 0 0 1.5 0V4.25H7a.75.75 0 0 0 0 1.5h10.19z"
+                                                        clip-rule="evenodd" opacity="1" data-original="#000000"
+                                                        class="">
+                                                    </path>
+                                                </g>
+                                            </svg>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
     <!-- Inner section ends  -->
 </main>
 @include('footer')

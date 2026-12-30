@@ -10957,6 +10957,13 @@
     gap: 30px;
 }
 
+.about_cta_section .about_cta_cards.about_cta_cards_single {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: calc(50% - 15px);
+    margin-left: auto;
+    margin-right: auto;
+}
+
 .about_cta_section .about_cta_card {
     display: flex;
     align-items: center;
@@ -11046,6 +11053,10 @@
         gap: 24px;
     }
 
+    .about_cta_section .about_cta_cards.about_cta_cards_single {
+        max-width: calc(50% - 12px);
+    }
+
     .about_cta_section .about_cta_card {
         gap: 22px;
         padding: 22px 24px;
@@ -11065,6 +11076,10 @@
 @media (max-width: 991.98px) {
     .about_cta_section .about_cta_cards {
         grid-template-columns: 1fr;
+    }
+
+    .about_cta_section .about_cta_cards.about_cta_cards_single {
+        max-width: 100%;
     }
 
     .about_cta_section .about_cta_visual {
