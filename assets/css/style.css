@@ -3809,7 +3809,7 @@
 
   .cjids_main .cjids_intro_mainbox {
       display: grid;
-      grid-template-columns: 0.8fr 1fr;
+      grid-template-columns: 0.5fr 1fr;
       gap: 50px;
   }
 
@@ -3820,9 +3820,9 @@
       border-radius: 20px;
   }
 
-  .cjids_main .cjids_intro_rightbox {
+  /* .cjids_main .cjids_intro_rightbox {
       align-self: center;
-  }
+  } */
 
   .conflunence_content_heading {
       font-family: 'Roboto-Bold';
@@ -5166,9 +5166,9 @@
       padding: 60px 0 0 0;
   }
 
-  .assessment_assignment_main .assessment_growth_map_imgbox {
+  /* .assessment_assignment_main .assessment_growth_map_imgbox {
       margin: 40px 0;
-  }
+  } */
 
   .assignment_para_listingbox {
       display: grid;
@@ -11367,6 +11367,18 @@
 
     .deeksharambh_main .ssla_media_flow_layout.ssla_media_flow_split .ssla_media_flow_content,
     .deeksharambh_main .ssla_media_flow_layout.ssla_media_flow_hold .ssla_media_flow_content {
+        margin-left: calc(41.666667% + 50px);
+    }
+}
+
+/* Assessments and Assignments page: 50px image-text gap from 992px upward, default spacing below */
+@media (min-width: 992px) {
+    .assessment_assignment_main .ssla_media_flow_layout .ssla_media_flow_image {
+        margin-right: 50px;
+    }
+
+    .assessment_assignment_main .ssla_media_flow_layout.ssla_media_flow_split .ssla_media_flow_content,
+    .assessment_assignment_main .ssla_media_flow_layout.ssla_media_flow_hold .ssla_media_flow_content {
         margin-left: calc(41.666667% + 50px);
     }
 }
