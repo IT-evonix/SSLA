@@ -37,38 +37,62 @@
                                 <div class="conflunence_second_contentbox">
                                     ‘Interdisciplinarity’ is the key epistemic focus of CJIDS and it actively encourages students to think and break disciplinary boundaries and synthesize insights across  streams of thought. By this virtue, the Board of Editors hope students will be encouraged to ask questions located at the intersections of various disciplines, and engage in research that seeks to synthesise perspectives from multiple disciplines and to that extent we trust that this issue of Confluence has been true to the journal’s core mandate.
                                 </div>
-                                <div class="cjis_btnbox">
-                                    <div class="my_btnbox">
-                                        <a href="https://cjids.in/" target="_blank">
-                                            <div class="my_btn_namebox">Please Visit</div>
-                                            <div class="my_btn_iconbox">
-                                                <svg width="12" height="12" x="0" y="0" viewBox="0 0 24 24">
-                                                    <g
-                                                        transform="matrix(1.500000000000001,0,0,1.500000000000001,-5.995321035385141,-6.004678726196296)">
-                                                        <path fill="#007382" fill-rule="evenodd"
-                                                            d="M4.47 18.47a.75.75 0 1 0 1.06 1.06L18.25 6.81V17a.75.75 0 0 0 1.5 0V4.25H7a.75.75 0 0 0 0 1.5h10.19z"
-                                                            clip-rule="evenodd" opacity="1" data-original="#000000" class="">
-                                                        </path>
-                                                    </g>
-                                                </svg>
+                            </div>
+                            <div class="about_cta_section cjids_intro_cta">
+                                    <div class="about_cta_cards">
+                                        <div class="about_cta_card">
+                                            <div class="about_cta_visual about_cta_visual_brochure">
+                                                <img src="{{ asset('assets/images/research/CJIDS-Vol-9-2025-image.webp') }}"
+                                                    alt="Confluence: Journal of Interdisciplinary Studies Volume IX (2025) cover"
+                                                    class="img-fluid">
                                             </div>
-                                        </a>
-                                    </div>
-                                    <div class="my_btnbox">
-                                        <a href="https://cjids.in/archive-2/" target="_blank">
-                                            <div class="my_btn_namebox">Archive</div>
-                                            <div class="my_btn_iconbox">
-                                                <svg width="12" height="12" x="0" y="0" viewBox="0 0 24 24">
-                                                    <g
-                                                        transform="matrix(1.500000000000001,0,0,1.500000000000001,-5.995321035385141,-6.004678726196296)">
-                                                        <path fill="#007382" fill-rule="evenodd"
-                                                            d="M4.47 18.47a.75.75 0 1 0 1.06 1.06L18.25 6.81V17a.75.75 0 0 0 1.5 0V4.25H7a.75.75 0 0 0 0 1.5h10.19z"
-                                                            clip-rule="evenodd" opacity="1" data-original="#000000" class="">
-                                                        </path>
-                                                    </g>
-                                                </svg>
+                                            <div class="about_cta_content">
+                                                <div class="lab_membership_heading">Read the latest CJIDS</div>
+                                                <div class="my_btnbox">
+                                                    <a href="https://cjids.in/" target="_blank">
+                                                        <div class="my_btn_namebox">Please Visit</div>
+                                                        <div class="my_btn_iconbox">
+                                                            <svg width="15" height="15" x="0" y="0" viewBox="0 0 24 24">
+                                                                <g
+                                                                    transform="matrix(1.500000000000001,0,0,1.500000000000001,-5.995321035385141,-6.004678726196296)">
+                                                                    <path fill="#ffffff" fill-rule="evenodd"
+                                                                        d="M4.47 18.47a.75.75 0 1 0 1.06 1.06L18.25 6.81V17a.75.75 0 0 0 1.5 0V4.25H7a.75.75 0 0 0 0 1.5h10.19z"
+                                                                        clip-rule="evenodd" opacity="1" data-original="#000000"
+                                                                        class="">
+                                                                    </path>
+                                                                </g>
+                                                            </svg>
+                                                        </div>
+                                                    </a>
+                                                </div>
                                             </div>
-                                        </a>
+                                        </div>
+                                        <div class="about_cta_card">
+                                            <div class="about_cta_visual about_cta_visual_icon">
+                                                <img src="{{ asset('assets/images/home/library_icon.svg') }}"
+                                                    alt="CJIDS Archive" class="img-fluid">
+                                            </div>
+                                            <div class="about_cta_content">
+                                                <div class="lab_membership_heading">Go through the CJIDS Archive</div>
+                                                <div class="my_btnbox">
+                                                    <a href="https://cjids.in/archive-2/" target="_blank">
+                                                        <div class="my_btn_namebox">Archive</div>
+                                                        <div class="my_btn_iconbox">
+                                                            <svg width="15" height="15" x="0" y="0" viewBox="0 0 24 24">
+                                                                <g
+                                                                    transform="matrix(1.500000000000001,0,0,1.500000000000001,-5.995321035385141,-6.004678726196296)">
+                                                                    <path fill="#ffffff" fill-rule="evenodd"
+                                                                        d="M4.47 18.47a.75.75 0 1 0 1.06 1.06L18.25 6.81V17a.75.75 0 0 0 1.5 0V4.25H7a.75.75 0 0 0 0 1.5h10.19z"
+                                                                        clip-rule="evenodd" opacity="1" data-original="#000000"
+                                                                        class="">
+                                                                    </path>
+                                                                </g>
+                                                            </svg>
+                                                        </div>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        </div>
                                     </div>
                                 </div>
                             </div>

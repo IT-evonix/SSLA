@@ -22,7 +22,7 @@
         <div class="container">
             <h2 class="inner__red_heading mb-5">Academic Profile</h2>
             <!-- PROFILE HEADER -->
-            <div class="profile-header" data-aos="fade-up">
+            <div class="profile-header">
                 <div class="row align-items-center gy-4">
 
                     <!-- IMAGE COLUMN -->
@@ -31,6 +31,14 @@
                             <span class="img-bg"></span>
                             <img src="{{ asset('/assets/images/faculty/manoranjan.png') }}" alt="Dr. Manoranjan Ghosh"
                                 class="profile-img img-fluid">
+                        </div>
+                        <div class="action-btns">
+                            <a href="{{ asset('/assets/pdf/cv/Manoranjan_Ghosh_CV.pdf') }}"
+                                class="btn btn-outline-light d-inline-flex align-items-center" download>
+                                <img src="{{ asset('/assets/images/icon/downloads.png') }}"
+                                    alt="Download icon" class="icon-img me-2">
+                                <span>Download CV</span>
+                            </a>
                         </div>
                     </div>
 
@@ -50,14 +58,6 @@
                                                 class="icon-img me-2">
                                             <span>manoranjan.ghosh@ssla.edu.in</span>
                                         </p>
-                                        <div class="action-btns mt-3">
-                                            <a href="{{ asset('/assets/cv/Dr_Manoranjan_Ghosh_CV.pdf') }}"
-                                                class="btn btn-outline-light d-inline-flex align-items-center" download>
-                                                <img src="{{ asset('/assets/images/icon/downloads.png') }}"
-                                                    alt="Download icon" class="icon-img me-2">
-                                                <span>Download CV</span>
-                                            </a>
-                                        </div>
                                     </div>
                                 </div>
                                 <div class="col-md-6">
@@ -92,7 +92,7 @@
 
                                     </div>
                                     <!-- <div class="action-btns mt-3">
-                                            <a href="{{ asset('/assets/cv/Dr_Manoranjan_Ghosh_CV.pdf') }}"
+                                            <a href="{{ asset('/assets/pdf/cv/Manoranjan_Ghosh_CV.pdf') }}"
                                                 class="btn btn-outline-light d-inline-flex align-items-center" download>
                                                 <img src="{{ asset('/assets/images/icon/downloads.png') }}"
                                                     alt="Download icon" class="icon-img me-2">
@@ -102,7 +102,7 @@
                                 </div>
                             </div>
                             <!-- Teaching Philosophy -->
-                            <div class="teaching-philosophy">
+                            <!-- <div class="teaching-philosophy">
                                 <h5>Teaching Philosophy</h5>
                                 <p>
                                     His pedagogical philosophy is rooted in experiential and problem-solving
@@ -110,13 +110,13 @@
                                     frameworks. Dr. Ghosh envisions classrooms as collaborative spaces where
                                     knowledge creation is shared between educators and students.
                                 </p>
-                            </div>
+                            </div> -->
                         </div>
                     </div>
                 </div>
             </div>
             <!-- BIO -->
-            <div class="section-card" data-aos="fade-up">
+            <div class="section-card">
                 <div class="section-header">
                     <img src="{{ asset('/assets/images/faculty/inner/introduction.svg') }}" alt="Introduction icon"
                         class="header-icon">
@@ -154,7 +154,7 @@
                 </p>
             </div>
             <!-- achievement -->
-            <!-- <div class="section-card" data-aos="fade-up">
+            <!-- <div class="section-card">
                 <div class="section-header">
                     <img src="{{ asset('/assets/images/faculty/inner/achievement.png') }}" alt="Introduction icon"
                         class="header-icon">
@@ -184,13 +184,12 @@
             <div class="row mb-4">
                 <div class="col-md-6">
                     <!-- PUBLICATIONS -->
-                    <div class="section-card" data-aos="fade-up">
-                        <div class="section-header">
+                 <!-- <div class="section-header">
                             <img src="{{ asset('/assets/images/faculty/inner/publication.svg') }}"
                                 alt="Introduction icon" class="header-icon">
                             <h4 class="section-title">Publications</h4>
-                        </div>
-                        <ol class="ps-3">
+                        </div> -->
+                        <!-- <ol class="ps-3">
                             <li>Kumar, H., Ghosh, M. & Ghosal, S. (2025). Unravelling the
                                 impact of land use transformation on thermal environment across
                                 seasons: A comprehensive study of rapidly urbanising Patna
@@ -208,97 +207,77 @@
                                 from the Indian Himalayan Foothills; Asia-Pacific Journal of
                                 Regional Science; Springer.</li>
                             <li>Saha A., Ghosh M., Pal S C, (2022). Estimation of rainfall-
-                                runoff using SCS‐CN method and GIS techniques in
+                                runoff using SCS‐CN method and GIS techniques in -->
 
-                                drought‐prone area of Upper Kangsabati Watershed, India,
+                                <!-- drought‐prone area of Upper Kangsabati Watershed, India,
                                 Journal of Sustainable Water Resources Management, Springer.</li>
-                        </ol>
-                    </div>
+                        </ol> -->
+                    <!-- </div> -->
                 </div>
-                <div class="col-md-6">
+                <div class="col-md-12">
                     <!-- EDUCATION -->
-                    <div class="section-card" data-aos="fade-up">
+                    <div class="section-card">
                         <div class="section-header">
                             <img src="{{ asset('/assets/images/faculty/inner/education.svg') }}" alt="Introduction icon"
                                 class="header-icon">
                             <h4 class="section-title">Education</h4>
                         </div>
                         <ul>
-                            <li>Ph.D. in Climate and
-                                Development, Indian
-                                Institute of Technology,
-                                Kharagpur, 2017-2021.</li>
-                            <li>M.A. in Geography
-                                (Climate
-                                Change), University of
-                                Burdwan, 2013-2015.</li>
-                            <li>B.Ed. in Educational
-                                Psychology, Himachal
-                                Pradesh University, 2013.</li>
-                            <li>B.A. in Geography
-                                (Honours), Birpara
-                                College, University of
-                                North Bengal, 2009-2012.</li>
+                          <li>Ph.D. in Climate and Development, Indian Institute of Technology, Kharagpur, 2017-2021.</li>
+                          <li>M.A. in Geography, Specialising in Climate Change, University of Burdwan, 2013-2015.</li>
+                          <li>B.Ed. in Educational Psychology, Himachal Pradesh University, 2013.</li>
+                          <li>B.A. in Geography (Honours), Birpara College, University of North Bengal, 2009-2012. </li>
                         </ul>
                     </div>
                 </div>
             </div>
             <!-- RESEARCH INTERESTS -->
-            <div class="section-card" data-aos="fade-up">
+            <div class="section-card">
                 <div class="section-header">
                     <img src="{{ asset('/assets/images/faculty/inner/search-alt.svg') }}" alt="Introduction icon"
                         class="header-icon">
                     <h4 class="section-title">Research Interests</h4>
                 </div>
                 <ul class="research-list">
-                    <li>Climate Vulnerability & Adaptation</li>
-                    <li>Forest Resource Management</li>
-                    <li>Environmental Economics</li>
-                    <li>Green Urban Planning</li>
-                    <li>Environmental Justice</li>
-                    <li>Energy & Just Transitions</li>
-                    <li>Air Pollution Mitigation</li>
-                    <li>Dalit Environmentalism</li>
+                    <li>Environment and Society</li>
+                    <li>Climate Vulnerability and Adaptation</li>
+                    <li>Heatwave and Health Risk</li>
+                    <li>Livelihoods</li>
+                    <li>Natural Resource Uses</li>
+                    <li>Climate Resilience and Development Practices</li>
+                    <li>GIS and Research Methods</li>
+                    <li>Social and Environmental Data Analysis</li>
                 </ul>
             </div>
             <!-- AWARDS -->
-            <div class="section-card" data-aos="fade-up">
+            <div class="section-card">
                 <div class="section-header">
                     <img src="{{ asset('/assets/images/faculty/inner/awards.svg') }}" alt="Introduction icon"
                         class="header-icon">
                     <h4 class="section-title">Awards & Fellowships</h4>
                 </div>
                 <ul>
-                    <li><strong>India Health Policy and Systems Research Fellowship</strong> (2024–2025)</li>
-                    <li><strong>Climate Co-adaptation Fellowship</strong>, PlanAdapt, Germany (2022–2023)</li>
-                    <li><strong>Youth Empowerment in Climate Action Platform (YECAP) Fellowship</strong> (2021–2022)
-                    </li>
-                    <li><strong>India Smart Cities Fellowship</strong>, Ministry of Housing and Urban Affairs,
-                        Government of India (2022)</li>
-                    <li><strong>Junior Research Fellowship (JRF/SRF)</strong>, UGC, Government of India (2016–2021)
-                    </li>
-                    <li><strong>West Bengal State Eligibility Test (WB SET)</strong>, Government of West Bengal
-                        (2016)
-                    </li>
-                    <li><strong>Monthly Merit-cum-Scholarship</strong>, Government of West Bengal (2013–2015)</li>
-                    <li><strong>Selected as Mentor of Change</strong>, Atal Innovation Mission, NITI Aayog,
-                        Government
-                        of India (2017)</li>
+                   <li>India Health Policy and System Research Fellowship, 2024-2025. </li>
+                   <li>Climate Co-adaptation Fellowship, PlanAdapt, Germany, 2022-2023. </li>
+                   <li>Youth Empowerment in Climate Action Platform (YECAP) Fellowship -2021-2022. </li>
+                   <li>India Smart Cities Fellowship, Ministry of Housing and Urban Affairs, India, 2022. </li>
+                   <li>Junior Research Fellowship (JRF/SRF), UGC, Government of India, 2016-2021. </li>
+                   <li>West Bengal SET, Government of West Bengal, 2016. </li>
+                   <li>Monthly Merit cum Scholarship, Govt. of West Bengal, 2013-2015. </li>
+                   <li>Selected for Mentor of Change - Atal Innovation Mission, NITI Aayog, 2017. </li>
+                  
                 </ul>
             </div>
             <!-- COURSES -->
-            <div class="section-card" data-aos="fade-up">
+            <div class="section-card">
                 <div class="section-header">
                     <img src="{{ asset('/assets/images/faculty/inner/cource.svg') }}" alt="Introduction icon"
                         class="header-icon">
                     <h4 class="section-title">Courses Taught</h4>
                 </div>
                 <ul>
-                    <li>Introduction to Research: RM I</li>
-                    <li>Research Methods and Analysis : RM II</li>
-                    <li>Global Environmental Challenges</li>
-                    <li>Revising the city: Urbanisation and Urban Reality</li>
-                    <li>Core Environmental Studies</li>
+                    <li>Research Methodology: Philosophy, Methods, and Analysis.</li>
+                    <li>Revising the city: Urbanisation and Urban Reality. </li>
                 </ul>
             </div>
         </div>

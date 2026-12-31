@@ -22,7 +22,7 @@
         <div class="container">
             <h2 class="inner__red_heading mb-5">Academic Profile</h2>
             <!-- PROFILE HEADER -->
-            <div class="profile-header" data-aos="fade-up">
+            <div class="profile-header">
                 <div class="row align-items-center gy-4">
 
                     <!-- IMAGE COLUMN -->
@@ -116,7 +116,7 @@
                 </div>
             </div>
             <!-- BIO -->
-            <!-- <div class="section-card" data-aos="fade-up">
+            <!-- <div class="section-card">
                 <div class="section-header">
                     <img src="{{ asset('/assets/images/faculty/inner/introduction.svg') }}" alt="Introduction icon"
                         class="header-icon">
@@ -130,7 +130,7 @@
 
             <div class="col-md-6">
                 <!-- EDUCATION -->
-                <div class="section-card" data-aos="fade-up">
+                <div class="section-card">
                     <div class="section-header">
                         <img src="{{ asset('/assets/images/faculty/inner/education.svg') }}" alt="Introduction icon"
                             class="header-icon">
@@ -143,15 +143,15 @@
             </div>
        
         <!-- RESEARCH INTERESTS -->
-        <div class="section-card" data-aos="fade-up">
+        <div class="section-card">
             <div class="section-header">
                 <img src="{{ asset('/assets/images/faculty/inner/search-alt.svg') }}" alt="Introduction icon"
                     class="header-icon">
                 <h4 class="section-title">Research Interests</h4>
             </div>
             <ul class="research-list">
-                <li>Nikhil Thorat is engaged in areas such Social & Income Inequality. Growth and Development.</li>
-               
+                <li>Social &amp; Income Inequality</li>
+                <li>Growth and Development</li>
             </ul>
         </div>
         </div>
