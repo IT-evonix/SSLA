@@ -427,7 +427,7 @@
                                 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M467 76H45C20.137 76 0 96.262 0 121v270c0 24.885 20.285 45 45 45h422c24.655 0 45-20.03 45-45V121c0-24.694-20.057-45-45-45m-6.302 30L287.82 277.967c-8.5 8.5-19.8 13.18-31.82 13.18s-23.32-4.681-31.848-13.208L51.302 106zM30 384.894V127.125L159.638 256.08zM51.321 406l129.587-128.763 22.059 21.943c14.166 14.166 33 21.967 53.033 21.967s38.867-7.801 53.005-21.939l22.087-21.971L460.679 406zM482 384.894 352.362 256.08 482 127.125z" fill="#007382" opacity="1" data-original="#000000" class=""></path></g></svg>
                                 manoranjan.ghosh@ssla.edu.in
                             </a>
-                            <div class="know_more_btn"><a href="{{url('/facultydetails')}}">Read More</a></div>
+                            <div class="know_more_btn"><a href="{{url('/manoranjan-ghosh')}}">Read More</a></div>
                         </div>
                     </div>
                 </div>
@@ -688,6 +688,27 @@
                         <div class="know_more_btn"><a href="{{url('/abhik-bhattacharya')}}">Read More</a></div>
                     </div>
                 </div>
+                </div>
+
+                <!-- Dr. Souvik Chatterjee -->
+                <div class="col-lg-3 col-md-4 col-sm-12 mt-4">
+                    <div class="faculty_box_inner">
+                        <div class="faculty_profile">
+                            <img src="{{ asset('assets/images/faculty/Souvik-C-black.webp') }}" alt="Dr. Souvik Chatterjee"
+                                class="img-fluid normal-img">
+                            <img src="{{ asset('assets/images/faculty/Souvik-C.webp') }}" alt="Dr. Souvik Chatterjee"
+                                class="img-fluid hover-img">
+                        </div>
+                        <div class="faculty_content_box">
+                            <div class="faculty_name">Dr. Souvik Chatterjee</div>
+                            <div class="faculty_position">Assistant Professor</div>
+                            <a class="faculty_mail" href="mailto:chatterjeesouvik101@gmail.com">
+                                <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" x="0" y="0" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><path d="M467 76H45C20.137 76 0 96.262 0 121v270c0 24.885 20.285 45 45 45h422c24.655 0 45-20.03 45-45V121c0-24.694-20.057-45-45-45m-6.302 30L287.82 277.967c-8.5 8.5-19.8 13.18-31.82 13.18s-23.32-4.681-31.848-13.208L51.302 106zM30 384.894V127.125L159.638 256.08zM51.321 406l129.587-128.763 22.059 21.943c14.166 14.166 33 21.967 53.033 21.967s38.867-7.801 53.005-21.939l22.087-21.971L460.679 406zM482 384.894 352.362 256.08 482 127.125z" fill="#007382" opacity="1" data-original="#000000" class=""></path></g></svg>
+                                chatterjeesouvik101@gmail.com
+                            </a>
+                            <div class="know_more_btn"><a href="{{url('/souvik-chatterjee')}}">Read More</a></div>
+                        </div>
+                    </div>
                 </div>
 
             </div>

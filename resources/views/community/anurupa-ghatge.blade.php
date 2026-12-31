@@ -22,7 +22,7 @@
         <div class="container">
             <h2 class="inner__red_heading mb-5">Academic Profile</h2>
             <!-- PROFILE HEADER -->
-            <div class="profile-header" data-aos="fade-up">
+            <div class="profile-header">
                 <div class="row align-items-center gy-4">
 
                     <!-- IMAGE COLUMN -->
@@ -31,6 +31,14 @@
                             <span class="img-bg"></span>
                             <img src="{{ asset('/assets/images/faculty/anurupa-ghatge.webp') }}"
                                 alt="Dr. Manoranjan Ghosh" class="profile-img img-fluid">
+                        </div>
+                        <div class="action-btns">
+                            <a href="{{ asset('/assets/pdf/cv/Anurupa_CV.pdf') }}"
+                                class="btn btn-outline-light d-inline-flex align-items-center" download>
+                                <img src="{{ asset('/assets/images/icon/downloads.png') }}"
+                                    alt="Download icon" class="icon-img me-2">
+                                <span>Download CV</span>
+                            </a>
                         </div>
                     </div>
 
@@ -53,14 +61,6 @@
                                                 anurupaghatge583@gmail.com
                                             </a>
                                         </p>
-                                        <div class="action-btns mt-3">
-                                            <a href="{{ asset('/assets/pdf/cv/Anurupa_CV.pdf') }}"
-                                                class="btn btn-outline-light d-inline-flex align-items-center" download>
-                                                <img src="{{ asset('/assets/images/icon/downloads.png') }}"
-                                                    alt="Download icon" class="icon-img me-2">
-                                                <span>Download CV</span>
-                                            </a>
-                                        </div>
                                     </div>
                                 </div>
                                 <!-- <div class="col-md-6">
@@ -130,7 +130,7 @@
             </div>
 
             <!-- BIO -->
-            <div class="section-card" data-aos="fade-up">
+            <div class="section-card">
                 <div class="section-header">
                     <img src="{{ asset('/assets/images/faculty/inner/introduction.svg') }}" alt="Introduction icon"
                         class="header-icon">
@@ -169,7 +169,7 @@
             <div class="row mb-4">
                 <div class="col-md-6">
                     <!-- EDUCATION -->
-                    <div class="section-card" data-aos="fade-up">
+                    <div class="section-card">
                         <div class="section-header">
                             <img src="{{ asset('/assets/images/faculty/inner/publication.svg') }}"
                                 alt="Introduction icon" class="header-icon">
@@ -223,7 +223,7 @@
 
                 <div class="col-md-6">
                     <!-- EDUCATION -->
-                    <div class="section-card" data-aos="fade-up">
+                    <div class="section-card">
                         <div class="section-header">
                             <img src="{{ asset('/assets/images/faculty/inner/education.svg') }}" alt="Introduction icon"
                                 class="header-icon">
@@ -250,7 +250,7 @@
                 </div>
             </div>
             <!-- RESEARCH INTERESTS -->
-            <!-- <div class="section-card" data-aos="fade-up">
+            <!-- <div class="section-card">
             <div class="section-header">
                 <img src="{{ asset('/assets/images/faculty/inner/search-alt.svg') }}" alt="Introduction icon"
                     class="header-icon">
@@ -267,7 +267,7 @@
                 <li>Dalit Environmentalism</li>
             </ul>
         </div> -->
-            <div class="section-card aos-init aos-animate" data-aos="fade-up">
+            <div class="section-card aos-init aos-animate">
                 <div class="section-header">
                     <img src="{{ asset('/assets/images/faculty/inner/cource.svg') }}" alt="Introduction icon"
                         class="header-icon">

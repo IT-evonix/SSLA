@@ -22,7 +22,7 @@
         <div class="container">
             <h2 class="inner__red_heading mb-5">Academic Profile</h2>
             <!-- PROFILE HEADER -->
-            <div class="profile-header" data-aos="fade-up">
+            <div class="profile-header">
                 <div class="row align-items-center gy-4">
 
                     <!-- IMAGE COLUMN -->
@@ -120,7 +120,7 @@
                 </div>
             </div>
             <!-- BIO -->
-            <div class="section-card" data-aos="fade-up">
+            <div class="section-card">
                 <div class="section-header">
                     <img src="{{ asset('/assets/images/faculty/inner/introduction.svg') }}" alt="Introduction icon"
                         class="header-icon">
@@ -140,7 +140,7 @@
                 </p>
             </div>
             <!-- achievement -->
-            <!-- <div class="section-card" data-aos="fade-up">
+            <!-- <div class="section-card">
                 <div class="section-header">
                     <img src="{{ asset('/assets/images/faculty/inner/achievement.png') }}" alt="Introduction icon"
                         class="header-icon">
@@ -170,7 +170,7 @@
             <div class="row mb-4">
                 <div class="col-md-6">
                     <!-- PUBLICATIONS -->
-                    <div class="section-card" data-aos="fade-up">
+                    <div class="section-card">
                     <div class="section-header">
                         <img src="{{ asset('/assets/images/faculty/inner/publication.svg') }}" alt="Introduction icon"
                             class="header-icon">
@@ -199,7 +199,7 @@
                 <!-- </div> -->
                 <div class="col-md-6">
                     <!-- EDUCATION -->
-                    <div class="section-card" data-aos="fade-up">
+                    <div class="section-card">
                         <div class="section-header">
                             <img src="{{ asset('/assets/images/faculty/inner/education.svg') }}" alt="Introduction icon"
                                 class="header-icon">
@@ -214,7 +214,7 @@
                 </div>
             </div>
             <!-- RESEARCH INTERESTS -->
-            <!-- <div class="section-card" data-aos="fade-up">
+            <!-- <div class="section-card">
                 <div class="section-header">
                     <img src="{{ asset('/assets/images/faculty/inner/search-alt.svg') }}" alt="Introduction icon"
                         class="header-icon">
@@ -228,7 +228,7 @@
                 </ul>
             </div> -->
             <!-- AWARDS -->
-            <!-- <div class="section-card" data-aos="fade-up">
+            <!-- <div class="section-card">
                 <div class="section-header">
                     <img src="{{ asset('/assets/images/faculty/inner/awards.svg') }}" alt="Introduction icon"
                         class="header-icon">
@@ -247,7 +247,7 @@
                 </ul>
             </div> -->
             <!-- COURSES -->
-            <div class="section-card" data-aos="fade-up">
+            <div class="section-card">
                 <div class="section-header">
                     <img src="{{ asset('/assets/images/faculty/inner/cource.svg') }}" alt="Introduction icon"
                         class="header-icon">

@@ -658,14 +658,18 @@ Route::get('alumni', function () {
     return view('/community/alumni', ['data_arr' => $data_arr]);
 })->name('community.alumni');
 
-Route::get('facultydetails', function () {
+Route::get('manoranjan-ghosh', function () {
     $data_arr = array();
     $data_arr['title'] = "Bachelor of Arts Honours | Best Colleges for B.sc in Pune";
     $data_arr['keywords'] = "";
     $data_arr['description'] = "Pursue a Bachelor of Arts Honours at one of the best colleges for B.Sc in Pune. Enjoy a well-rounded education with a focus on critical thinking and interdisciplinary skills.";
     $data_arr['canonical'] = "https://www.ssla.edu.in/faculty";
-    return view('/community/facultydetails', ['data_arr' => $data_arr]);
-})->name('community.facultydetails');
+    return view('/community/manoranjan-ghosh', ['data_arr' => $data_arr]);
+})->name('community.manoranjan-ghosh');
+
+Route::get('facultydetails', function () {
+    return redirect('/manoranjan-ghosh', 301);
+});
 
 Route::get('manjari-jonnalagadda', function () {
     $data_arr = array();
@@ -917,6 +921,16 @@ Route::get('abhik-bhattacharya', function () {
 
     return view('/community/abhik-bhattacharya', ['data_arr' => $data_arr]);
 })->name('community.abhik-bhattacharya');
+
+Route::get('souvik-chatterjee', function () {
+    $data_arr = array();
+    $data_arr['title'] = "Dr. Souvik Chatterjee | Faculty Profile | Symbiosis School for Liberal Arts";
+    $data_arr['keywords'] = "";
+    $data_arr['description'] = "Learn more about Dr. Souvik Chatterjee, faculty member at Symbiosis School for Liberal Arts, including academic background, research interests, publications, and teaching experience.";
+    $data_arr['canonical'] = "https://www.ssla.edu.in/souvik-chatterjee";
+
+    return view('/community/souvik-chatterjee', ['data_arr' => $data_arr]);
+})->name('community.souvik-chatterjee');
 
 ///////// Community Routes Ends //////////
 

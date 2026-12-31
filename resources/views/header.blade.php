@@ -1529,7 +1529,7 @@ document.addEventListener('DOMContentLoaded', function() {
         { title: "Dr. Vasudev Menon - Assistant Professor", path: "/vasudev-menon", category: "Faculty", keywords: ["vasudev menon", "assistant professor"] },
         { title: "Dr. Kishori Kasat - Associate Professor", path: "/kishori-kasat", category: "Faculty", keywords: ["kishori kasat", "associate professor"] },
         { title: "Mr. Uday Sinha - Assistant Professor", path: "/uday-sinha", category: "Faculty", keywords: ["uday sinha", "assistant professor"] },
-        { title: "Dr. Manoranjan Ghosh - Assistant Professor", path: "/facultydetails", category: "Faculty", keywords: ["manoranjan ghosh", "assistant professor"] },
+        { title: "Dr. Manoranjan Ghosh - Assistant Professor", path: "/manoranjan-ghosh", category: "Faculty", keywords: ["manoranjan ghosh", "assistant professor"] },
         { title: "Dr. Damini Kulkarni - Assistant Professor", path: "/damini-kulkarni", category: "Faculty", keywords: ["damini kulkarni", "assistant professor"] },
         { title: "Dr. Gitanjali Roy - Assistant Professor", path: "/gitanjali-roy", category: "Faculty", keywords: ["gitanjali roy", "assistant professor"] },
         { title: "Dr. Esha Prasad - Assistant Professor", path: "/esha-prasad", category: "Faculty", keywords: ["esha prasad", "assistant professor"] },
@@ -1541,6 +1541,7 @@ document.addEventListener('DOMContentLoaded', function() {
         { title: "Dr. Aditi Athreya - Assistant Professor", path: "/aditi-athreya", category: "Faculty", keywords: ["aditi athreya", "assistant professor"] },
         { title: "Dr. Silvia Fernandes - Assistant Professor", path: "/silvia-fernandes", category: "Faculty", keywords: ["silvia fernandes", "assistant professor"] },
         { title: "Dr. Abhik Bhattacharya - Assistant Professor", path: "/abhik-bhattacharya", category: "Faculty", keywords: ["abhik bhattacharya", "assistant professor"] },
+        { title: "Dr. Souvik Chatterjee - Assistant Professor", path: "/souvik-chatterjee", category: "Faculty", keywords: ["souvik chatterjee", "assistant professor"] },
 
         // Staff
         { title: "Anju Badhe - Administrative Officer", path: "/staff", category: "Staff", keywords: ["anju badhe", "administrative officer"] },

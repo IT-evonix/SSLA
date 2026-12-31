@@ -11127,6 +11127,73 @@
     }
 }
 
+/* Confluence (CJIDS) page - CTA cards inside the intro section */
+.cjids_main .cjids_intro_rightbox .about_cta_section.cjids_intro_cta {
+    padding: 0;
+    margin-top: 30px;
+    text-align: left;
+}
+
+.cjids_main .cjids_intro_cta .about_cta_card {
+    padding: 20px;
+    gap: 20px;
+    border-radius: 18px;
+}
+
+.cjids_main .cjids_intro_cta .about_cta_visual {
+    flex-basis: 120px;
+    width: 120px;
+    height: 170px;
+}
+
+.cjids_main .cjids_intro_cta .about_cta_visual_icon svg,
+.cjids_main .cjids_intro_cta .about_cta_visual_icon img {
+    width: 76px;
+    height: 76px;
+}
+
+.cjids_main .cjids_intro_cta .about_cta_content .lab_membership_heading {
+    margin-bottom: 16px;
+    font-size: 16px;
+}
+
+.cjids_main .cjids_intro_cta .about_cta_content .my_btnbox a {
+    padding: 9px 18px;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+@media (max-width: 1199.98px) {
+    .cjids_main .cjids_intro_rightbox {
+        display: contents;
+    }
+
+    .cjids_main .cjids_intro_rightbox .about_cta_section.cjids_intro_cta {
+        grid-column: 1 / -1;
+        margin-top: 0;
+        width: 100%;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .cjids_main .cjids_intro_cta .about_cta_card {
+        padding: 16px;
+        gap: 14px;
+    }
+
+    .cjids_main .cjids_intro_cta .about_cta_visual {
+        flex-basis: 100px;
+        width: 100px;
+        height: 140px;
+    }
+
+    .cjids_main .cjids_intro_cta .about_cta_visual_icon svg,
+    .cjids_main .cjids_intro_cta .about_cta_visual_icon img {
+        width: 60px;
+        height: 60px;
+    }
+}
+
 /* Eligibility page - eligibility criteria boxes */
 .eligibility_main .eligibility_first_box_listing_mainbox {
     column-gap: 40px;

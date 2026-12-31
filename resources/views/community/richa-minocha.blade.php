@@ -22,7 +22,7 @@
         <div class="container">
             <h2 class="inner__red_heading mb-5">Academic Profile</h2>
             <!-- PROFILE HEADER -->
-            <div class="profile-header" data-aos="fade-up">
+            <div class="profile-header">
                 <div class="row align-items-center gy-4">
 
                     <!-- IMAGE COLUMN -->
@@ -31,6 +31,14 @@
                             <span class="img-bg"></span>
                             <img src="{{ asset('/assets/images/faculty/Richa_photo.webp') }}" alt="Dr. Manoranjan Ghosh"
                                 class="profile-img img-fluid">
+                        </div>
+                        <div class="action-btns">
+                            <a href="{{ asset('/assets/pdf/cv/Dr-Richa-Minocha-CV.pdf') }}"
+                                class="btn btn-outline-light d-inline-flex align-items-center" download>
+                                <img src="{{ asset('/assets/images/icon/downloads.png') }}"
+                                    alt="Download icon" class="icon-img me-2">
+                                <span>Download CV</span>
+                            </a>
                         </div>
                     </div>
 
@@ -50,14 +58,6 @@
                                                 class="icon-img me-2">
                                             <span> richa.minocha@ssla.edu.in</span>
                                         </p>
-                                        <div class="action-btns mt-3">
-                                            <a href="{{ asset('/assets/pdf/cv/Dr-Richa-Minocha-CV.pdf') }}"
-                                                class="btn btn-outline-light d-inline-flex align-items-center" download>
-                                                <img src="{{ asset('/assets/images/icon/downloads.png') }}"
-                                                    alt="Download icon" class="icon-img me-2">
-                                                <span>Download CV</span>
-                                            </a>
-                                        </div>
                                     </div>
                                 </div>
                                 <!-- <div class="col-md-6"> -->
@@ -124,7 +124,7 @@
                 </div>
             </div>
             <!-- BIO -->
-            <div class="section-card" data-aos="fade-up">
+            <div class="section-card">
                 <div class="section-header">
                     <img src="{{ asset('/assets/images/faculty/inner/introduction.svg') }}" alt="Introduction icon"
                         class="header-icon">
@@ -152,7 +152,7 @@
             <div class="row mb-4">
                 <div class="col-md-12">
                     <!-- PUBLICATIONS -->
-                    <div class="section-card" data-aos="fade-up">
+                    <div class="section-card">
                         <div class="section-header">
                             <img src="{{ asset('/assets/images/faculty/inner/publication.svg') }}"
                                 alt="Introduction icon" class="header-icon">
@@ -241,7 +241,7 @@
              <div class="row mb-4">
                 <div class="col-lg-6">
                     <!-- EDUCATION -->
-                    <div class="section-card" data-aos="fade-up">
+                    <div class="section-card">
                         <div class="section-header">
                             <img src="{{ asset('/assets/images/faculty/inner/education.svg') }}" alt="Introduction icon"
                                 class="header-icon">
@@ -267,23 +267,26 @@
                 </div>
                 <div class="col-lg-6">
                     <!-- RESEARCH INTERESTS -->
-                    <div class="section-card" data-aos="fade-up">
+                    <div class="section-card">
                         <div class="section-header">
                             <img src="{{ asset('/assets/images/faculty/inner/search-alt.svg') }}" alt="Introduction icon"
                                 class="header-icon">
                             <h4 class="section-title">Research Interests</h4>
                         </div>
                         <ul class="research-list">
-                            <li>Engendering Development, Sustainability and Food Security, Decolonising Gender and Ecology,
-                                Community Engaged and Academic Service Learning, Social Impact Assessment of Development
-                                Projects, Feminist Pedagogies in Education – Cultivating Interdisciplinary and Intersectional
-                                perceptions and learning competencies in Social Sciences, Tourism and Travel Trends</li>
+                            <li>Engendering Development</li>
+                            <li>Sustainability and Food Security</li>
+                            <li>Decolonising Gender and Ecology</li>
+                            <li>Community Engaged and Academic Service Learning</li>
+                            <li>Social Impact Assessment of Development Projects</li>
+                            <li>Feminist Pedagogies in Education - Cultivating Interdisciplinary and Intersectional perceptions and learning competencies in Social Sciences</li>
+                            <li>Tourism and Travel Trends</li>
                         </ul>
                     </div>
                 </div>
              </div>
             <!-- AWARDS -->
-            <div class="section-card" data-aos="fade-up">
+            <div class="section-card">
                 <div class="section-header">
                     <img src="{{ asset('/assets/images/faculty/inner/awards.svg') }}" alt="Introduction icon"
                         class="header-icon">
@@ -306,7 +309,7 @@
                 </ul>
             </div>
             <!-- COURSES -->
-            <div class="section-card" data-aos="fade-up">
+            <div class="section-card">
                 <div class="section-header">
                     <img src="{{ asset('/assets/images/faculty/inner/cource.svg') }}" alt="Introduction icon"
                         class="header-icon">

@@ -22,7 +22,7 @@
         <div class="container">
             <h2 class="inner__red_heading mb-5">Academic Profile</h2>
             <!-- PROFILE HEADER -->
-            <div class="profile-header" data-aos="fade-up">
+            <div class="profile-header">
                 <div class="row align-items-center gy-4">
 
                     <!-- IMAGE COLUMN -->
@@ -31,6 +31,15 @@
                             <span class="img-bg"></span>
                             <img src="{{ asset('/assets/images/faculty/Abhik_photo.webp') }}" alt="Dr. Manoranjan Ghosh"
                                 class="profile-img img-fluid">
+                        </div>
+                        <div class="action-btns">
+                            <a href="{{ asset('/assets/pdf/cv/Abhik-Bhattacharya-CV.pdf') }}"
+                                class="btn btn-outline-light d-inline-flex align-items-center"
+                                download>
+                                <img src="{{ asset('/assets/images/icon/downloads.png') }}"
+                                    alt="Download icon" class="icon-img me-2">
+                                <span>Download CV</span>
+                            </a>
                         </div>
                     </div>
 
@@ -49,15 +58,6 @@
                                             <img src="{{ asset('/assets/images/icon/email.png') }}" alt="Email icon"
                                                 class="icon-img me-2">
                                             <span>abhik.bhattacharya@ssla.edu.in
-                                                <div class="action-btns mt-3">
-                                                    <a href="{{ asset('/assets/pdf/cv/Abhik-Bhattacharya-CV.pdf') }}"
-                                                        class="btn btn-outline-light d-inline-flex align-items-center"
-                                                        download>
-                                                        <img src="{{ asset('/assets/images/icon/downloads.png') }}"
-                                                            alt="Download icon" class="icon-img me-2">
-                                                        <span>Download CV</span>
-                                                    </a>
-                                                </div>
                                     </div>
                                 </div>
                                 <div class="col-md-6">
@@ -116,7 +116,7 @@
                 </div>
             </div>
             <!-- BIO -->
-            <div class="section-card" data-aos="fade-up">
+            <div class="section-card">
                 <div class="section-header">
                     <img src="{{ asset('/assets/images/faculty/inner/introduction.svg') }}" alt="Introduction icon"
                         class="header-icon">
@@ -130,7 +130,7 @@
                 </p>
             </div>
             <!-- achievement -->
-            <!-- <div class="section-card" data-aos="fade-up">
+            <!-- <div class="section-card">
                 <div class="section-header">
                     <img src="{{ asset('/assets/images/faculty/inner/achievement.png') }}" alt="Introduction icon"
                         class="header-icon">
@@ -160,7 +160,7 @@
             <div class="row mb-4">
                 <div class="col-md-6">
                     <!-- PUBLICATIONS -->
-                    <div class="section-card" data-aos="fade-up">
+                    <div class="section-card">
                         <div class="section-header">
                             <img src="{{ asset('/assets/images/faculty/inner/publication.svg') }}"
                                 alt="Introduction icon" class="header-icon">
@@ -186,7 +186,7 @@
                 </div>
                 <div class="col-md-6">
                     <!-- EDUCATION -->
-                    <div class="section-card" data-aos="fade-up">
+                    <div class="section-card">
                         <div class="section-header">
                             <img src="{{ asset('/assets/images/faculty/inner/education.svg') }}" alt="Introduction icon"
                                 class="header-icon">
@@ -201,21 +201,27 @@
                 </div>
             </div>
             <!-- RESEARCH INTERESTS -->
-            <div class="section-card" data-aos="fade-up">
+            <div class="section-card">
                 <div class="section-header">
                     <img src="{{ asset('/assets/images/faculty/inner/search-alt.svg') }}" alt="Introduction icon"
                         class="header-icon">
                     <h4 class="section-title">Research Interests</h4>
                 </div>
+                <p>
+                    I mostly work on the intersection of sociology and media studies.
+                    My research area includes:
+                </p>
                 <ul class="research-list">
-                    <li>I mostly work on the intersection of sociology and media studies.
-                   My research area includes: Indigenous studies, politics of social justice, historical silencing
-                        in media discourse, discursive context of caste, decolonial methodology/postcolonial studies,
-                        Orientalism/post-Orientalism.</li>
+                    <li>Indigenous studies</li>
+                    <li>Politics of social justice</li>
+                    <li>Historical silencing in media discourse</li>
+                    <li>Discursive context of caste</li>
+                    <li>Decolonial methodology/postcolonial studies</li>
+                    <li>Orientalism/post-Orientalism</li>
                 </ul>
             </div>
             <!-- AWARDS -->
-            <!-- <div class="section-card" data-aos="fade-up">
+            <!-- <div class="section-card">
                 <div class="section-header">
                     <img src="{{ asset('/assets/images/faculty/inner/awards.svg') }}" alt="Introduction icon"
                         class="header-icon">
@@ -240,7 +246,7 @@
                 </ul>
             </div> -->
             <!-- COURSES -->
-            <!-- <div class="section-card" data-aos="fade-up">
+            <!-- <div class="section-card">
                 <div class="section-header">
                     <img src="{{ asset('/assets/images/faculty/inner/cource.svg') }}" alt="Introduction icon"
                         class="header-icon">

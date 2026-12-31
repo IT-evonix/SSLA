@@ -22,7 +22,7 @@
         <div class="container">
             <h2 class="inner__red_heading mb-5">Academic Profile</h2>
             <!-- PROFILE HEADER -->
-            <div class="profile-header" data-aos="fade-up">
+            <div class="profile-header">
                 <div class="row align-items-center gy-4">
 
                     <!-- IMAGE COLUMN -->
@@ -31,6 +31,14 @@
                             <span class="img-bg"></span>
                             <img src="{{ asset('/assets/images/faculty/faculty-6.webp') }}" alt="Dr. Manoranjan Ghosh"
                                 class="profile-img img-fluid">
+                        </div>
+                        <div class="action-btns">
+                            <a href="{{ asset('/assets/pdf/cv/DaminiKulkarni_CV.pdf') }}"
+                                class="btn btn-outline-light d-inline-flex align-items-center" download>
+                                <img src="{{ asset('/assets/images/icon/downloads.png') }}"
+                                    alt="Download icon" class="icon-img me-2">
+                                <span>Download CV</span>
+                            </a>
                         </div>
                     </div>
 
@@ -50,14 +58,6 @@
                                                 class="icon-img me-2">
                                             <span>damini.kulkarni@ssla.edu.in</span>
                                         </p>
-                                        <div class="action-btns mt-3">
-                                            <a href="{{ asset('/assets/pdf/cv/DaminiKulkarni_CV.pdf') }}"
-                                                class="btn btn-outline-light d-inline-flex align-items-center" download>
-                                                <img src="{{ asset('/assets/images/icon/downloads.png') }}"
-                                                    alt="Download icon" class="icon-img me-2">
-                                                <span>Download CV</span>
-                                            </a>
-                                        </div>
                                     </div>
                                 </div>
                                 <!-- <div class="col-md-6"> -->
@@ -124,7 +124,7 @@
                 </div>
             </div>
             <!-- BIO -->
-            <div class="section-card" data-aos="fade-up">
+            <div class="section-card">
                 <div class="section-header">
                     <img src="{{ asset('/assets/images/faculty/inner/introduction.svg') }}" alt="Introduction icon"
                         class="header-icon">
@@ -155,7 +155,7 @@
                     adolescents, curated visual essays for Google Arts and Culture, contributed to curriculum
                     development, and participated in public conversations around cinema, gender, and digital life. </p>
                 <!-- achievement -->
-                <!-- <div class="section-card" data-aos="fade-up">
+                <!-- <div class="section-card">
                 <div class="section-header">
                     <img src="{{ asset('/assets/images/faculty/inner/achievement.png') }}" alt="Introduction icon"
                         class="header-icon">
@@ -185,7 +185,7 @@
                 <div class="row mb-4">
                     <div class="col-md-6">
                         <!-- PUBLICATIONS -->
-                        <div class="section-card" data-aos="fade-up">
+                        <div class="section-card">
                             <div class="section-header">
                                 <img src="{{ asset('/assets/images/faculty/inner/publication.svg') }}"
                                     alt="Introduction icon" class="header-icon">
@@ -227,7 +227,7 @@
                     </div>
                     <div class="col-md-6">
                         <!-- EDUCATION -->
-                        <div class="section-card" data-aos="fade-up">
+                        <div class="section-card">
                             <div class="section-header">
                                 <img src="{{ asset('/assets/images/faculty/inner/education.svg') }}"
                                     alt="Introduction icon" class="header-icon">
@@ -246,19 +246,22 @@
                     </div>
                 </div>
                 <!-- RESEARCH INTERESTS -->
-                <div class="section-card" data-aos="fade-up">
+                <div class="section-card">
                     <div class="section-header">
                         <img src="{{ asset('/assets/images/faculty/inner/search-alt.svg') }}" alt="Introduction icon"
                             class="header-icon">
                         <h4 class="section-title">Research Interests</h4>
                     </div>
                     <ul class="research-list">
-                        <li>Critical Media Theory, Media Philosophy, Cinema Studies, Film Audiences, Digital Media </li>
-
+                        <li>Critical Media Theory</li>
+                        <li>Media Philosophy</li>
+                        <li>Cinema Studies</li>
+                        <li>Film Audiences</li>
+                        <li>Digital Media</li>
                     </ul>
                 </div>
                 <!-- AWARDS -->
-                <div class="section-card" data-aos="fade-up">
+                <div class="section-card">
                     <div class="section-header">
                         <img src="{{ asset('/assets/images/faculty/inner/awards.svg') }}" alt="Introduction icon"
                             class="header-icon">
@@ -270,17 +273,22 @@
                     </ul>
                 </div>
                 <!-- COURSES -->
-                <div class="section-card" data-aos="fade-up">
+                <div class="section-card">
                     <div class="section-header">
                         <img src="{{ asset('/assets/images/faculty/inner/cource.svg') }}" alt="Introduction icon"
                             class="header-icon">
                         <h4 class="section-title">Courses Taught</h4>
                     </div>
                     <ul>
-                        <li>Introduction to Films, Key Concepts in Indian Cinema, Media Research and Capstone
-                            Project, Rhetoric and Critical Writing, Evolution of Media, Media Ethics and Laws,
-                            Economics and Business of Media, Research Methodology, and Digital Media: Frameworks,
-                            Practices and Methods</li>
+                        <li>Introduction to Films</li>
+                        <li>Key Concepts in Indian Cinema</li>
+                        <li>Media Research and Capstone Project</li>
+                        <li>Rhetoric and Critical Writing</li>
+                        <li>Evolution of Media</li>
+                        <li>Media Ethics and Laws</li>
+                        <li>Economics and Business of Media</li>
+                        <li>Research Methodology</li>
+                        <li>Digital Media: Frameworks, Practices and Methods</li>
                     </ul>
                 </div>
             </div>
